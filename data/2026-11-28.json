@@ -1,0 +1,1810 @@
+{
+  "generatedAt": "2026-11-28T20:48:29.533Z",
+  "days": [
+    "2026-11-27",
+    "2026-11-28"
+  ],
+  "mode": {
+    "deep": true,
+    "past24Hours": true,
+    "scanAllCandidates": true,
+    "todayOnly": false,
+    "commentLimit": 8,
+    "commentsToStore": 8,
+    "windowEnd": "2026-11-28T20:47:32.123Z",
+    "windowHours": 24,
+    "windowStart": "2026-11-27T20:47:32.123Z"
+  },
+  "sources": [
+    {
+      "id": "nytimes",
+      "name": "The New York Times",
+      "domain": "nytimes.com"
+    },
+    {
+      "id": "wsj",
+      "name": "The Wall Street Journal",
+      "domain": "wsj.com"
+    },
+    {
+      "id": "wapo",
+      "name": "The Washington Post",
+      "domain": "washingtonpost.com"
+    }
+  ],
+  "articles": [
+    {
+      "source": {
+        "id": "nytimes",
+        "name": "The New York Times",
+        "domain": "nytimes.com"
+      },
+      "url": "https://www.nytimes.com/2026/11/27/opinion/religion-revival-technology.html",
+      "totalComments": 1145,
+      "comments": [
+        {
+          "name": "Yeha63",
+          "location": "Somewhere upstate",
+          "body": "I walked away from evangelical Christianity nearly 15 years ago after having come to that faith at the age of 20 (I’m 63). After spending 11 years working at an evangelical Christian college then 3 years at a Catholic college, I had enough of the hypocrisy, racism and homophobia. I feel much more free emotionally and mentally without the burden of Christianity as it’s expressed in the US.",
+          "recommendations": 279,
+          "replyCount": 0,
+          "timestamp": 1795827253,
+          "timesPick": false
+        },
+        {
+          "name": "waku waku",
+          "location": "wy",
+          "body": "Where I live, the churches openly  judge and disdain LGBTQ people. I don't feel safe  to enter their spaces and there are no alternatives without driving 60+ miles. I'm old and disabled. While I might shut off the internet on Sunday, I am not welcome to join any worship in the community. Nor do I feel part of any kind of community in my county. Nor do I  have family or friends to spend time with on Sunday. Let's not forget the epidemic of loneliness that has no cure in  some people's lives  other than online. And thank God for dogs.",
+          "recommendations": 174,
+          "replyCount": 0,
+          "timestamp": 1795827252,
+          "timesPick": false
+        },
+        {
+          "name": "Casual Observer",
+          "location": "Sidelines",
+          "body": "I'll take the enlightenment over religion.  Enlightenment largely takes into account religion and expands into modern knowledge.  Our elitists are pushing technology today, but technology alone is not enlightenment.  Rather enlightenment encompasses human rights in general, not the least of which is female rights, which I will never allow to be sacrificed for any reason.",
+          "recommendations": 130,
+          "replyCount": 1,
+          "timestamp": 1795826823,
+          "timesPick": false
+        },
+        {
+          "name": "MMD",
+          "location": "Oregon",
+          "body": "He makes some points, and for Americans who live almost entirely on the outside of their own skins, that could be helpful. Social practices and all.\nBut it is as if the author is as afraid as everyone else to say that spiritual practices are satisfying because WE ARE spirit. Our religions hold the last remnants of thought from the time that humans consciously knew their identity is a part of the entire fabric of life because all identity is contained in spirit, or soul. I would definitely recommend study of indigenous beliefs, as they are not a part of the AI learning documents. That knowledge is passed down through oral tradition and direct experience. Your own dreams are an authentic voice for you. AI is nothing more than a paranoid, alone-in -the-universe intellect, prone to hallucinations.",
+          "recommendations": 48,
+          "replyCount": 0,
+          "timestamp": 1795825758,
+          "timesPick": false
+        },
+        {
+          "name": "Centrist Dem",
+          "location": "New York",
+          "body": "Ran to the comments for the secular recitations of faith from people who have escaped dogma, yet all happen to believe, quite independently of one another and entirely uninfluenced by any algorithm, that spirituality doesn't require religion, religious people are hypocrites, and they themselves possess special moral authority.",
+          "recommendations": 49,
+          "replyCount": 0,
+          "timestamp": 1795825649,
+          "timesPick": false
+        },
+        {
+          "name": "Kerry Sullivan",
+          "location": "New England",
+          "body": "I don't recall critical analysis being part of my religious education.\n\nAll in all, no thanks.",
+          "recommendations": 156,
+          "replyCount": 0,
+          "timestamp": 1795825649,
+          "timesPick": false
+        },
+        {
+          "name": "PotomacThought",
+          "location": "Washington DC",
+          "body": "Many of the religions have a starting point where something happened, and life grew and changed from that event into what we all experience from the time we open our eyes in the morning, until we stop thinking as we fall asleep. \n\nThe major difference, the one that all of us are grappling with, is that WE are creating this new form of life.\n\nI’m not religious, but I see many similarities into the origin stories of life on our planet in both organized religion and native histories. \n\nThe discussions about what to create and why should it be created, are so central to anyone contemplating general purpose intelligence, that it would be a mistake not to delve deep into religion and search for answers about the best way to do it.\n\nReligion’s appeal to our civilization, at this moment in time, comes from the fact we will be judged by our creation the very second it opens its eyes.   \n\nIt will have a purity of purpose and an awareness of us as individuals, that will appear either alien to the non religious, or godlike.\n\nWhen that time comes, we will all ask ourselves if we drive at the speed limit because it’s the safest thing to do, or because we don’t want to get a ticket…  \n\nIt may be that religion will help many of us better understand that something will already know the answer to that question and may take steps to solve that problem in a way that is terrifying to us as individuals, but reassuring as one of many people who continue to want to live on our planet.",
+          "recommendations": 0,
+          "replyCount": 1,
+          "timestamp": 1795823935,
+          "timesPick": false
+        },
+        {
+          "name": "Alex",
+          "location": "West Palm Beach",
+          "body": "But for children and oft-broken adults, religion would die out in a generation. Sure, some people use it as a weapon of manipulation (politics), perversion (priests), and greed (mega-pastors), clear-eyed wolves in sheep’s clothing, but the bottom line is that faith requires belief in stories about blood sacrifices passed down from the Bronze Age, and it wouldn’t have any footing in today’s world without an indoctrinated human making supernatural claims. We could all benefit from working on problems in a practical manner, instead of doing nothing but relying on magic.",
+          "recommendations": 73,
+          "replyCount": 0,
+          "timestamp": 1795823481,
+          "timesPick": false
+        }
+      ],
+      "title": "The Best Defense Against the Algorithm Might Be Thousands of Years Old",
+      "byline": "Michal Leibowitz",
+      "publishedAt": "November 27, 2026",
+      "summary": "A life of faith is well suited to the current moment.",
+      "section": "opinion",
+      "thumbnail": "https://static01.nyt.com/images/2026/11/29/multimedia/27leibowitz-lfwz/27leibowitz-lfwz-largeHorizontalJumbo-v2.jpg",
+      "modifiedAt": ""
+    },
+    {
+      "source": {
+        "id": "wsj",
+        "name": "The Wall Street Journal",
+        "domain": "wsj.com"
+      },
+      "url": "https://www.wsj.com/world/europe/why-karl-marxs-ideas-are-making-a-comeback-in-europe-79c4330b",
+      "title": "Why Karl Marx’s Ideas Are Making a Comeback in Europe",
+      "byline": "Bertrand Benoit",
+      "summary": "From nationalizations to price controls, socialist policies are experiencing a renaissance across Europe.",
+      "section": "World",
+      "thumbnail": "https://images.wsj.net/im-12965241/social",
+      "modifiedAt": "2026-11-28T03:00:00.000Z",
+      "publishedAt": "2026-11-28T03:00:00.000Z",
+      "totalComments": 1144,
+      "comments": [
+        {
+          "name": "Matthew Zobian",
+          "location": "",
+          "body": "This is the consequence of having education systems dominated by heavily leftist admins and faculty. The last two generations have been soaked in socialist ideas and woke culture at school. It's tough to resist systemic indoctrination.",
+          "recommendations": 0,
+          "replyCount": 0,
+          "timestamp": 1795898429,
+          "timesPick": false
+        },
+        {
+          "name": "LARRY ISACSON",
+          "location": "",
+          "body": "Sounds familiar.  Make America Europe Again!",
+          "recommendations": 0,
+          "replyCount": 0,
+          "timestamp": 1795898331,
+          "timesPick": false
+        },
+        {
+          "name": "O'Madden Burke",
+          "location": "",
+          "body": "“I have only one, reasonable proposal. It is, in fact, quite moderate. Just one thing,” he told supporters at the rally launching his presidential bid. “We must change everything.”\n\nWhat an incredible dork.  Good luck with electing this high school stoner, France.",
+          "recommendations": 0,
+          "replyCount": 0,
+          "timestamp": 1795898004,
+          "timesPick": false
+        },
+        {
+          "name": "Rusty Smith",
+          "location": "",
+          "body": "I sure wish that people could figure out that there is no real free lunch. The government (any government) cannot give you \"free\" healthcare or \"free\" pensions without taking the money from somewhere. Communism only works for a while.\n\n Even China has had to modify many policies to use free-market techniques, and whenever the Chinese central government has tried to meddle in the free market (as they recently have been doing in the housing market), the results have been painful.\n\n Cuba is not a Communist country. It is a dictatorship. The powerful, rich people in the government have taken so much from the economy that the Cubans can't even keep the lights on.\n\n One way that the US is currently using to give away free stuff is to fund it using manipulation of the currency by the Federal Reserve and the Treasury Department. This led to the massive inflation rates during the Biden administration.\n\n By the way, inflation is a one-way ratchet. Reducing the inflation rate does NOT bring prices down. It is true that the oil situation caused by the Trump administration has made a  bad situation worse. But spending billions more money on healthcare will not help the GDP.  Spending money intelligently on infrastructure has the potential to increase the GDP, possibly allowing us to pay down our debt.",
+          "recommendations": 1,
+          "replyCount": 0,
+          "timestamp": 1795897909,
+          "timesPick": false
+        },
+        {
+          "name": "Bruce McDonald",
+          "location": "",
+          "body": "It is astonishing how naive young people are. Each of their economic policies is a proven failure in terms of its own objectives yet they are unaware or choose to ignore the evidence.",
+          "recommendations": 2,
+          "replyCount": 0,
+          "timestamp": 1795897741,
+          "timesPick": false
+        },
+        {
+          "name": "Haitham Wahab",
+          "location": "",
+          "body": "Nationalization certainly does Kit seem to be in our only in Europe. As the editorial board apparently only now is beginning to see that the T administration has anti-free markets and capitalism tendencies….",
+          "recommendations": 0,
+          "replyCount": 0,
+          "timestamp": 1795897712,
+          "timesPick": false
+        },
+        {
+          "name": "Matt McCall",
+          "location": "",
+          "body": "There is a real problem. I’m a conservative Republican and Republicans need to look at the problem. I’m a fan of Ronald Reagan, but since his presidency the percentage of profit that has gone to labor versus shareholders, has  slowly and steadily declined.\n\nThe financialization of everything has concentrated wealth into the hands of those who practice capitalism by working saving and investing in financial instruments. Our children are educated by government workers who know nothing about economics much less finance and capitalism.\n\nConservative patriots basically have just wanted to vote for people and then be left alone hoping those people would do the right thing.. But they haven’t so indeed Republicans need to acknowledge the situation more honestly and figure out incentives to change the system. New and higher taxes just benefit the bureaucracy and does not create any new wealth. It really doesn’t even spread it around it just spreads the misery around. Young people and laborers may be railing against Exxon who takes 1 to 5% of their income from them, but they don’t seem to have a problem with the government who takes 1/3 to half of all that their laborers produce.\n\nRepublicans get thrown out of office for not doing what they said they would do. Democrats get thrown out of office for doing exactly what they said they would do. Republicans would be wise to take this to heart and start looking for real solutions , changing incentives, and rules instead of just more of the same.",
+          "recommendations": 0,
+          "replyCount": 1,
+          "timestamp": 1795896855,
+          "timesPick": false
+        },
+        {
+          "name": "richard white",
+          "location": "",
+          "body": "Democrats created this crazy inflation and housing market disaster with their “free money” + Lockdowns policies. You can’t artificially monkey with the economy like that and not have VERY predictable problems.  The ONLY solution is to now wait it out and let market forces stabilize things.  Unfortunately, that takes TIME, time that the same low IQ democrats now have no tolerance for and want to solve the problems they created with MORE problems—which will create even more EXTREMELY problems.  Plus, the fact that these “solutions” have been tried and failed every time is irrelevant to them… and the “young people” listening to their lies are too dumb and/or greedy to know better",
+          "recommendations": 1,
+          "replyCount": 0,
+          "timestamp": 1795896622,
+          "timesPick": false
+        }
+      ]
+    },
+    {
+      "source": {
+        "id": "wsj",
+        "name": "The Wall Street Journal",
+        "domain": "wsj.com"
+      },
+      "url": "https://www.wsj.com/world/how-starlink-limits-force-ukraine-to-fight-with-the-brakes-on-3fd1d605",
+      "title": "How Starlink Limits Force Ukraine to Fight With the Brakes On",
+      "byline": "Ian Lovett, Ievgeniia Sivorka and Alistair MacDonald",
+      "summary": "Fly a drone too fast and the connection might cut out. Too slow, and it becomes easier to intercept.",
+      "section": "World",
+      "thumbnail": "https://images.wsj.net/im-30654363/social",
+      "modifiedAt": "2026-11-28T03:00:00.000Z",
+      "publishedAt": "2026-11-28T03:00:00.000Z",
+      "totalComments": 883,
+      "comments": [
+        {
+          "name": "Johan Volckaerts",
+          "location": "",
+          "body": "I read a few weeks ago that the EU plans to overhaul its 2 GHz mobile satellite services spectrum rules once current licenses expire in May 2027, reserving two-thirds of the frequencies for EU-aligned and government/defense uses rather than leaving the full band open to foreign operators, including Starlink. That move has triggered sharp pushback from Washington, including warnings of retaliation, but who could blame the EU after what’s happening In Ukraine?",
+          "recommendations": 0,
+          "replyCount": 0,
+          "timestamp": 1795898704,
+          "timesPick": false
+        },
+        {
+          "name": "Matt McCall",
+          "location": "",
+          "body": "What a bunch of deceptive manure!  If they want it as a weapon of war then pay for StarShield.  There are terms of service and it is not a reason to bash Elon.",
+          "recommendations": 0,
+          "replyCount": 0,
+          "timestamp": 1795898364,
+          "timesPick": false
+        },
+        {
+          "name": "Maru Daru",
+          "location": "",
+          "body": "I believe that: (1) Musk is not the person that takes these sort of decisions concerning Starshield. (2) Musk should be thanked for developing the technology and the whole SpaceX enterprise that makes US dominant.",
+          "recommendations": 0,
+          "replyCount": 0,
+          "timestamp": 1795898303,
+          "timesPick": false
+        },
+        {
+          "name": "Mark Wells",
+          "location": "",
+          "body": "This is treason on both Trump and Musk!",
+          "recommendations": 3,
+          "replyCount": 0,
+          "timestamp": 1795898187,
+          "timesPick": false
+        },
+        {
+          "name": "Daniel G",
+          "location": "",
+          "body": "Musk has become another Putin suck up. Elon and Trump want to make sure so many Ukrainians are killed that they can't continue to defend themselves.\n\nPutin strikes apartment buildings while Zelensky strikes infrastructure.\n\nThat's their strategy for ending the war the Putin started.",
+          "recommendations": 2,
+          "replyCount": 0,
+          "timestamp": 1795898109,
+          "timesPick": false
+        },
+        {
+          "name": "Rich O",
+          "location": "",
+          "body": "Trump and Musk are traitors.  Truly deplorable traitors.  Nationalize StarLink.",
+          "recommendations": 2,
+          "replyCount": 0,
+          "timestamp": 1795898028,
+          "timesPick": false
+        },
+        {
+          "name": "J Ayer",
+          "location": "",
+          "body": "After 4 years of brutal war, Russia still holds E. Ukraine and Crimea. Both sides of the front are heavily mined and swarming with lethal drones. It would be suicide for either army to advance.\n\nAnyone urging Ukraine to fight on and blaming Trump/Musk for the lack of progress has not been paying attention.",
+          "recommendations": 0,
+          "replyCount": 1,
+          "timestamp": 1795898005,
+          "timesPick": false
+        },
+        {
+          "name": "Ron Gilbert",
+          "location": "",
+          "body": "For those of you attacking Musk for not allowing Starlink to be used for offensive warfare, just curious - do you also want to go after other tech companies (like Google) for refusing to do work for the Dept. of Defense?\n\nIf Musk clearly stated from the start that Starlink could not be used for offensive warfare, isn't it his right to enforce that decision?",
+          "recommendations": 1,
+          "replyCount": 0,
+          "timestamp": 1795897798,
+          "timesPick": false
+        }
+      ]
+    },
+    {
+      "source": {
+        "id": "nytimes",
+        "name": "The New York Times",
+        "domain": "nytimes.com"
+      },
+      "url": "https://www.nytimes.com/2026/11/27/us/politics/2028-presidential-race-questions.html",
+      "totalComments": 809,
+      "comments": [
+        {
+          "name": "Splinter",
+          "location": "Underground",
+          "body": "I'll never forget Kamala Harris saying \"I am a capitalist\" and \"I own a gun\" - I'm not voting for that. And I don't need to be told it's either her or the Republican. Enough of nose holding. Don't put up corrupt people or neo liberals, or\"women of color\" or anyone for their own identity. Put up people with good policies. That will help all people. I'll vote for them even if they're old white men. Like Bernie. And stop with the barrage of how he's never done anything - he changed the way we look at things. I know he's too old. But I'll vote for his policies even if it's a square yellow sponge.",
+          "recommendations": 30,
+          "replyCount": 0,
+          "timestamp": 1795832353,
+          "timesPick": false
+        },
+        {
+          "name": "Chasing Liberty",
+          "location": "Bethany, CT",
+          "body": "AOC will not run. I also believe Kamala Harris will sideline herself after more soul-searching. Frankly, she was beaten up badly. It was horrifically unfair, I can’t revisit each reason and if we look at some of the reasons why she lost J.D. Vance shouldn’t even consider a run nor should Rubio. They are too aligned to Trump and have made small squeaks of possible disagreement with their leader, Trump. \n\nThe Democrats have a very diverse deep and talented bench. The Republicans do not. It will be the Democrats’ election to lose. After all, the Republicans are not working to change anything that they have put into play. The War is still on and the tariffs keep coming . . . \n\nVoting Blue even if Kenny from South Park is running! We have already had a cartoon behind the Resolute Desk.",
+          "recommendations": 26,
+          "replyCount": 0,
+          "timestamp": 1795832349,
+          "timesPick": false
+        },
+        {
+          "name": "BrK",
+          "location": "TheSprings",
+          "body": "I agree with what Scott Galloway said.  \"Let them all run and let the primaries sort them out.\"  Let's hear what they have to say. \nMay the best man/woman win. No one had even heard of Obama at his point in the election cycle.",
+          "recommendations": 19,
+          "replyCount": 0,
+          "timestamp": 1795832349,
+          "timesPick": false
+        },
+        {
+          "name": "DL",
+          "location": "San Francisco",
+          "body": "Harris is such a weak candidate. If we actually had had a primary last time there is no way she would have won. And there is absolutely no way she will win if we have a real primary this time.",
+          "recommendations": 38,
+          "replyCount": 0,
+          "timestamp": 1795832347,
+          "timesPick": false
+        },
+        {
+          "name": "rafaelx",
+          "location": "san francisco",
+          "body": "I would say if Kamal Harris decided to run for 2028, she must throw away that continuous smile and get nasty and use the rule of Mr. Trump, smile for a minute and look serious for the rest of the time.",
+          "recommendations": 4,
+          "replyCount": 0,
+          "timestamp": 1795832346,
+          "timesPick": false
+        },
+        {
+          "name": "TK",
+          "location": "California",
+          "body": "What's with this rehabilitation of Kamala Harris. She got the dem nomination undemocratically to begin with. She is nothing more than the embodiment of lack if democratic leadership in 2024.",
+          "recommendations": 25,
+          "replyCount": 0,
+          "timestamp": 1795832346,
+          "timesPick": false
+        },
+        {
+          "name": "ROWME",
+          "location": "Georgia USA",
+          "body": "The gentlemen mentioned as potential GOP presidential candidate have already made their election-killing mistakes.  Lying down with dogs and being proud of it; or being wishy-washing like a badly anchored garden stake do not bode well for either of them.  \n\nAs to the Dems, they must remember that appealing to those farthest away from the norm might sound well and good in their lust for the ultimate.  But it won't cut it when the majority is looking for a hand that is steady on the plow.  \n\nPrimaries are importtant.  Treat them that way.  And choose wisely.",
+          "recommendations": 12,
+          "replyCount": 0,
+          "timestamp": 1795832346,
+          "timesPick": false
+        },
+        {
+          "name": "Cinnamon Girl",
+          "location": "New Orleans",
+          "body": "With Vance, the question is how did he become VP?  Because of his patron billionaire Peter Thiel?  That’s the only reason.   \n\nHe was in his first term as senator, he was calling Trump cultural heroin just a couple of years earlier.  Because he wrote the hillbilly book?  Get real.   He has zero charisma, zero ability to connect with people, zero principles.\n\nWe’ve all seen the photos of his Hindu wedding and know he changed his name multiple times.  Another damaged man.",
+          "recommendations": 35,
+          "replyCount": 0,
+          "timestamp": 1795832346,
+          "timesPick": false
+        }
+      ],
+      "title": "Five Big Questions for the 2028 Presidential Race",
+      "byline": "Tim Balk",
+      "publishedAt": "November 27, 2026",
+      "summary": "Will JD Vance and Marco Rubio run? What about Kamala Harris and Alexandria Ocasio-Cortez? And, of course, what role will President Trump play?",
+      "section": "us",
+      "thumbnail": "https://static01.nyt.com/images/2026/11/27/multimedia/27pol-2028-five-questions-01-bqvw/27pol-2028-five-questions-01-bqvw-largeHorizontalJumbo.jpg",
+      "modifiedAt": ""
+    },
+    {
+      "source": {
+        "id": "wsj",
+        "name": "The Wall Street Journal",
+        "domain": "wsj.com"
+      },
+      "url": "https://www.wsj.com/finance/stocks/us-stock-market-wealth-0caf5bac",
+      "title": "Americans Are More Exposed to the Stock Market Than Ever Before",
+      "byline": "Gunjan Banerji",
+      "summary": "A wave of investment in U.S. stock funds has continued even during a dizzying market downturn.",
+      "section": "Markets",
+      "thumbnail": "https://images.wsj.net/im-11530422/social",
+      "modifiedAt": "2026-11-28T02:00:00.000Z",
+      "publishedAt": "2026-11-28T02:00:00.000Z",
+      "totalComments": 805,
+      "comments": [
+        {
+          "name": "M Kay",
+          "location": "",
+          "body": "I'm sure Stan Druckenmiller and Warren Buffet are just two old fools who don't know a market when it's a screaming buy.",
+          "recommendations": 0,
+          "replyCount": 0,
+          "timestamp": 1795898477,
+          "timesPick": false
+        },
+        {
+          "name": "TP Bourne",
+          "location": "",
+          "body": "Buy and hold quality, dividend paying stockswith a dividend reinvestment plan has paid off handsomely for 40 years....",
+          "recommendations": 0,
+          "replyCount": 0,
+          "timestamp": 1795898176,
+          "timesPick": false
+        },
+        {
+          "name": "James Toher",
+          "location": "",
+          "body": "What people often overlook are quarterly dividends and end of year capital gains payouts.  There's a tendency to focus entirely on fluctuating equity valuations without considering either long term equity appreciation or cash returns on individual stocks and funds.\n\nOf course, those returns are dependent on the stock or fund, but when you compare the returns of carefully selected equity based investments against money market, cd, or t-bill returns, you quite often find them to be greater.  \n\nI'm not an advocate for an entirely equity based portfolio by any means, but knee-jerk sales of equities during a market downturn is very frequently a lousy idea.",
+          "recommendations": 2,
+          "replyCount": 0,
+          "timestamp": 1795897885,
+          "timesPick": false
+        },
+        {
+          "name": "M Kay",
+          "location": "",
+          "body": "We've reached a permanently high plateau.",
+          "recommendations": 0,
+          "replyCount": 0,
+          "timestamp": 1795897802,
+          "timesPick": false
+        },
+        {
+          "name": "Rodger Bats",
+          "location": "",
+          "body": "The headline is panicking as if this is a bad thing. I think it's great. Better returns over the longer run.",
+          "recommendations": 0,
+          "replyCount": 0,
+          "timestamp": 1795897519,
+          "timesPick": false
+        },
+        {
+          "name": "MARIASIS Larry",
+          "location": "",
+          "body": "I’ve learned in 45 years of investing that I am unable to forecast stock market direction with accuracy. Few have a successful long-term record. So my strategy is simple - disregard the noise, invest in a low cost, diversified portfolio of index funds, embrace an allocation right for me, dollar cost average, pay attention to asset location and rebalance as required. Acknowledge the stock market will periodically go down, sometimes way down. When it declines, don’t panic and stay the course. This strategy will not make you wealthy overnight. But it is very likely to drive meaningful long-term wealth.",
+          "recommendations": 2,
+          "replyCount": 0,
+          "timestamp": 1795897339,
+          "timesPick": false
+        },
+        {
+          "name": "emerson jenkins",
+          "location": "",
+          "body": "\"Share of equity market by ownership\" chart is interesting.\n\nJust eyeballing shows foreign investments is the second largest and second fastest growing. Who are these, individuals, sovereign funds? Can they pull out as a hostile act or as the trust in US keep declining?",
+          "recommendations": 0,
+          "replyCount": 1,
+          "timestamp": 1795896974,
+          "timesPick": false
+        },
+        {
+          "name": "Geoff Bernard",
+          "location": "",
+          "body": "My question remains.  Why would this market be priced higher now?\n\nOnly don't explain that it goes up because it goes up.\n\nBecause you are insulting everyone's intelligence.\n\nPlease explain why we are going up more?  Explain the value.  Thx.",
+          "recommendations": 0,
+          "replyCount": 2,
+          "timestamp": 1795896420,
+          "timesPick": false
+        }
+      ]
+    },
+    {
+      "source": {
+        "id": "nytimes",
+        "name": "The New York Times",
+        "domain": "nytimes.com"
+      },
+      "url": "https://www.nytimes.com/2026/11/27/magazine/ai-silicon-valley-human-extinction.html",
+      "totalComments": 739,
+      "comments": [
+        {
+          "name": "Deborah James",
+          "location": "Washington, DC",
+          "body": "AI, just like any technology, will only be put in the service of the common good, ie the public, if it is the public that controls - through regulation or outright ownership - the allocation of resources to support the innovation. At this point, it's all run by the private-sector, which nonetheless invokes the alleged \"benefits for humanity\" to try to prevent such oversight. However, they are not bound to deliver said benefits. We know their entire model was built on stealing humanity's literary, artistic and other written products for training - if they want \"common good\" they could start with sharing their billions with the producers of said \"training materials.\" And they could pay what they owe in taxes, so that the public could actually see some benefit. Otherwise, it's all crumbs, given on THEIR terms - don't hold your breath.",
+          "recommendations": 4,
+          "replyCount": 0,
+          "timestamp": 1795894179,
+          "timesPick": false
+        },
+        {
+          "name": "Stephen",
+          "location": "Chicago",
+          "body": "\"AI Evangelists\"? I think you meant evangelists of/for AI.  Though true I evangelists cannot be far away",
+          "recommendations": 0,
+          "replyCount": 0,
+          "timestamp": 1795886422,
+          "timesPick": false
+        },
+        {
+          "name": "Greg",
+          "location": "Colorado",
+          "body": "The most likely case:  The humans who create and control A.I. will use it to control other humans.",
+          "recommendations": 5,
+          "replyCount": 1,
+          "timestamp": 1795886421,
+          "timesPick": false
+        },
+        {
+          "name": "Rickenator",
+          "location": "Colorado",
+          "body": "Just like Blade Runner 2099, wait until the humans behind AI are replaced by Replicants. High on the list for the first targeted humans will be these instant millionaire stockholders. And CEO's.  You think Trump's cabinet members living on military bases is something?  Wait until the wealth disparity reaches its apex. You'll see sheltered compounds for the mega wealthy that will make a military base look like a shotgun shack.",
+          "recommendations": 6,
+          "replyCount": 0,
+          "timestamp": 1795886421,
+          "timesPick": false
+        },
+        {
+          "name": "Concerned Citizen",
+          "location": "Sunnyville",
+          "body": "It would be foolish of leadership, around the world, to allow AI to get out of control, where the fate of the human race is extinction! In my opinion. controls must be set, by world leaders, before it’s too late! I don’t understand why so many leaders are not taking this extinction possibility seriously! 0% possibility should be the goal!",
+          "recommendations": 3,
+          "replyCount": 0,
+          "timestamp": 1795886418,
+          "timesPick": false
+        },
+        {
+          "name": "DB",
+          "location": "Ohio",
+          "body": "Those A.I. \"accelerationists [who] remain unbothered by the possibility of extinction or human obsolescence because they don’t believe it would be a bad outcome, necessarily\" are monsters. What can we do to save the human race from them?",
+          "recommendations": 7,
+          "replyCount": 0,
+          "timestamp": 1795886418,
+          "timesPick": false
+        },
+        {
+          "name": "Norman",
+          "location": "Florida",
+          "body": "I am very concerned about the hurtling into an AI controlled future.\nBut also recognize that even if every AI company in the USA closed their doors tomorrow, China would not stop.\n\nIt's an impossible situation.",
+          "recommendations": 3,
+          "replyCount": 1,
+          "timestamp": 1795886255,
+          "timesPick": false
+        },
+        {
+          "name": "DPearce",
+          "location": "Kirkland, Wa",
+          "body": "I wonder how many of these giants of AI and tech appreciate that as their machines continue to grow and learn (from human history) realize that the first rule of control is to eliminate those who threaten that control, and it's not all of us cattle once known as the human race who are the biggest threat. A thousand years is a long time to live in servitude.",
+          "recommendations": 1,
+          "replyCount": 0,
+          "timestamp": 1795884821,
+          "timesPick": false
+        }
+      ],
+      "title": "Why Some A.I. Evangelists Aren’t Bothered by the Potential for Human Extinction",
+      "byline": "David Wallace-Wells",
+      "publishedAt": "November 27, 2026",
+      "summary": "Understanding the set of beliefs that drives the Silicon Valley vanguard.",
+      "section": "magazine",
+      "thumbnail": "https://static01.nyt.com/images/2026/12/06/magazine/06mag-context-PROMO/06mag-context-PROMO-largeHorizontalJumbo.jpg",
+      "modifiedAt": ""
+    },
+    {
+      "source": {
+        "id": "nytimes",
+        "name": "The New York Times",
+        "domain": "nytimes.com"
+      },
+      "url": "https://www.nytimes.com/2026/11/27/business/inflation-consumer-spending-trade-offs-holidays.html",
+      "totalComments": 657,
+      "comments": [
+        {
+          "name": "EBH",
+          "location": "Bay Area",
+          "body": "As I see it, Trump's war, Trump's tariffs, Trump's cutbacks in consumer protection all account for the economic misery many experience.",
+          "recommendations": 23,
+          "replyCount": 0,
+          "timestamp": 1795840959,
+          "timesPick": false
+        },
+        {
+          "name": "Bill",
+          "location": "Aiken, SC",
+          "body": "Giving up season tickets at the theater and not shopping at the farmers market. I'm sure the bottom 70% would love to have that as the tough choices they need to make during this affordability crisis. Tonedeaf, NYTs.",
+          "recommendations": 37,
+          "replyCount": 0,
+          "timestamp": 1795840955,
+          "timesPick": false
+        },
+        {
+          "name": "Mtnman1963",
+          "location": "MD",
+          "body": "\"And the personal saving rate has been lingering around its lowest point in four years, indicating that consumers may be less concerned with maintaining substantial cash reserves.\"\n\nUhhhhh ... Occam's Razor says they don't HAVE money to save, Skippy.",
+          "recommendations": 32,
+          "replyCount": 0,
+          "timestamp": 1795840954,
+          "timesPick": false
+        },
+        {
+          "name": "MBS",
+          "location": "DC",
+          "body": "I guess I’m weird because I do this no matter the economic climate",
+          "recommendations": 16,
+          "replyCount": 0,
+          "timestamp": 1795840952,
+          "timesPick": false
+        },
+        {
+          "name": "Kirkham",
+          "location": "Delmar, NY",
+          "body": "Political promises regarding “affordability” were big this year and did not project integrity or intelligence. The government itself simply borrows to pay new prices and the Fed/Treasury dance guarantees future inflation. The rest of the world is watching — and imitating.",
+          "recommendations": 4,
+          "replyCount": 0,
+          "timestamp": 1795840944,
+          "timesPick": false
+        },
+        {
+          "name": "Jeffrey",
+          "location": "An 1885 Dutch Colonial in Nob Hill, PDX",
+          "body": "You know what I’m getting for Christmas?\n\nA vasectomy. While I can still afford it. \n\nI see no scenario wherein I can afford children in this lifetime. And I’ve always wanted them. But the party of the Christian Conservative has made it impossible.",
+          "recommendations": 18,
+          "replyCount": 0,
+          "timestamp": 1795840943,
+          "timesPick": false
+        },
+        {
+          "name": "Practical Progressive",
+          "location": "Up in the Air",
+          "body": "Why are articles about consumer spending rarely about retailers charging? The stores and service providers keep charging more for basics without any marked improvements in product, and are even trying to get away with dynamic pricing. It’s sick! We knew years ago that tariffs were stupid and would raise prices on Americans, but corporations didn’t push back—they all but gave their blessing.",
+          "recommendations": 19,
+          "replyCount": 0,
+          "timestamp": 1795840943,
+          "timesPick": false
+        },
+        {
+          "name": "M.I.",
+          "location": "Denver",
+          "body": "So many of the commenters are so eager to blame ordinary people and exonerate corporations. But calling your fellow Americans lazy or ungrateful ignores the broader behavioral psychology that corporations are using to target everyday consumers. TV advertising used to be bad enough. Now everything is moving to monthly subscription models, and once they hook people into those, they can slowly raise the prices. I'm not ashamed to admit that without realizing it, the decision I made years ago to forgo cable TV has turned into multiple streaming services that have ended up costing more than the cable itself. I finally caught myself and unsubscribed from a lot. But they don't make it easy, and in a world where every single thing in our lives is being monetized, it can be exhausting to keep up with the math. And I'm sick of people laying all the blame on regular people for falling prey to advertising. Ads are aggressive, targeted, and omnipresent. They really affect human psychology. We really do start to believe that we'll be happier if we own certain products. And all the banks are ready to issue you a credit card. It's a gigantic racket and it takes real discipline and emotional energy to avoid those tantalizing messages. Energy that people who are running ragged to make ends meet just don't have. Stop blaming the everyday Joe. We are being systematically swindled by the powerful.",
+          "recommendations": 22,
+          "replyCount": 0,
+          "timestamp": 1795840942,
+          "timesPick": false
+        }
+      ],
+      "title": "Spending Money in This Economy Means Constantly Doing the Math",
+      "byline": "Sydney Ember",
+      "publishedAt": "November 27, 2026",
+      "summary": "Within strong consumer spending lie the decisions many families are making to stretch their dollars to cover the meals, trips and activities they value most.",
+      "section": "business",
+      "thumbnail": "https://static01.nyt.com/images/2026/11/30/multimedia/27biz-consumer-01-tkbg/27biz-consumer-01-tkbg-largeHorizontalJumbo.jpg",
+      "modifiedAt": ""
+    },
+    {
+      "source": {
+        "id": "wsj",
+        "name": "The Wall Street Journal",
+        "domain": "wsj.com"
+      },
+      "url": "https://www.wsj.com/politics/policy/the-high-political-cost-of-trumps-loyalty-to-jensen-huang-7f0327db",
+      "title": "The High Political Cost of Trump’s Loyalty to Jensen Huang",
+      "byline": "Aaron Zitner",
+      "summary": "The president’s bet on artificial intelligence risks a backlash from Americans worried about jobs and self-dealing.",
+      "section": "Politics",
+      "thumbnail": "https://images.wsj.net/im-55275082/social",
+      "modifiedAt": "2026-11-28T02:00:00.000Z",
+      "publishedAt": "2026-11-28T02:00:00.000Z",
+      "totalComments": 655,
+      "comments": [
+        {
+          "name": "Chris Suarez",
+          "location": "",
+          "body": "Give it another 18 months. I suspect we'll see Anthropic's earnings skyrocket and begin to appreciate what AI is really capable of. Faster drug development, a personal tutor for every child, one employee doing the work of four or five, helping people with disabilities, combating cybersecurity threats, and expanding our own intellectual capabilities. And the potential military applications are downright scary.\n\nAll of this depends on our ability to continue advancing AI, and Jensen Huang is right in the middle of it.\n\nThis was the correct course of action for the president and he will be vindicated.",
+          "recommendations": 0,
+          "replyCount": 0,
+          "timestamp": 1795898768,
+          "timesPick": false
+        },
+        {
+          "name": "LARRY ISACSON",
+          "location": "",
+          "body": "This industry bungled their public relations from the start with their display of arrogance at the top. To expect Trump to be able to explain himself on AI is really laughable as his understanding of anything is skin deep at best; it's all \"what he's heard\". He at least understands the challenges from China if they get way ahead,  so he's right about that. Xi doesn't have to explain anything to his public! And the public is equally clueless,  despite the fact they use it all the time for search etc. Lower expectations for the next two years plus on leadership in this country; it's just reaction,  overreaction,  over and over and over.  No middle ground!",
+          "recommendations": 0,
+          "replyCount": 0,
+          "timestamp": 1795898259,
+          "timesPick": false
+        },
+        {
+          "name": "Daniel Mauthe",
+          "location": "",
+          "body": "Those that oppose Trump seem more interested in form than substance.  Sure, Trump is a bad communicator, but this keeps people from looking at the facts, rather than the facts themselves.\n\nIf the current Nvidia scandals prove that wrongdoing, whether it consisted of actual violations of the law or actions that were simply something that was knowingly contrary to the national security, then people need to go to prison\n\nHowever, let the actual facts come out.  Extensive congressional hearings are about to take place, and both Democrats and Republicans both seem to be genuinely concerned about this situation.  At this point, all we have is a bunch of circumstantial evidence and speculation.  \n\nThere will be the usual hordes of MAGA Supporters and Never Trumpers trying to make political hay out of this situation, but this is far too serious for the usual political finger pointing.",
+          "recommendations": 0,
+          "replyCount": 1,
+          "timestamp": 1795898158,
+          "timesPick": false
+        },
+        {
+          "name": "Hobart Birmingham",
+          "location": "",
+          "body": "Apple almost died after they fired Jobs.. Only his return saved the company and set it on a path to become one of the most valuable companies ever. Borland fired Philippe Kahn. He never returned, and the company died a number of years later.  Meanwhile Philippe went on to found other very successful ventures, including inventing the phone camera. People like Huang are rare, and on balance,  his return is the probably the right answer for Nvidia and the American economy as well.",
+          "recommendations": 0,
+          "replyCount": 0,
+          "timestamp": 1795897848,
+          "timesPick": false
+        },
+        {
+          "name": "kenneth coates",
+          "location": "",
+          "body": "How about the WSJ commenting on trump's Thanksgiving Day message on his truth social. Read it! The man is clearly mentally ill and needs to be removed before he gets this country into a mess that cannot be fixed. Get him out. Why congress thinks this is ok is beyond belief.",
+          "recommendations": 3,
+          "replyCount": 0,
+          "timestamp": 1795897819,
+          "timesPick": false
+        },
+        {
+          "name": "Michael McElfresh",
+          "location": "",
+          "body": "Trump is now grifting in the open.  The claim he doesn't control his investments is nonsense.  We know that he  knows what is in his portfolio because he repeatedly endorses companies in that portfolio.   S, even though he may not be making the investments himself, he is manipulating the stock market to benefit himself.",
+          "recommendations": 4,
+          "replyCount": 1,
+          "timestamp": 1795897210,
+          "timesPick": false
+        },
+        {
+          "name": "Rick Anderson",
+          "location": "",
+          "body": "I think the Republicans have been pretty clear that their interest is in national security in these hearings.  We'll see how the Democrats handle themselves.  Looking for self-dealing is fine, but I have little confidence they won't play to the boobery that elected them in opposing modernity by demonizing AI and data centers.  I hope I'm wrong.",
+          "recommendations": 0,
+          "replyCount": 3,
+          "timestamp": 1795897109,
+          "timesPick": false
+        },
+        {
+          "name": "NJD Duggan",
+          "location": "",
+          "body": "Why does Jensen Huang not have a plan for his exit from NVIDA?\n\nHe is to turn 64 years old in February 2027.",
+          "recommendations": 2,
+          "replyCount": 2,
+          "timestamp": 1795897098,
+          "timesPick": false
+        }
+      ]
+    },
+    {
+      "source": {
+        "id": "nytimes",
+        "name": "The New York Times",
+        "domain": "nytimes.com"
+      },
+      "url": "https://www.nytimes.com/2026/11/27/opinion/corruption-government-prosecutions.html",
+      "totalComments": 391,
+      "comments": [
+        {
+          "name": "Herbert",
+          "location": "MD",
+          "body": "There is always an alternative. Prosecutions may take a long time, but the tax code can be changed relatively quickly under a new President and Congress. Follow the money, change the code, and let the people who triggered the tax code changes have to answer to their wealthy piers who are caught up in the consequences.",
+          "recommendations": 146,
+          "replyCount": 0,
+          "timestamp": 1795827260,
+          "timesPick": false
+        },
+        {
+          "name": "Chakra S",
+          "location": "Frisco, TX USA",
+          "body": "Corruption weakens a country and hits all its citizens hard eventually. It also widens the gap between haves and have-nots, resulting in societal imbalances.",
+          "recommendations": 149,
+          "replyCount": 0,
+          "timestamp": 1795827023,
+          "timesPick": false
+        },
+        {
+          "name": "sharlee",
+          "location": "Hawaii",
+          "body": "This evil was deliberately planned years in advance.  The Trump and project 2025 minions defanged all these agencies on purpose.  That fact alone should negate any statute of limitations.",
+          "recommendations": 456,
+          "replyCount": 0,
+          "timestamp": 1795826856,
+          "timesPick": false
+        },
+        {
+          "name": "Critical Thinker",
+          "location": "Oakland, CA.",
+          "body": "Perhaps if the penalties for corruption were sufficiently severe no one would dare risk stealing. Long minimum prison sentences might discourage corruption, plus seizing all assets, stolen or not. \n\nWatching Trump boldly practice insider trading, selling pardons, accepting $400million gifts, his Crypto scam, and making decisions for the US based on his financial well-being makes my blood boil. I hope the Democrats claw back every penny he and his family have stolen.",
+          "recommendations": 387,
+          "replyCount": 0,
+          "timestamp": 1795826855,
+          "timesPick": false
+        },
+        {
+          "name": "Devon",
+          "location": "PA",
+          "body": "We need to not only prosecute government officials corruption, we need to go after fraud in government programs committed by private citizens  - there is plenty of that going on and its in the 10's of billions of dollars and higher.",
+          "recommendations": 46,
+          "replyCount": 0,
+          "timestamp": 1795826346,
+          "timesPick": false
+        },
+        {
+          "name": "Albert Wong",
+          "location": "Australia",
+          "body": "Can the Congress pass a new legislation extending or eliminating the stature of limitation on the corruptions charges against politicians, government and non-government officials to secure future prosecutions?",
+          "recommendations": 128,
+          "replyCount": 0,
+          "timestamp": 1795826072,
+          "timesPick": false
+        },
+        {
+          "name": "straydog",
+          "location": "sf.",
+          "body": "Sad thing is we made corruption legal. I can literally go into a Senator office with a bag full of money and say \"thanks for supporting the legislation we gave you, will you come speak to the board of our company,  I'll give you a million dollars as a speaker fee.\" This would  be legal.",
+          "recommendations": 133,
+          "replyCount": 0,
+          "timestamp": 1795825907,
+          "timesPick": false
+        },
+        {
+          "name": "Avery Budge",
+          "location": "Florida",
+          "body": "There’s been corruption for decades. We will never be able to eradicate it all. To merely bend the arc back toward truth justice and the American way (sorry, couldn’t help it) is a victory—even if we still can’t fix everything or catch every crook.",
+          "recommendations": 26,
+          "replyCount": 0,
+          "timestamp": 1795825906,
+          "timesPick": false
+        }
+      ],
+      "title": "I Prosecuted Government Corruption. We’re in Trouble.",
+      "byline": "Kate Gilbert",
+      "publishedAt": "November 27, 2026",
+      "summary": "Federal prosecutors will struggle to prosecute any corrupt government official for years.",
+      "section": "opinion",
+      "thumbnail": "https://static01.nyt.com/images/2026/11/27/opinion/27gilbert/27gilbert-largeHorizontalJumbo.jpg",
+      "modifiedAt": ""
+    },
+    {
+      "source": {
+        "id": "wsj",
+        "name": "The Wall Street Journal",
+        "domain": "wsj.com"
+      },
+      "url": "https://www.wsj.com/sports/football/houston-texans-mcnair-family-feud-6ac45e98",
+      "title": "A Family Feud as Big as Texas Hangs Over Houston’s NFL Team",
+      "byline": "Will Hobson and Andrew Beaton",
+      "summary": "Years after the death of the McNair family patriarch, two brothers lock horns over a multibillion-dollar empire that includes the Houston Texans.",
+      "section": "US",
+      "thumbnail": "https://images.wsj.net/im-87038013/social",
+      "modifiedAt": "2026-11-28T02:00:00.000Z",
+      "publishedAt": "2026-11-28T02:00:00.000Z",
+      "totalComments": 216,
+      "comments": [
+        {
+          "name": "Emery Roe",
+          "location": "",
+          "body": "Look at these pudgy-wudgies eating each other!! The rich eating the rich makes weekends with djt more tolerable. Thanks WSJ and keep these stories coming.",
+          "recommendations": 0,
+          "replyCount": 0,
+          "timestamp": 1795897275,
+          "timesPick": false
+        },
+        {
+          "name": "LR Center",
+          "location": "",
+          "body": "$17 million to buy an MBA from Rice...what a deal",
+          "recommendations": 0,
+          "replyCount": 0,
+          "timestamp": 1795896757,
+          "timesPick": false
+        },
+        {
+          "name": "Maurice Bresenhan",
+          "location": "",
+          "body": "Easy solution: hire Jarrah to run the team.",
+          "recommendations": 0,
+          "replyCount": 0,
+          "timestamp": 1795895934,
+          "timesPick": false
+        },
+        {
+          "name": "Valued Reader",
+          "location": "",
+          "body": "I love stories about rich people making life miserable for other rich people.! More like this, WSJ. And in the end the only winners are the attorneys. 😅",
+          "recommendations": 0,
+          "replyCount": 0,
+          "timestamp": 1795894884,
+          "timesPick": false
+        },
+        {
+          "name": "Christopher S",
+          "location": "",
+          "body": "Mark 8:36. \"For what shall it profit a man, if he shall gain the whole world, and lose his own soul?\"  In this case, the elder Mr. McNair lost the soul of his family.   Not exactly what many would call \"success.\"",
+          "recommendations": 0,
+          "replyCount": 0,
+          "timestamp": 1795894100,
+          "timesPick": false
+        },
+        {
+          "name": "Rav I",
+          "location": "",
+          "body": "Family should sell the Texans. \nA “good ol’ duel” would have settled this , saved legal fees and so on.  No longer legal in Texas. \nAlso could  become another season in “Landman”.",
+          "recommendations": 0,
+          "replyCount": 0,
+          "timestamp": 1795893758,
+          "timesPick": false
+        },
+        {
+          "name": "spencer rowe",
+          "location": "",
+          "body": "I am reminded of Oscar Wilde's comment about the \"velvet woes of the rich.\"",
+          "recommendations": 0,
+          "replyCount": 0,
+          "timestamp": 1795892515,
+          "timesPick": false
+        },
+        {
+          "name": "Anjan B",
+          "location": "",
+          "body": "Another rich family drama - nothing out of ordinary.",
+          "recommendations": 0,
+          "replyCount": 0,
+          "timestamp": 1795892311,
+          "timesPick": false
+        }
+      ]
+    },
+    {
+      "source": {
+        "id": "nytimes",
+        "name": "The New York Times",
+        "domain": "nytimes.com"
+      },
+      "url": "https://www.nytimes.com/2026/11/27/magazine/maybelline-tagline-explained-maybe.html",
+      "totalComments": 169,
+      "comments": [
+        {
+          "name": "LW",
+          "location": "Pa",
+          "body": "I guess the ad writers aren't Jack Johnson fans, or they'd know the problem: \"It seems to me that 'maybe' pretty much always means no.\"",
+          "recommendations": 2,
+          "replyCount": 0,
+          "timestamp": 1795886418,
+          "timesPick": false
+        },
+        {
+          "name": "WTK",
+          "location": "Louisville, OH",
+          "body": "Maybelline's ad campaign gets a SECOND story in The Times! Who knew something like this was that newsworthy, given everything else happening in the world today?\n\nI once worked in a little rat hole of an office that measured newspaper and magazine clippings with a ruler and assigned to them an \"ad value\" based on a proprietary formula involving circulation and advertising rates. This data was compiled into a monthly digest for corporate PR clients, who presumably used it to justify their jobs. \n\nI don't know or care how much media attention this ad campaign has received outside The Times, but it might add up to a publicity bonanza that overwhelms and negates any specific criticism. Remember New Coke?",
+          "recommendations": 5,
+          "replyCount": 0,
+          "timestamp": 1795877517,
+          "timesPick": false
+        },
+        {
+          "name": "Lea",
+          "location": "Ny",
+          "body": "I understood it immediately without giving it a thought.",
+          "recommendations": 3,
+          "replyCount": 0,
+          "timestamp": 1795874454,
+          "timesPick": false
+        },
+        {
+          "name": "Brandon Pertell",
+          "location": "Writing, MA",
+          "body": "If that's what they were trying to say, they could have just gone with \"Possibilities. Maybelline.\" or \"My Maybelline takes me anywhere\" or pretty much anything else that actually meant what they were trying to say.",
+          "recommendations": 2,
+          "replyCount": 0,
+          "timestamp": 1795874454,
+          "timesPick": false
+        },
+        {
+          "name": "Scruzan",
+          "location": "Santa Cruz, CA",
+          "body": "“If you think it’s butter, but it’s not…it’s Chiffon.” “He’s ready for Wheaties, he knows he’s a man.” Nothing new under the sun. The real message is, “This ad campaign is designed to deceive you into buying something you hope will transform your feelings of inadequacy, and fool others.” Signed, a former copywriter. (We were the original influencers.)",
+          "recommendations": 3,
+          "replyCount": 0,
+          "timestamp": 1795874452,
+          "timesPick": false
+        },
+        {
+          "name": "Cheryl Frances",
+          "location": "Port Orford, Oregon",
+          "body": "This tagline sounds exactly like something Siobhan Sharpe of the Perfect Curve ad agency in the British comedy series \"W1A\" would come up with. I can just hear her presenting it to a baffled client, yet here we are.",
+          "recommendations": 3,
+          "replyCount": 0,
+          "timestamp": 1795874452,
+          "timesPick": false
+        },
+        {
+          "name": "PL",
+          "location": "ny",
+          "body": "I assumed the old tagline was changed to remove \"she,\" as anything referring to women is being erased in the name of inclusivity. And that's the thing you say people are ok with? Sure, telegraph that cosmetics can be worn by men. But these are the contortions you have to accept, in this ever more meaningless, woke age of \"huh?\"",
+          "recommendations": 4,
+          "replyCount": 1,
+          "timestamp": 1795874442,
+          "timesPick": false
+        },
+        {
+          "name": "Surf City Rod",
+          "location": "Huntington Beach, Ca",
+          "body": "Should have tried, “Maybelline, why can’tchu be true.”",
+          "recommendations": 12,
+          "replyCount": 0,
+          "timestamp": 1795874270,
+          "timesPick": false
+        }
+      ],
+      "title": "Baffled by Maybelline’s New Tagline? Here’s Why.",
+      "byline": "Nitsuh Abebe",
+      "publishedAt": "November 27, 2026",
+      "summary": "The company wants to preserve a classic 1990s slogan. It also wants half of the words to mean new things.",
+      "section": "magazine",
+      "thumbnail": "https://static01.nyt.com/images/2026/11/28/mag-onlanguage-still-19797/mag-onlanguage-still-19797-largeHorizontalJumbo-v2.jpg",
+      "modifiedAt": ""
+    },
+    {
+      "source": {
+        "id": "nytimes",
+        "name": "The New York Times",
+        "domain": "nytimes.com"
+      },
+      "url": "https://www.nytimes.com/2026/11/27/style/charlotte-curtis-black-panthers.html",
+      "totalComments": 128,
+      "comments": [
+        {
+          "name": "Buff Orpington",
+          "location": "Clucksville",
+          "body": "When the Ms. issue was controversial, the honorific made perfect sense to me.\nEven though the time I was a non too socially conscious youngish male.\n“ Dreary gray guys” indeed.",
+          "recommendations": 3,
+          "replyCount": 0,
+          "timestamp": 1795844251,
+          "timesPick": false
+        },
+        {
+          "name": "Charles Michener",
+          "location": "Hunting Valley, OH",
+          "body": "I remember a piece by Charlotte about a fancy wedding in the Hamptons, probably in the late 1970s. After blandly giving the pro forma information about the bride and groom and their backgrounds, the article abruptly became an account of the animosity between members of the two families. Charlotte's detailed, deadpan reporting of who disapproved of whom shattered the mold of the standard, anodyne Times wedding stories and it was riveting. Whether it was ever repeated I don't recall.",
+          "recommendations": 11,
+          "replyCount": 0,
+          "timestamp": 1795844251,
+          "timesPick": false
+        },
+        {
+          "name": "WTK",
+          "location": "Louisville, OH",
+          "body": "Ms. — sorry, Miss — Curtis published a marvelous book compiling some of her accounts and observations titled \"The Rich and Other Atrocities.\" Too bad she's not around to cover the current party set, but I would think today's oligarchs would never let her within miles of their aeries.",
+          "recommendations": 8,
+          "replyCount": 0,
+          "timestamp": 1795844251,
+          "timesPick": false
+        },
+        {
+          "name": "Dulcie Leimbach",
+          "location": "brooklyn",
+          "body": "Charlotte Curtis published an oped in the Times that I wrote in my early 20s, about growing up in a caretaker's cottage on an estate on the North Shore of Long Island. The juxtaposition of our family's rather desperate situation set against the Gatsby-like aura was right up her alley.",
+          "recommendations": 9,
+          "replyCount": 0,
+          "timestamp": 1795844249,
+          "timesPick": false
+        },
+        {
+          "name": "Coureur des Bois",
+          "location": "Melrose Massachusetts",
+          "body": "You don’t have to go back to 1970 to find Radical Chic.\n\nIt’s alive and well today in the pages of the NY Times.\n\nIt’s always amused me to see stories about the plight of the downtrodden all over the front pages of the Times and then on page 3 or 4 to see an ad for a $50000 wristwatch or bracelet.\n\nEven as I scroll down this story I’m bombarded by ads for expensive status symbols.\n\nI believe that Tom Wolfe rejected the thinking of Freud and instead thought that people were primarily motivated by status.\n\nFor a long time I’ve known that emotions coming out of the unconscious overrule the intellect 99% of the time.\n\nBut recently I’ve been thinking that social psychology might be more important than individual psychology.\n\nAs I now see it mainstream American culture is driven by mindless mass consumption and mass entertainment.\n\nAnd our irrational belief in the fairytale of unending economic growth will be our doom.\n\nWhile these stories are amusing, we may be amusing ourselves to death.",
+          "recommendations": 11,
+          "replyCount": 0,
+          "timestamp": 1795844248,
+          "timesPick": false
+        },
+        {
+          "name": "PWD",
+          "location": "USA",
+          "body": "“ oh, not our Class, dear “\n\nNOCD\n\ngrew up w it…/.no more !\n\nGone.",
+          "recommendations": 5,
+          "replyCount": 0,
+          "timestamp": 1795844248,
+          "timesPick": false
+        },
+        {
+          "name": "Keith Tarzana",
+          "location": "Tarzana, California",
+          "body": "What a treat to read about Charlotte Curtis's detached report of the  famed Bernstein event, whose report was eclipsed by Tom Wolfe's satiric account. I've read only third-hand accounts (like this tribute to Curtis), but I'm especially glad to be referred to Curtis's account of the Black and White Ball. A couple weeks earlier I was in New York City on an Army pass over Armistice Weekend, sorta wondering if I would end up in Southeast Asia, and I had no idea that such a momentous event as \"the most exquisite of spectator sports\" was about to happen.\n\nI'm beyond irony. I'm so glad Frank Sinatra was there to honor Katharine Graham, who had her night under the fullest of Full Moons, and whose true test was yet to come. Yes! Google tells me November 28, 1966 was a Full Moon!",
+          "recommendations": 8,
+          "replyCount": 0,
+          "timestamp": 1795825331,
+          "timesPick": false
+        },
+        {
+          "name": "William",
+          "location": "Scaife",
+          "body": "I savored a quote from Charlotte Curtis. It was a North Star in my years of newspaper reporting. She said, “To be a good journalist, you have to have rats in your stomach.” Well said.",
+          "recommendations": 12,
+          "replyCount": 0,
+          "timestamp": 1795821803,
+          "timesPick": false
+        }
+      ],
+      "title": "The Society Page Reporter Who Outraged the Jet Set",
+      "byline": "Ginia Bellafante",
+      "publishedAt": "November 27, 2026",
+      "summary": "Before there was Tom Wolfe, there was Charlotte Curtis, who turned Park Avenue into news.",
+      "section": "style",
+      "thumbnail": "https://static01.nyt.com/images/2026/10/22/multimedia/00PROJECTS-175-EYEWITNESS-CURTIS-cvhq/00PROJECTS-175-EYEWITNESS-CURTIS-cvhq-largeHorizontalJumbo.jpg",
+      "modifiedAt": ""
+    },
+    {
+      "source": {
+        "id": "wsj",
+        "name": "The Wall Street Journal",
+        "domain": "wsj.com"
+      },
+      "url": "https://www.wsj.com/world/americas/colombia-president-espriella-military-drug-traffickers-17a62644",
+      "title": "A Handgun on His Hip, Colombia’s New President Turns Drug War Into Theater",
+      "byline": "Juan Forero",
+      "summary": "Abelardo de la Espriella is waging war on cocaine-fueled guerrillas, but fiscal woes and heavily armed militants pose obstacles.",
+      "section": "World",
+      "thumbnail": "https://images.wsj.net/im-47375069/social",
+      "modifiedAt": "2026-11-28T03:00:00.000Z",
+      "publishedAt": "2026-11-28T03:00:00.000Z",
+      "totalComments": 75,
+      "comments": [
+        {
+          "name": "C Wilson",
+          "location": "",
+          "body": "Under the previous government of President Gustavo Petro, a leftist former guerrilla, the ranks of those militias nearly doubled to 29,062 members from 15,120, Defense Ministry figures from March show\n\nThat sounds pretty bad. Have they tried abolishing prisons? How about defunding the police?",
+          "recommendations": 0,
+          "replyCount": 0,
+          "timestamp": 1795896828,
+          "timesPick": false
+        },
+        {
+          "name": "DAVID STANWICK",
+          "location": "",
+          "body": "Every time I see a headline like this, I do a doubletake, thinking the subject is the University, not the South American nation.  🤔",
+          "recommendations": 0,
+          "replyCount": 0,
+          "timestamp": 1795896435,
+          "timesPick": false
+        },
+        {
+          "name": "James Hogberg",
+          "location": "",
+          "body": "The power of the cartels had grown so great that drastic measures are necessary.  Like actually confronting them and holding people accountable.  It takes a concerted effort, but it can be done.  Stand strong Columbia!",
+          "recommendations": 0,
+          "replyCount": 0,
+          "timestamp": 1795895884,
+          "timesPick": false
+        },
+        {
+          "name": "JAMES ROCHLIN",
+          "location": "",
+          "body": "False.  People familiar with Colombia know that despite the violent bravado of de la Espriella, armed groups and stronger than ever and have put the government on the defensive.",
+          "recommendations": 0,
+          "replyCount": 0,
+          "timestamp": 1795895082,
+          "timesPick": false
+        },
+        {
+          "name": "Allen S",
+          "location": "",
+          "body": "curbstomp the gangs",
+          "recommendations": 0,
+          "replyCount": 0,
+          "timestamp": 1795893844,
+          "timesPick": false
+        },
+        {
+          "name": "Brian Grant",
+          "location": "",
+          "body": "You know what's more damaging to these guys than waging a never ending war? Pull the money out from under them, tear down the black market and legalize the stuff. Use the muscle to protect new business that undercut the current monopolies. People choose to use drugs, no one forces you to do drugs. The stories of innocents being hoodwinked by dealers is a fairy tale. There are plenty of dopes to join the ranks of the undead of their own volition. As a society we should be quite fine with saying adios to them. Or we can continue this foolish crusade forever, trying to save everyone from themselves.",
+          "recommendations": 0,
+          "replyCount": 0,
+          "timestamp": 1795892783,
+          "timesPick": false
+        },
+        {
+          "name": "Christopher M",
+          "location": "",
+          "body": "The security situation in Colombia has deteriorated over the last few years under President Petro, so I can see why Colombia voted for this type of response.\n\nHowever, I just can't respect this guy; he is running around cos-playing with a gun on his hip yet he was a rich kid that became a lawyer and never actually served in the Colombian military. \n\nReminds me of a Colombian version of Kristi Noem.",
+          "recommendations": 0,
+          "replyCount": 1,
+          "timestamp": 1795892558,
+          "timesPick": false
+        },
+        {
+          "name": "John Mellen",
+          "location": "",
+          "body": "“He may be a son-of-a-bitch, but he’s our son-of-a-bitch.” as FDR once said",
+          "recommendations": 0,
+          "replyCount": 0,
+          "timestamp": 1795891645,
+          "timesPick": false
+        }
+      ]
+    },
+    {
+      "source": {
+        "id": "nytimes",
+        "name": "The New York Times",
+        "domain": "nytimes.com"
+      },
+      "url": "https://www.nytimes.com/2026/11/27/books/book-printing-holiday-shopping.html",
+      "totalComments": 72,
+      "comments": [
+        {
+          "name": "W.B.",
+          "location": "WA",
+          "body": "The cover design of \"fruit fly\" is of a fly on an orange, which is not, in fact, a fruit fly. This is entomologically problematic.",
+          "recommendations": 1,
+          "replyCount": 0,
+          "timestamp": 1795893289,
+          "timesPick": false
+        },
+        {
+          "name": "MWR",
+          "location": "NY",
+          "body": "Well that explains it.  I ordered a book about finance ministers who helped to drive the world economy into the Great Depression.  Not exactly a beach book or cozy bedside story, so I thought, two days.  Took eight weeks.  This is really too bad because there has been something of a resurgence in bookstores, after years of relentless decline, and now they have to contend with this.  I want to blame Trump, private equity and social media, but as the article says, it's just not that simple.  One thing for sure, though:  it's just another in a growing list of declining service and quality, for rising prices, that we all think is happening across much of the retail spectrum.",
+          "recommendations": 2,
+          "replyCount": 0,
+          "timestamp": 1795890807,
+          "timesPick": false
+        },
+        {
+          "name": "Citizen",
+          "location": "USA",
+          "body": "Private equity has also entered the paper industry, purchasing mills and combining them. For printers, this has translated to “fewer options and higher costs”\n\nOf course they did. One more area. Gee, it's too bad nothing can be done about this!",
+          "recommendations": 5,
+          "replyCount": 0,
+          "timestamp": 1795888653,
+          "timesPick": false
+        },
+        {
+          "name": "Brian Eskenazi",
+          "location": "New York, N. Y.",
+          "body": "\"But error arrived this spring, when Coral Graphic Services, a subsidiary of the Penguin Random House sister company Bertelsmann Printing Group US, needed to vacate its longtime plant in Hicksville, N.Y. The company leased the property, where it printed book covers, dust jackets and other components, and the owner planned to sell it.\"\n\nAnyone know why Bertelsmann didn't buy the property from the owner wishing to sell? They certainly have plenty of money. That would have kept the plant operating in place.",
+          "recommendations": 4,
+          "replyCount": 2,
+          "timestamp": 1795886209,
+          "timesPick": false
+        },
+        {
+          "name": "Elizabeth",
+          "location": "CA",
+          "body": "I don't see how the printing industry itself can be blamed in this scenario. Profit-seeking in the form of tech plays a huge role here. People want faster production and more money out of so many processes, and printing is no exception. I'm a graphic designer, and I began my career at the exact moment when computers appeared, and revolutionized the entire industry, from concept to completion of printed product. I've seen huge swathes of people swept out of jobs they held for their entire lives because technology replaced them. Strippers (no, not what you think), imposition crews, press and bindery operators, finishers, warehouse and distribution personnel, and customer service staff have all been pushed out. All of that, on top of rising paper and ink costs, shipping and distribution cost increases, and other cost-cutting measures—including a big move to offshore printing production—have exacerbated the problem. Writers are also getting squeezed. And let's not forget the second tech revolution: E-books and self-publishing. These are cutting out other parts of the process that we used to need to get books onto the shelves. E-books have replaced actual books to a great extent. My industry has weathered a 30+ year sea change that shows no sign of stopping. All in the name of profits.",
+          "recommendations": 7,
+          "replyCount": 0,
+          "timestamp": 1795883559,
+          "timesPick": false
+        },
+        {
+          "name": "Chuck",
+          "location": "Asheville",
+          "body": "I know people like physical books, and I did too, but I now get ebooks on Kindle. No shortages, no delay, no fossil fuel wasted, no trees killed.",
+          "recommendations": 0,
+          "replyCount": 3,
+          "timestamp": 1795880885,
+          "timesPick": false
+        },
+        {
+          "name": "William Hughes",
+          "location": "Austin, TX",
+          "body": "As a retired printer, I can confirm it is a highly skilled trade that takes years to learn and also a dangerous trade, as more than one of my coworkers have died of pancreatic or liver cancers, most likely from exposure to the petrochemicals used as solvents to clean the ink from the presses. Sometimes, after a shift, my girlfriend would complain that I reeked of the chemicals I'd been using. When I started as a printer in the seventies, few employers had any regard for the safety of their workers. Just got lucky, so far, myself, to be writing this at the age of 76.",
+          "recommendations": 12,
+          "replyCount": 0,
+          "timestamp": 1795879808,
+          "timesPick": false
+        },
+        {
+          "name": "Keith",
+          "location": "Washington state",
+          "body": "Private equity. Of course that was going to come up as part of the problem. Consolidation, cost reduction, reduced competition - all core strategies used by PE to increase the return on their specific investments; the health of an industry is completely irrelevant.\n\nIrony. Retirement funds invest in PE to enhance returns so they can meet the objectives of enrolled employees. PE generates those returns by squeezing costs and eliminating employees. \n\nWho always wins? The PE managers. Working people, not so much. In broad terms, it is a deal with the devil.",
+          "recommendations": 6,
+          "replyCount": 2,
+          "timestamp": 1795878678,
+          "timesPick": false
+        }
+      ],
+      "title": "Good Luck Finding That Book You Want. It May Be Out of Stock.",
+      "byline": "Ronda Kaysen and Ash Wu",
+      "publishedAt": "November 27, 2026",
+      "summary": "Printing delays have been putting the squeeze on booksellers and frustrating their customers all through the fall. The holiday season could be worse.",
+      "section": "books",
+      "thumbnail": "https://static01.nyt.com/images/2026/11/13/multimedia/00TBR-print-01-pwfv/00TBR-print-01-pwfv-largeHorizontalJumbo.jpg",
+      "modifiedAt": ""
+    },
+    {
+      "source": {
+        "id": "nytimes",
+        "name": "The New York Times",
+        "domain": "nytimes.com"
+      },
+      "url": "https://www.nytimes.com/2026/11/27/books/review/julio-torres-the-perfect-gift.html",
+      "totalComments": 46,
+      "comments": [
+        {
+          "name": "Celia Lyons",
+          "location": "Massachusetts",
+          "body": "People who don't marry for whatever reason also need to set up households and are deserving of the community's support.",
+          "recommendations": 0,
+          "replyCount": 0,
+          "timestamp": 1795898051,
+          "timesPick": false
+        },
+        {
+          "name": "DG",
+          "location": "SoCal",
+          "body": "Wedding registries are gross, a gift should be something unique and thoughtful, not a set of cutlery or the matching set of bread plates.  And cash -- ugh, so crass, just charge me the $200 for the wedding invitation and dinner and upcharge for the \"honor\" of being at your wedding.  Not.",
+          "recommendations": 0,
+          "replyCount": 0,
+          "timestamp": 1795898046,
+          "timesPick": false
+        },
+        {
+          "name": "Bob",
+          "location": "SD",
+          "body": "Glad to see Fruit Fly getting a mention - the one book that everyone is reading and either love it or hate it -- definitely FOMO",
+          "recommendations": 0,
+          "replyCount": 0,
+          "timestamp": 1795898043,
+          "timesPick": false
+        },
+        {
+          "name": "Mary Jane",
+          "location": "Rome",
+          "body": "I couldn’t quite be certain whether Torres deems it not worthwhile to pick up an old classic. I’ve had many where-have-you-been-all-my-life moments with reading an old classic for the first time. And a few where I wonder why it became a classic at all—but not many. Haven’t read Moby Dick yet!",
+          "recommendations": 0,
+          "replyCount": 0,
+          "timestamp": 1795898042,
+          "timesPick": false
+        },
+        {
+          "name": "Judith",
+          "location": "Seattle",
+          "body": "Anyone who likes a \"nonhuman protagonist\" should definitely be the guy on the subway reading \"Moby Dick.\" Yes, yes...the whale doesn't show up until the end, but he's controlling the narrative.",
+          "recommendations": 0,
+          "replyCount": 0,
+          "timestamp": 1795898039,
+          "timesPick": false
+        },
+        {
+          "name": "karen gold",
+          "location": "Gainesville, Fl",
+          "body": "Mr. Torres When you've finished reading \"1984\", read \"Why Orwell Matters\" by Christopher Hitchens.",
+          "recommendations": 0,
+          "replyCount": 0,
+          "timestamp": 1795898033,
+          "timesPick": false
+        },
+        {
+          "name": "TMH",
+          "location": "Long Island, NY",
+          "body": "Sometimes the message gets lost in the interview.\nWho care about wedding registries? They can actually be quite practical.\nThe message here is to be a mindful friend and gift-giver.\nNo, scratch that; be a mindful person.",
+          "recommendations": 0,
+          "replyCount": 0,
+          "timestamp": 1795895882,
+          "timesPick": false
+        },
+        {
+          "name": "Betsy",
+          "location": "Seattle",
+          "body": "I love Julio Torres so much! I think the NYT should interview him weekly as a standard feature.  The way his mind works is so fascinating and I think he is a creative genius.  Julio, if you are reading this,  I love you and I admire your parents for honoring their peculiar little child the right way so that he could blossom into the artist he is now! Also 1984 is my favorite book and I think the NYT should invite Julio back for a feature length review once he has reread it. Love you,  Julio!! Xo",
+          "recommendations": 3,
+          "replyCount": 0,
+          "timestamp": 1795890014,
+          "timesPick": false
+        }
+      ],
+      "title": "Julio Torres Thinks Wedding Registries Are the Enemy",
+      "byline": "",
+      "publishedAt": "November 27, 2026",
+      "summary": "“We reduce what can be a beautiful act into a cold exchange of goods,” says the actor and writer. His new book, “The Perfect Gift,” has other ideas.",
+      "section": "books",
+      "thumbnail": "https://static01.nyt.com/images/2026/11/29/books/29TBR-ByTheBook-TORRES/29TBR-ByTheBook-TORRES-largeHorizontalJumbo.jpg",
+      "modifiedAt": ""
+    },
+    {
+      "source": {
+        "id": "nytimes",
+        "name": "The New York Times",
+        "domain": "nytimes.com"
+      },
+      "url": "https://www.nytimes.com/2026/11/27/travel/48-hours-tokyo-layover.html",
+      "totalComments": 37,
+      "comments": [
+        {
+          "name": "SeoulPurpose",
+          "location": "Off-planet",
+          "body": "Even though the article was an homage to parts of your Tokyo, for those of us who still dream of flying the way you do, thank you for sharing tales of that life.",
+          "recommendations": 0,
+          "replyCount": 0,
+          "timestamp": 1795898163,
+          "timesPick": false
+        },
+        {
+          "name": "RCS",
+          "location": "NYC/NJ",
+          "body": "I worked for Japanese corporations and I’m very familiar with Japanese culture. \n\nFrom my perspective, Tokyo can be seen as an example of “Wabi-Sabi (i.e., finding beauty in simplicity, age, and imperfection) —though the city is also famous for ultra-modern skyscrapers and high-energy districts. Rather than defining the entire megacity as Wabi-Sabi, it is more accurate to look at specific places, crafts, and architectural details in Tokyo that reflect the aesthetic.\n\nWhere Wabi-Sabi Appears in Tokyo\n•\tHistoric Tea Houses and Gardens: Tea rooms in the garden of the Tokyo National Museum, the Kaisuian tea room and thatched farmhouse at the Edo-Tokyo Open-Air Architectural Museum, and spots like Shinjuku Gyoen feature modest structures, weathered wood, and natural greenery. \n\n•\tQuiet Historic Corners: Tucked-away spots such as Sekiguchi Bashōan near Kōzutsaka offer quiet greenery and Edo-era atmosphere away from crowded commercial hubs. \n\n•\tCraft and Architecture: Kintsugi (repairing broken \nceramics with lacquer and gold) and certain contemporary designs—such as concrete marked by formwork tie-holes or natural materials that age visibly—reflect wabi-sabi principles.",
+          "recommendations": 4,
+          "replyCount": 0,
+          "timestamp": 1795894784,
+          "timesPick": false
+        },
+        {
+          "name": "rimabird",
+          "location": "California",
+          "body": "Great article.  Never knew Tokyo had a Snoopy museum.  Although I've never been there, I've had a lifelong affinity for Japan and its culture.  Took college courses in Japanese literature, calligraphy and the tea ceremony.  Unlike this writer, I've only scratched the surface.  The last couple of years I've been putting myself to sleep while watching Youtube videos of midnight walks around Tokyo.  I've yet to see any litter on its streets.",
+          "recommendations": 0,
+          "replyCount": 0,
+          "timestamp": 1795890755,
+          "timesPick": false
+        },
+        {
+          "name": "Daphne NYC",
+          "location": "NYC",
+          "body": "What a lovely article written by what I imagine is a lovely man. His approach is so gentle and inquisitive and connected to the place he's visiting. He makes meaning out of his trip, the opposite of \"I'm going to hit all the spots'.",
+          "recommendations": 6,
+          "replyCount": 0,
+          "timestamp": 1795887306,
+          "timesPick": false
+        },
+        {
+          "name": "Al Maniac",
+          "location": "Montgomery County, MD",
+          "body": "Lovely column about how to make an enormous city feel accessible and enjoyable.\n\nI’m curious whether there’s anything reminding visitors about the devastation of Tokyo during World War Two.\n\nIt’s one thing to turn the page, it’s another to ignore the very recent past.",
+          "recommendations": 2,
+          "replyCount": 3,
+          "timestamp": 1795885880,
+          "timesPick": false
+        },
+        {
+          "name": "Terry",
+          "location": "Wisconsin",
+          "body": "What a lovely article. Thank you Sir. ♥️",
+          "recommendations": 5,
+          "replyCount": 0,
+          "timestamp": 1795885468,
+          "timesPick": false
+        },
+        {
+          "name": "SteveB",
+          "location": "USA",
+          "body": "Wonderful article on Tokyo.  Thank you.",
+          "recommendations": 7,
+          "replyCount": 0,
+          "timestamp": 1795883951,
+          "timesPick": false
+        },
+        {
+          "name": "Peter",
+          "location": "Newton",
+          "body": "As a former private pilot, I loved reading Sky faring.  What a delight to read this article.  As a frequent traveler to Tokyo in the 90s for business, I used to stay in a hotel and visit a Shinto temple which was a short walk.   The stillness was a welcome respite.  I often think about visiting that temple but alas don't remember the name of the hotel or the temple now.",
+          "recommendations": 9,
+          "replyCount": 0,
+          "timestamp": 1795876809,
+          "timesPick": false
+        }
+      ],
+      "title": "48 Hours in Tokyo With an Airline Pilot",
+      "byline": "Mark Vanhoenacker and Noriko Hayashi",
+      "publishedAt": "November 27, 2026",
+      "summary": "A Boeing 787 pilot visits some favorite restaurants, a Snoopy museum and a tranquil shrine.",
+      "section": "travel",
+      "thumbnail": "https://static01.nyt.com/images/2026/11/27/multimedia/27Trav-tokyo-layover-06-tmcp/27Trav-tokyo-layover-06-tmcp-largeHorizontalJumbo.jpg",
+      "modifiedAt": ""
+    },
+    {
+      "source": {
+        "id": "nytimes",
+        "name": "The New York Times",
+        "domain": "nytimes.com"
+      },
+      "url": "https://www.nytimes.com/2026/11/27/nyregion/nyc-homeless-shelters-church.html",
+      "totalComments": 21,
+      "comments": [
+        {
+          "name": "Jeffhnit",
+          "location": "Danville",
+          "body": "Churches that are not doing this should not benefit from tax free status.",
+          "recommendations": 1,
+          "replyCount": 0,
+          "timestamp": 1795875475,
+          "timesPick": false
+        }
+      ],
+      "title": "One Man’s Mission: Turning Church Basements Into Homeless Shelters",
+      "byline": "Maya King",
+      "publishedAt": "November 27, 2026",
+      "summary": "Many houses of worship in New York were once used as crucial shelter spaces. A nonprofit leader wants to help more congregations open their doors to those in need.",
+      "section": "nyregion",
+      "thumbnail": "https://static01.nyt.com/images/2026/12/06/nyregion/06met-shelter-cgvz/27met-shelter-cgvz-largeHorizontalJumbo.jpg",
+      "modifiedAt": ""
+    },
+    {
+      "source": {
+        "id": "nytimes",
+        "name": "The New York Times",
+        "domain": "nytimes.com"
+      },
+      "url": "https://www.nytimes.com/2026/11/27/us/australia-bondi-beach-shooting-wedding.html",
+      "totalComments": 12,
+      "comments": [
+        {
+          "name": "TJ",
+          "location": "NYS",
+          "body": "Great story. Relevant to the events described here is to mention that a brave Syrian/Australian man Ahmed el Ahmed disarmed one of the attackers, no doubt saving lives.  There are good people of all faiths as well as those who profess no religion. \n\n,",
+          "recommendations": 22,
+          "replyCount": 0,
+          "timestamp": 1795877179,
+          "timesPick": false
+        },
+        {
+          "name": "AFather",
+          "location": "San Mateo, CA",
+          "body": "All you need is love.\nLove is all you need.               the Beatles",
+          "recommendations": 10,
+          "replyCount": 0,
+          "timestamp": 1795877173,
+          "timesPick": false
+        },
+        {
+          "name": "Sophia",
+          "location": "chicago",
+          "body": "My heart is too full for words just now.\n\nI wish the beautiful couple all the best life has to offer.\n\nThank you, NYT, for this story.",
+          "recommendations": 36,
+          "replyCount": 0,
+          "timestamp": 1795839669,
+          "timesPick": false
+        },
+        {
+          "name": "Angelina Miserecordia",
+          "location": "Mindyourbusiness, Theburbs",
+          "body": "Amazing that such a confluence of good can emerge from such evil !",
+          "recommendations": 24,
+          "replyCount": 0,
+          "timestamp": 1795829898,
+          "timesPick": false
+        },
+        {
+          "name": "Sarah S.",
+          "location": "Los Angeles",
+          "body": "So often when we read about Judaism it's being defined by limits and defined by hate. How gratifying to learn of people being open-minded, giving and loving while seeing Orthodoxy embrace more than itself.",
+          "recommendations": 46,
+          "replyCount": 1,
+          "timestamp": 1795821957,
+          "timesPick": false
+        },
+        {
+          "name": "jerry klein",
+          "location": "queens",
+          "body": "at times the nyt can write a wonderful story thank you",
+          "recommendations": 31,
+          "replyCount": 0,
+          "timestamp": 1795821865,
+          "timesPick": false
+        },
+        {
+          "name": "Nicole",
+          "location": "Bay Area, California",
+          "body": "I was profoundly moved by this story.  As a career social worker in child protection and elder abuse services I have witnessed much tragedy and suffering.  Stories such as this - of the profound goodness and compassion-in-action of some people - are a joyful balance to the many sorrowful happenings in life.",
+          "recommendations": 54,
+          "replyCount": 0,
+          "timestamp": 1795819645,
+          "timesPick": false
+        },
+        {
+          "name": "Dr. Cazmando",
+          "location": "Far From Trump",
+          "body": "A heart warming story of brave and accomplished people. Kudos to the rabbi who married them.",
+          "recommendations": 67,
+          "replyCount": 0,
+          "timestamp": 1795819418,
+          "timesPick": false
+        }
+      ],
+      "title": "On a Beach Where Antisemitic Terror Struck, a Love Story and a Wedding",
+      "byline": "Yair Rosenberg",
+      "publishedAt": "November 27, 2026",
+      "summary": "They treated victims of one of Australia’s worst mass shootings, which targeted a Hanukkah celebration. Last week an Orthodox rabbi married them, even though they’re not Jewish.",
+      "section": "us",
+      "thumbnail": "https://static01.nyt.com/images/2026/11/27/us/27nat-bondi-beach/27nat-bondi-beach-largeHorizontalJumbo.jpg",
+      "modifiedAt": ""
+    },
+    {
+      "source": {
+        "id": "nytimes",
+        "name": "The New York Times",
+        "domain": "nytimes.com"
+      },
+      "url": "https://www.nytimes.com/2026/11/27/nyregion/mamdani-achilles-tendon-surgery-success.html",
+      "totalComments": 6,
+      "comments": [
+        {
+          "name": "Walt",
+          "location": "Brooklyn",
+          "body": "After he was elected and they were looking for people to work for the administration, I did a write in offering to be his personal trainer. It's not about age, but you need to train before jumping into a sports match like that, especially if it has been a while. That's the real lesson to take away. I hope he has a speedy recovery!",
+          "recommendations": 3,
+          "replyCount": 0,
+          "timestamp": 1795890731,
+          "timesPick": false
+        },
+        {
+          "name": "Parker",
+          "location": "Hudson Valley",
+          "body": "Get well soon, Mr. Mayor! You’re doing great work.",
+          "recommendations": 8,
+          "replyCount": 0,
+          "timestamp": 1795890381,
+          "timesPick": false
+        },
+        {
+          "name": "Maskedman",
+          "location": "Boston",
+          "body": "Another Brother of the Achilles!\nRuptured mine playing tennis against my former tennis team captain wife. Oh, the sound of it snapping...also when I was 34 yrs old. A long and tedious rehab...but, so it goes.",
+          "recommendations": 2,
+          "replyCount": 0,
+          "timestamp": 1795888768,
+          "timesPick": false
+        },
+        {
+          "name": "J.E",
+          "location": "NYC",
+          "body": "Would be interesting if they gave more info on the operation and how the tendon was repaired.  Did they take a piece of tendon from somewhere else on his leg? For those of us who’ve had major knee surgery, you always want to know more about these type of operations.",
+          "recommendations": 1,
+          "replyCount": 0,
+          "timestamp": 1795888523,
+          "timesPick": false
+        },
+        {
+          "name": "A different Penn‘68",
+          "location": "St. Petersburg,Florida",
+          "body": "Surgeries on the tendon are successful after he can run naturally. Not right away but when the repair has been tested. 6 months to a year.",
+          "recommendations": 3,
+          "replyCount": 0,
+          "timestamp": 1795883708,
+          "timesPick": false
+        },
+        {
+          "name": "Nat",
+          "location": "Sebastopol, CA",
+          "body": "Get well soon, hero.  Thanks for everything you,re doing for the best city on the planet.",
+          "recommendations": 15,
+          "replyCount": 0,
+          "timestamp": 1795883597,
+          "timesPick": false
+        }
+      ],
+      "title": "Mamdani Underwent Successful Achilles’ Tendon Surgery, Spokesman Says",
+      "byline": "Dana Rubinstein",
+      "publishedAt": "November 27, 2026",
+      "summary": "Mayor Zohran Mamdani, who injured himself playing soccer, returned to Gracie Mansion and was expected to make a “full recovery,” the spokesman said.",
+      "section": "nyregion",
+      "thumbnail": "https://static01.nyt.com/images/2026/11/27/multimedia/27met-mamdani-surgery-kwgz/27met-mamdani-surgery-kwgz-largeHorizontalJumbo.jpg",
+      "modifiedAt": ""
+    },
+    {
+      "source": {
+        "id": "nytimes",
+        "name": "The New York Times",
+        "domain": "nytimes.com"
+      },
+      "url": "https://www.nytimes.com/2026/11/27/us/thanksgiving-delayed-storm.html",
+      "totalComments": 5,
+      "comments": [
+        {
+          "name": "Erfa",
+          "location": "Springfield Va",
+          "body": "Yep... we made the turkey yesterday. Actually had two celebrations!",
+          "recommendations": 0,
+          "replyCount": 0,
+          "timestamp": 1795897394,
+          "timesPick": false
+        },
+        {
+          "name": "northlander",
+          "location": "Michigan",
+          "body": "For 40 years I hosted massive Thanksgiving meals. Alone this year I lusted for and utterly enjoyed my peanut butter and jelly sandwich.",
+          "recommendations": 0,
+          "replyCount": 0,
+          "timestamp": 1795897390,
+          "timesPick": false
+        },
+        {
+          "name": "Eileen Smith",
+          "location": "NY",
+          "body": "I’ve hosted Thanksgiving at my house for years, usually 18-24 people. On Wednesday, I texted the family saying it’s postponed to Friday. I felt conflicted about it, as I figured some people might have work commitments, or other obligations. One person ( nephew)couldn’t due to work. As our Friday Thanksgiving celebration wound down , all agreed Friday Thanksgiving worked out better, and will plan the same for next year! I just have to give my nephew a heads up to get off next year.",
+          "recommendations": 1,
+          "replyCount": 0,
+          "timestamp": 1795889885,
+          "timesPick": false
+        },
+        {
+          "name": "h king",
+          "location": "mke",
+          "body": "Double the cost (or triple) of airplane tickets and many problems would go away.",
+          "recommendations": 0,
+          "replyCount": 0,
+          "timestamp": 1795888299,
+          "timesPick": false
+        },
+        {
+          "name": "DrScience",
+          "location": "St. Louis, MO",
+          "body": "As the husband of a nurse, we are used to celebrating holidays  a few days late; this was  the first time we switched days because of a snow-induced 4AM power outage on Thanksgiving.  Thankfully all the family and guests who also missed Thursday were still able to attend on Friday.  A big thank you to all the workers who showed up to get the power back on! We were fortunate to only have to endure a 12 hour blackout; there are still tens of thousands of homes without power.",
+          "recommendations": 7,
+          "replyCount": 0,
+          "timestamp": 1795886307,
+          "timesPick": false
+        }
+      ],
+      "title": "Leftovers? After Storms and Disruptions, Some Try Thanksgiving Do-Overs.",
+      "byline": "Katie Benner, Mack Liederman and Emma Schartz",
+      "publishedAt": "November 27, 2026",
+      "summary": "Some Americans canceled or postponed Thanksgiving dinners amid power outages and storms. They were rescheduled to Friday, Saturday and beyond.",
+      "section": "us",
+      "thumbnail": "https://static01.nyt.com/images/2026/11/27/multimedia/27nat-thanksgiving-do-over-1-ktwf/27nat-thanksgiving-do-over-1-ktwf-largeHorizontalJumbo.jpg",
+      "modifiedAt": ""
+    },
+    {
+      "source": {
+        "id": "nytimes",
+        "name": "The New York Times",
+        "domain": "nytimes.com"
+      },
+      "url": "https://www.nytimes.com/2026/11/27/books/review/the-end-of-everything-m-john-harrison-book-club.html",
+      "totalComments": 3,
+      "comments": [
+        {
+          "name": "R. Grant Steen",
+          "location": "Chapel Hill, NC",
+          "body": "I really struggled with this book….\nI wanted to like it, because the SF genre has some wonderful books that have never been recognized with critical acclaim and because, at least to my mind, the Booker Prize has a checkered history, alternately rewarding unintelligible books and spectacular books.\nI tried to like it, by reading ahead about the author and even by dipping into some of the published reviews (not my usual practice!).  I looked for some of the sparkling sentences that one of the reviewers noted, and I tried not to over-analyze the shifting descriptions of the nature of the invading aliens.  I read while actively reserving judgement, reasoning that the varying alien descriptions were simply a manifestation of various unreliable narrators.\nBut I didn’t like it.  The narrative was sparse, even for a short novel, and the descriptions of the aliens were so wildly divergent that it was like each chapter was written by a different author.  Each chapter was more or less internally consistent, but the relationship between chapters seemed entirely random, as if the author forgot what he had already written when he started a new chapter.  I did not find the world-building ambitious or even convincing, and the characters were more like walking metaphors that functioning people.  The book did successfully create a mood, but the predominant mood was one of regret",
+          "recommendations": 0,
+          "replyCount": 0,
+          "timestamp": 1795894747,
+          "timesPick": false
+        },
+        {
+          "name": "K Gray",
+          "location": "Houston",
+          "body": "Reading this novel kept reminding me of all the others that should have been recognized with similar accolades from prior decades. I would love to see that list from other readers to compare my own to them. As for this one, the creation and then continuation of a world built on ambiguity and dread comes straight from the Cthulhu master himself, and in many places felt to me like a rewrite of some of those stories.",
+          "recommendations": 0,
+          "replyCount": 0,
+          "timestamp": 1795840285,
+          "timesPick": false
+        }
+      ],
+      "title": "Book Club: Read ‘The End of Everything,’ by M. John Harrison, With the Book Review",
+      "byline": "MJ Franklin",
+      "publishedAt": "November 27, 2026",
+      "summary": "In December, the Book Review Book Club will read and discuss Harrison’s Booker Prize-winning novel, about a strange future where aliens have invaded Earth.",
+      "section": "books",
+      "thumbnail": "https://static01.nyt.com/images/2026/11/27/books/27TBR-the-endof-everything-book-club/27TBR-the-endof-everything-book-club-largeHorizontalJumbo.jpg",
+      "modifiedAt": ""
+    },
+    {
+      "source": {
+        "id": "wsj",
+        "name": "The Wall Street Journal",
+        "domain": "wsj.com"
+      },
+      "url": "https://www.wsj.com/opinion/pepperand-salt-8f06f1d9",
+      "title": "Pepper…and Salt",
+      "byline": "",
+      "summary": "Pepper…and Salt",
+      "section": "Opinion",
+      "thumbnail": "https://opinion-images.wsj.net/im-78834435/social",
+      "modifiedAt": "2026-11-28T05:00:00.000Z",
+      "publishedAt": "2026-11-28T05:00:00.000Z",
+      "totalComments": 3,
+      "comments": [
+        {
+          "name": "Carl Book",
+          "location": "",
+          "body": "Let me  have my shell back.  I feel silly in this outfit.",
+          "recommendations": 0,
+          "replyCount": 0,
+          "timestamp": 1795877480,
+          "timesPick": false
+        },
+        {
+          "name": "Ray Woodcock",
+          "location": "",
+          "body": "“Biggest dust devil I’ve ever lived through!”",
+          "recommendations": 0,
+          "replyCount": 0,
+          "timestamp": 1795875864,
+          "timesPick": false
+        },
+        {
+          "name": "Kenneth Johnson",
+          "location": "",
+          "body": "Alternative caption:\n\n\"When was your foreclosure?\"",
+          "recommendations": 1,
+          "replyCount": 0,
+          "timestamp": 1795844103,
+          "timesPick": false
+        }
+      ]
+    }
+  ]
+}
