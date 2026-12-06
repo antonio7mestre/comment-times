@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-06T21:09:22.994Z",
+  "generatedAt": "2026-12-06T21:33:25.597Z",
   "days": [
     "2026-12-05",
     "2026-12-06"
@@ -11,9 +11,9 @@
     "todayOnly": false,
     "commentLimit": 8,
     "commentsToStore": 8,
-    "windowEnd": "2026-12-06T21:08:21.597Z",
+    "windowEnd": "2026-12-06T21:32:23.556Z",
     "windowHours": 24,
-    "windowStart": "2026-12-05T21:08:21.597Z"
+    "windowStart": "2026-12-05T21:32:23.556Z"
   },
   "sources": [
     {
@@ -40,13 +40,22 @@
         "domain": "nytimes.com"
       },
       "url": "https://www.nytimes.com/2026/12/06/us/politics/chuck-schumer-retiring-2028.html",
-      "totalComments": 1847,
+      "totalComments": 1849,
       "comments": [
+        {
+          "name": "The Tennessean",
+          "location": "Memphis",
+          "body": "The party was handed the chance of a lifetime to undo some of the tremendous longstanding damage Trump wrought on the country and the world in his second term, some effects of which will outlive us. I hope Schumer, in his determination to \"retire on his own terms,\" doesn't squander the chance to take advantage of the Democratic majority by introducing as much legislation as possible to help American people. Even if it fails, Americans will see that the party made an effort while they could.",
+          "recommendations": 3,
+          "replyCount": 0,
+          "timestamp": 1796592249,
+          "timesPick": false
+        },
         {
           "name": "genej",
           "location": "Minnesota",
           "body": "Thank you. It IS time to turn the reins of power to the next generations, I hope MANY others follow your lead on this. Now, please, be as progressive and helpful to Americans as you can in your final two years. Enjoy your retirement.",
-          "recommendations": 0,
+          "recommendations": 4,
           "replyCount": 0,
           "timestamp": 1796591290,
           "timesPick": false
@@ -55,7 +64,7 @@
           "name": "Curious",
           "location": "Virginia",
           "body": "maybe everyone can find hope during our holiday season and acknowledge Mr. Schumer for bringing many victories during the midterms. Kudos for all his good deeds despite his many human flaws.",
-          "recommendations": 0,
+          "recommendations": 2,
           "replyCount": 0,
           "timestamp": 1796591160,
           "timesPick": false
@@ -64,7 +73,7 @@
           "name": "The Tennessean",
           "location": "Memphis",
           "body": "What is so radical about progressive ideas? I hesitate to call them progressive even. We're asking that our basic human needs be met. Millennials and Gen Z want to be healthy. They want food, clothes, housing, a car, a kid, an education,  maybe even a vacation, while working ONE job. And they want this without risking financial ruin if one bad thing happens. That is not unreasonable in the richest country in the world. Yet any time a politician suggests we change legislation to make these things possible, \"moderate\" Democrats call it radical and dangerous. That seems like an extremely low bar indeed. What should our kids expect? Nothing? Working three jobs?",
-          "recommendations": 3,
+          "recommendations": 9,
           "replyCount": 0,
           "timestamp": 1796590635,
           "timesPick": false
@@ -73,7 +82,7 @@
           "name": "Jeff",
           "location": "Au",
           "body": "His comment about being free of political pressure this term sounds rather ominous, because the political pressure is all tending in the direction of wanting him being more left wing, radical and aggressive.  \n\nChuck has freed himself from earthly concerns and now is free to be as weak and centre right as he likes, and support Israel at all costs.  He’s free to be the mildest version of himself",
-          "recommendations": 3,
+          "recommendations": 4,
           "replyCount": 0,
           "timestamp": 1796589799,
           "timesPick": false
@@ -82,7 +91,7 @@
           "name": "Melissa",
           "location": "Ogden UT",
           "body": "The people have spoken. It's time for change from within both parties - we are hungry for those that are not beholden to foreign nations or corporations.",
-          "recommendations": 2,
+          "recommendations": 4,
           "replyCount": 0,
           "timestamp": 1796589797,
           "timesPick": false
@@ -91,7 +100,7 @@
           "name": "Saloni Negi",
           "location": "North America",
           "body": "Schumer stepping down at the age of 135, after a hundred year career. Finally some good news from an establishment Dem. Why not step down now, though?",
-          "recommendations": 3,
+          "recommendations": 6,
           "replyCount": 0,
           "timestamp": 1796589793,
           "timesPick": false
@@ -100,18 +109,9 @@
           "name": "aMonster",
           "location": "Vancouver Canada",
           "body": "Why is he sticking around now?  At the most pivotal time when he knows he couldn't win reelection anyway, he is going to do just a bit more damage to the Democrat party before he goes.",
-          "recommendations": 1,
+          "recommendations": 4,
           "replyCount": 0,
           "timestamp": 1796589793,
-          "timesPick": false
-        },
-        {
-          "name": "BHVbum",
-          "location": "Virginia",
-          "body": "Did Senator Schumer realize how strong negative reaction would be, or didn’t he care?",
-          "recommendations": 1,
-          "replyCount": 0,
-          "timestamp": 1796589791,
           "timesPick": false
         }
       ],
@@ -136,7 +136,7 @@
           "name": "Frankie Bagels",
           "location": "NYC",
           "body": "“As Gorsuch told me in a 2024 interview: “We decide the 60, 70 hardest cases in the country every year where lower courts have disagreed. That’s the only point to get a case to the Supreme Court.” In those circumstances, there is room for both disagreement and respect.”\n\nSCOTUS agreed to hear the assault weapons ban case before there was any split among the circuit courts.",
-          "recommendations": 247,
+          "recommendations": 284,
           "replyCount": 0,
           "timestamp": 1796582133,
           "timesPick": false
@@ -145,7 +145,7 @@
           "name": "Jazzbo",
           "location": "NJ",
           "body": "The court has squndered is legitamcy by allowing Clarence Thomas and Sameu Alito be accepting large gifts from politcal operatives under the guise of they have no business before the court.   Everyone is effected by the court decisions.  They should be impeached along with the other Trump cohorts.",
-          "recommendations": 198,
+          "recommendations": 227,
           "replyCount": 0,
           "timestamp": 1796582132,
           "timesPick": false
@@ -154,7 +154,7 @@
           "name": "Cali1969",
           "location": "SF Bay",
           "body": "Not only is this court political, some of its members are glaringly corrupt. So were some past members. Reform is needed, starting from term limits. Applying those limits retrospectively would help rid the court of Thomas, maybe Alito. Limits would have helped Ginsburg retire at the right time? Our lives and society are changing at such a pace the court is permanently out of synch with it. But then so is legislature.",
-          "recommendations": 216,
+          "recommendations": 242,
           "replyCount": 0,
           "timestamp": 1796582132,
           "timesPick": false
@@ -163,7 +163,7 @@
           "name": "M.",
           "location": "Orlando, Florida",
           "body": "This particular court has excelled in making life-changing decisions such as Dodd, presidential immunity and its series of \"emergency docket\" rulings that have allowed Trump to continue with clearly unconstitutional actions, including the hideous ballroom and ICE's continued trampling of the Constitution. Then there's the lies that three of them told when they were confirmed. All said that Roe was settled precedent and all subsequently voted to overturn it. How many women have died because in places like Texas it's now illegal to treat life-threatening pregnancies? The court seemed inclined to overturn laws banning AR-15s, weapons that serve only to commit mass murder. \n\nI agree that stacking the court won't work but it's surely time to reform it through term limits and forced retirement by age 75. I hope a competent Democrat is elected in 2028 and that he or she can replace some of the ideologues sitting on this court.",
-          "recommendations": 171,
+          "recommendations": 191,
           "replyCount": 0,
           "timestamp": 1796582129,
           "timesPick": false
@@ -172,7 +172,7 @@
           "name": "DavidHenry",
           "location": "Concord",
           "body": "\"The Supreme Court is not supposed to be a political institution. \"\n\nWillful ignorance isn't pretty. The GOP wanted Bork, then gave us Scalia, Thomas, Roberts, Alito, and the rest.",
-          "recommendations": 142,
+          "recommendations": 161,
           "replyCount": 0,
           "timestamp": 1796582128,
           "timesPick": false
@@ -181,7 +181,7 @@
           "name": "Wanda",
           "location": "Kentucky",
           "body": "The country is in the same situation as all organizations that are not working properly. Tenure is blamed for poor teachers, but surely poor teachers could be fired well before their 7th year? Disgruntled employees who are likely to harm others, according to Guy de Becker \"The Gift of Fear\" (and he's an expert on those matters and should stop giving advice about vaccines, but that's another issue), are recognizable early on, but supervisors are too cowardly or lazy to fire them. By the time the company and colleagues are so weary of them that they are fired, they sometimes strike back: afer all, like Trump and many of his administration, haven't they been given permission and NOW, this thing, is the reason to let them go?\n\nWe will have a Democratic congress and Trump is starting to lose his hold on the Republicans who will be serving. But it's the Congress that needs to pass some actual legislation to star to address these issues. We think we can't clean up the second amendment (what IS meant by a \"well-regulated militia,\" and how does that justification for originalists, in particular, who insist that we base decisions on the exact wording of the document translate into a right to self-defense that is subject to no national or state or local control at all?) so we don't even try? What language would reassure people that they do have a right to self-defense, and that no one wants to take their guns, but we do need them to be \"well-regulated\"?",
-          "recommendations": 40,
+          "recommendations": 45,
           "replyCount": 0,
           "timestamp": 1796582126,
           "timesPick": false
@@ -190,7 +190,7 @@
           "name": "AlexinDC",
           "location": "Washington, DC area",
           "body": "What a disappointing, and unprincipled, column from David French.  I really thought he was better than this.  \n\nAn Originalist who somehow, magically, ignores that fact that the Founders and the Constitution unequivocally leave defining features of the Supreme Court, including of course its size, to Congress's judgment.  \n\nA proud \"former constitutional litigator\" who makes a simplistic, almost childish, argument that Congress will change the Court with the passing of each political season and willfully ignores the argument that the right of Congress to change the Supreme Court is itself a brake on politicized Court decisions and that the exercise of that right may well lead to moderation on both sides as they confront the consequences of their actions rather than continuing the current deeply corrupt practice of selecting politicized candidates who pretend while fooling no one that they aren't political.  \n\nA seasoned political commentator who pretends that the current Supreme Court is somehow not political.  \n\nMy God, Mr. French, how you have fallen.  Only time will tell whether you descend into full and permanent hackery.  I hope not.",
-          "recommendations": 161,
+          "recommendations": 179,
           "replyCount": 0,
           "timestamp": 1796582125,
           "timesPick": false
@@ -199,7 +199,7 @@
           "name": "whg",
           "location": "memphis",
           "body": "With the current court's decision to ignore stare decisis, it has opened the door to speculation of its political bent.  Add to this the concept of originalism, which requires an 18th century mindset for constitutional interpretation and has caused the Constitution to become a dead document of the 18th century instead of a living document for the 21st.  And while most of the justices of the Supreme Court may appear to be honorable, Alito and Thomas are more than willing to suckle at the teat of wealth, and Kavanaugh and Roberts are outright liars, forgetting the words spoken at their confirmation hearings to push through the conservative  agenda (fewer rights, more god, more guns, and a divine king president).  Unfortunately, packing the Supreme Court will ultimately produce a court whose count surpasses the number of representatives in the House.  And as the final straw, the introduction of term limits for Supreme Court justices would ultimately be overturned by...yep, you guessed it...the Supreme Court.",
-          "recommendations": 38,
+          "recommendations": 44,
           "replyCount": 0,
           "timestamp": 1796582125,
           "timesPick": false
@@ -310,78 +310,78 @@
         "domain": "nytimes.com"
       },
       "url": "https://www.nytimes.com/2026/12/06/climate/port-neches-chemical-trump-waiver-tests.html",
-      "totalComments": 715,
+      "totalComments": 752,
       "comments": [
         {
-          "name": "KJ",
-          "location": "tn",
-          "body": "Those poor parents.\n\nI grew up across the river from a chemical plant. Two young people on our block died from glioblastomas. Several of my immediate family members have been besieged by mental illnesses and cancers, one so rare it was written up in a medical journal. \n\nI used to think the culprit was in our genes. The dangers of exposure weren't well understood then, probably because the harm wasn't immediate. But now we do know. So it boils down to... Does anyone care?",
-          "recommendations": 12,
+          "name": "Alex",
+          "location": "Texas",
+          "body": "Seems like an opportunity to test Texas’s stand your ground law.",
+          "recommendations": 1,
           "replyCount": 0,
-          "timestamp": 1796588361,
+          "timestamp": 1796592720,
           "timesPick": false
         },
         {
-          "name": "Mer",
-          "location": "Virginia",
-          "body": "I was exposed to ethylene oxide working in labs in the 70s. I got cancer twice in my 30s.",
-          "recommendations": 17,
+          "name": "Guido",
+          "location": "NorCal",
+          "body": "That company‘s name is too much like Odorama, the smell technology featured in the John Waters film “Polyester”.",
+          "recommendations": 0,
           "replyCount": 0,
-          "timestamp": 1796588083,
+          "timestamp": 1796592717,
           "timesPick": false
         },
         {
-          "name": "Mary Sweeney",
-          "location": "Trumansburg, NY",
-          "body": "Why should a decision like this be up to one person?",
-          "recommendations": 24,
+          "name": "JCAZ",
+          "location": "Arizona",
+          "body": "Hence, this is why Texas voted blue.",
+          "recommendations": 0,
           "replyCount": 0,
-          "timestamp": 1796587666,
+          "timestamp": 1796592713,
           "timesPick": false
         },
         {
-          "name": "been there",
-          "location": "California",
-          "body": "Consider the suffering to those impacted by cancers, and the health care costs in which we all share.  All to boost profits for the chemical industry.",
-          "recommendations": 18,
+          "name": "Dave",
+          "location": "Baltimore",
+          "body": "Don't worry: RFK Jr. will blame elevated cancer levels on vaccines.",
+          "recommendations": 0,
           "replyCount": 0,
-          "timestamp": 1796587533,
+          "timestamp": 1796592576,
           "timesPick": false
         },
         {
-          "name": "deepharbor",
-          "location": "nh",
-          "body": "The Federal Gov should exempt ALL pollution regulations and let the corporations make as much money as they can, but only in Texas.",
-          "recommendations": 4,
+          "name": "Kathy murphy",
+          "location": "Palm Coast, FL",
+          "body": "Betcha he owns stock in every single one of them.",
+          "recommendations": 0,
           "replyCount": 0,
-          "timestamp": 1796587476,
+          "timestamp": 1796592574,
           "timesPick": false
         },
         {
-          "name": "Casual Observer",
-          "location": "Los Angeles, CA",
-          "body": "Texans are complacent about the few business people who are indifferent to harming others to indulge in greedy impulses, but allowing pollution that kills might not be tolerated.",
-          "recommendations": 6,
+          "name": "Felipe Downey",
+          "location": "New Mexico",
+          "body": "That’s what Texan’s repeatedly voted for..,",
+          "recommendations": 0,
           "replyCount": 0,
-          "timestamp": 1796587471,
+          "timestamp": 1796592573,
           "timesPick": false
         },
         {
-          "name": "Dave M",
-          "location": "Nevada",
-          "body": "So far, trump has loosened regulations on ethylene oxide, cyanide bombs, mercury,formaldehyde and asbestos. None of these are dangerous, it's all a hoax. Let's store all of them at Mar A Lago./s",
-          "recommendations": 24,
+          "name": "Lex A.",
+          "location": "USA",
+          "body": "MAHA! MAHA! Now's the part where RFK Jr. tells us breathing carcinogens helps fight measles.",
+          "recommendations": 0,
           "replyCount": 0,
-          "timestamp": 1796587456,
+          "timestamp": 1796592572,
           "timesPick": false
         },
         {
-          "name": "omartraore",
-          "location": "Heppner, OR",
-          "body": "If there is one throughline for the Trump White House, one principle that governs and explains their actions, it's Profits over People. And person number one is Trump, with his family businesses right behind.",
-          "recommendations": 21,
+          "name": "KxS",
+          "location": "Ottawa",
+          "body": "Trump has raised his game with “spewing carcinogens”. I think we can now assume he is in league with the Devil, as well as his “friend” Putin. Hurry 2028.",
+          "recommendations": 0,
           "replyCount": 0,
-          "timestamp": 1796587448,
+          "timestamp": 1796592572,
           "timesPick": false
         }
       ],
@@ -428,24 +428,6 @@
           "replyCount": 0,
           "timestamp": 1796507008,
           "timesPick": false
-        },
-        {
-          "name": "Richard Schumacher",
-          "location": "The Delighted States of America",
-          "body": "How does this differ from Plumpy'Nut, which has been available since 1996?",
-          "recommendations": 17,
-          "replyCount": 0,
-          "timestamp": 1796506236,
-          "timesPick": false
-        },
-        {
-          "name": "Carleen",
-          "location": "Connecticut",
-          "body": "Donation done!",
-          "recommendations": 8,
-          "replyCount": 0,
-          "timestamp": 1796506231,
-          "timesPick": false
         }
       ],
       "title": "The New 8-Cent Solution to Starvation",
@@ -472,69 +454,6 @@
           "recommendations": 1,
           "replyCount": 0,
           "timestamp": 1796564849,
-          "timesPick": false
-        },
-        {
-          "name": "Mike W",
-          "location": "London",
-          "body": "Comment has been made on the execution of Private  Eddie Slovik, the only American soldier executed for desertion during World War II.  In 'The Victors' (1963), a World War II drama filmed in black & white, written, produced, and directed by Carl Foreman, a truckload of American GIs is ordered to witness the firing squad execution of an unnamed Army deserter in a snowy field in France on Christmas Eve. The grim sequence is juxtaposed against Frank Sinatra’s rendition of \"Have Yourself a Merry Little Christmas\".\nWhile the soldier's name is never spoken in the film - in fact, there is no dialogue in the sequence - the scene was directly based on the real-life execution of Private Eddie Slovik.  It is very powerful cinematography.",
-          "recommendations": 3,
-          "replyCount": 0,
-          "timestamp": 1796506310,
-          "timesPick": false
-        },
-        {
-          "name": "JMA",
-          "location": "NC",
-          "body": "One last comment from me. Hasan murdered his fellow soldiers in cold blood. They didn’t stand a chance, they were unarmed. In one predetermined act, he took *everything* from them and their families. Contrary to what he professes to believe, he will not be a martyr in any sense of the word. It’s time for him to pay the price for his crimes.  As a veteran, myself, my only problem with his execution is he can only die once.",
-          "recommendations": 4,
-          "replyCount": 0,
-          "timestamp": 1796505976,
-          "timesPick": false
-        },
-        {
-          "name": "Mark Grossman",
-          "location": "Minnesota",
-          "body": "The Christa Pike lethal execution horror/fiasco in Tennessee says it all",
-          "recommendations": 6,
-          "replyCount": 0,
-          "timestamp": 1796505962,
-          "timesPick": false
-        },
-        {
-          "name": "NYNY",
-          "location": "NY",
-          "body": "This is 100% sick political theatrics.  A sick spectacle for these manly insecure men.  What are showing our childen. Literally hearing a U.S. Secretary gloat about execution.  ... This is not about the death penalty.  This lowers U.S. methods as terrorist tactics. The killer was a terrorist.  And we went that low for payback. Inviting more terrorism.",
-          "recommendations": 10,
-          "replyCount": 0,
-          "timestamp": 1796505951,
-          "timesPick": false
-        },
-        {
-          "name": "Beth",
-          "location": "San Francisco",
-          "body": "I am opposed to the death penalty because it has a brutalizing and traumatizing effect on so many innocents who are pulled into its orbits, from jurors and judges, to lawyers, to guards and executioners, to family members for whom continued capital proceedings (which stretch for years and often decades longer than murder legal proceedings otherwise would) cause great pain.\n\nWith that being said, if a country is going to have a death penalty, Mr. Hasan did make a tremendous case for being a flagship recipient of the honor.",
-          "recommendations": 3,
-          "replyCount": 0,
-          "timestamp": 1796505934,
-          "timesPick": false
-        },
-        {
-          "name": "Bayou Houma",
-          "location": "Houma, Louisiana",
-          "body": "Prosecutors fond of saying they can convict a ham sandwich  really mean that our law gives them powers to execute any life. Any person's life, guilty or innocent. Even when it was once not uncommon in some cities  to hear some whites boasting of having received a heart or kidney from a black teenager killed in commission of a crime by  an inner city policeman.\n     Future generations may hopefully be persuaded to protect innocent life  wrongly executed, the only sure way being to end legal executions altogether. Even for criminal terrorists like the Fort Hood shooter. For in countries we deem uncivilized like Iran, which hangs children,  civil rights demonstrators,   and mothers, for religious offenses, and hangs them from construction cranes, even there, the Mullahs permit asset or cash restitution for murder instead of only punishment by  execution. \n    A civilized capital punishment to avoid a mistaken execution  might involve similar restitution to society even for terrorist crimes such as  donations of body tissue for medical research, a kidney or other organs for transplants,  and any cash or asset restitution to family survivors short of only wasting another precious life with life saving assets.",
-          "recommendations": 3,
-          "replyCount": 0,
-          "timestamp": 1796505904,
-          "timesPick": false
-        },
-        {
-          "name": "Bud",
-          "location": "New York City",
-          "body": "On the morality of state-level execution, I think that there is a category of heinous, reprehensible, vicious murders (and some other crimes, like treason) that require the death penalty. It is saying, \" look, in order to have a civilized, safe community, we have a red line for conduct that you Must Not Cross, and if you do, you will not be allowed to live among us any more.\"  To not have this view, is immoral and disrespectful of life. It would be saying to the wanton murderer or  child-torturer, \"what you did was bad, but not that bad, so we'll keep you locked up with good meals, a warm place to sleep, and good entertainment.\"  That is immoral. \nI must add that I am against the way we practiced executions over the past hundred years, with extreme racial prejudice and poor legal practices against accused, including fabricated evidence by DA's.  But there are a handful of cases where there is no doubt of who committed a crime, as with the Major in this case, and the crime is so horrific, that I say this person no longer qualifies to be here.  \nI do not believe in deterrence, or revenge...these are false characteristics.....just removing the person from among the living.\nAs to the method, I am amazed that the results from 175+ volunteers a DAY who are calmly  'executed', namely those who overdose opioids, are not put to practical use: why not have an injection ten times the known lethal dose on the street injected into the person needing execution?  \nWe can do better.",
-          "recommendations": 0,
-          "replyCount": 0,
-          "timestamp": 1796505880,
           "timesPick": false
         }
       ],
@@ -604,7 +523,7 @@
           "name": "Inland Empire Clippers",
           "location": "Southern California",
           "body": "Huang needs to be subpoena again once Democrats control Congress and ask under oath who allowed and benefitted from selling advance microchips to Chinese government affiliates.\n\nDanm the affairs, over 700,000 nvidia advanced microchips may have end up in China,  and many were diverted to their own military and  Iran and use to attack US military bases.\n\nThis is treason for profit.",
-          "recommendations": 5,
+          "recommendations": 6,
           "replyCount": 0,
           "timestamp": 1796509222,
           "timesPick": false
@@ -613,7 +532,7 @@
           "name": "Saloni Negi",
           "location": "North America",
           "body": "Nvidia chips have been found in Russian drones used to kill Ukrainians. The company should rot, along with Jensen Huang.",
-          "recommendations": 10,
+          "recommendations": 11,
           "replyCount": 0,
           "timestamp": 1796509222,
           "timesPick": false
@@ -622,7 +541,7 @@
           "name": "Pat",
           "location": "NJ",
           "body": "Since the current FBI and DOJ won't do anything, NYS AG Letitia James must investigate and possibly arrest Jensen Huang and Howard Lutnick for securities fraud, which, thankfully, are part of her legal powers.",
-          "recommendations": 5,
+          "recommendations": 6,
           "replyCount": 0,
           "timestamp": 1796509103,
           "timesPick": false
@@ -642,45 +561,18 @@
         "name": "The New York Times",
         "domain": "nytimes.com"
       },
-      "url": "https://www.nytimes.com/2026/12/05/opinion/anthropic-ai-panic-research.html",
-      "totalComments": 408,
+      "url": "https://www.nytimes.com/2026/12/06/business/nfl-packers-games-cost.html",
+      "totalComments": 371,
       "comments": [
         {
-          "name": "Helena",
-          "location": "Canada",
-          "body": "I appreciate this article and the context it is meant to provide,  but it is framed in a way that suggests we are all fools to \"fall for\" non-stop warnings and signs of AI cyberattacks. The Canadian government was attacked this week. There have been numerous attacks on various companies where we get notifications that our data has been breached. Bill Gates has been talking about how we should expect more impactful cyberattacks that will hurt us from bad actors using AI tools. So who is accountable for ensuring we and our data and our systems are safe? No one trusts, nor should they at this point, the leaders of the tech companies and the Rich bros who seem to see this as a game to play with China and/or who seem to profit of the AI boom. Let's hope the new Congress will get some smart people to consult with and put proper boundaries, guidelines and consequences/penalties in place if these AI models do harm. Everything else that can be unsafe is regulated - food, drugs, airlines, roads, so why wouldn't this technology be?",
-          "recommendations": 32,
+          "name": "Dave",
+          "location": "Pa",
+          "body": "I don’t understand why people get so wound up cheering for a team that they have no share in the ownership of.  They spend so much money on a team that’s owned by some rich guy and on top of it they pay to advertise for that team by buying T-shirts and other accessories.",
+          "recommendations": 0,
           "replyCount": 0,
-          "timestamp": 1796504917,
+          "timestamp": 1796592063,
           "timesPick": false
         },
-        {
-          "name": "Good Reason",
-          "location": "Silver Spring, MD",
-          "body": "It is time to make frontier labs cooperate on alignment, monitorability, interpretability, and control. Force them into a joint Manhattan Project to determine if humans can keep control of AI and if so, how. If we can't, then AI must not be deployed.",
-          "recommendations": 14,
-          "replyCount": 0,
-          "timestamp": 1796504910,
-          "timesPick": false
-        }
-      ],
-      "title": "The Fake A.I. Freakout We Fall for Every Time",
-      "byline": "Zeynep Tufekci",
-      "publishedAt": "December 5, 2026",
-      "summary": "Imminent A.I. apocalypse may not be real, but the profits sure are.",
-      "section": "opinion",
-      "thumbnail": "https://static01.nyt.com/images/2026/12/06/multimedia/05Tufekci-lfgw/05Tufekci-lfgw-largeHorizontalJumbo.jpg",
-      "modifiedAt": ""
-    },
-    {
-      "source": {
-        "id": "nytimes",
-        "name": "The New York Times",
-        "domain": "nytimes.com"
-      },
-      "url": "https://www.nytimes.com/2026/12/06/business/nfl-packers-games-cost.html",
-      "totalComments": 370,
-      "comments": [
         {
           "name": "Lost In Space Force",
           "location": "MA",
@@ -742,15 +634,6 @@
           "recommendations": 2,
           "replyCount": 0,
           "timestamp": 1796585391,
-          "timesPick": false
-        },
-        {
-          "name": "Nevdeep",
-          "location": "Dayton OH",
-          "body": "Hamilton County voters in Cincinnati are saddled with the cost of the Bengals Stadium. Charity for billionaires. The tired old ploy of packing and leaving a city never fails. On game day, bars in Cincinnati open at 5am. I wonder if any of the patrons even remember the game. Does the $1800 amount include the bar tab at 5am. What a waste of money.",
-          "recommendations": 2,
-          "replyCount": 0,
-          "timestamp": 1796584726,
           "timesPick": false
         }
       ],
@@ -814,13 +697,67 @@
         "domain": "nytimes.com"
       },
       "url": "https://www.nytimes.com/2026/12/06/business/kohls-holiday-shopping-chief-executive.html",
-      "totalComments": 343,
+      "totalComments": 350,
       "comments": [
+        {
+          "name": "Darlene",
+          "location": "CT",
+          "body": "Been a Kohl's shopper for years. I like that they have petites and their shoe department. I must say though their shoe department has suffered from understaffing in recent years which shows. When I first started shopping in Kohls, everything was well taken care of. I liked everything about them, especially their return policy. Then covid happened and it seemed to go downhill (I think Covid affected many stores).  Their online sales was a mess during Covid. Until recently all departments were very disorganized and the store's appearance was a mess. I ended up shopping online instead and Kohl's online was helpful but still had a lot of issues. Now it looks like they are attempting to straighten it out a bit, but still a limited selection and some disorganization in the shoe department. If they could get that straightened out and improve selection It would be beneficial to them and their customers.",
+          "recommendations": 0,
+          "replyCount": 0,
+          "timestamp": 1796592582,
+          "timesPick": false
+        },
+        {
+          "name": "DCM",
+          "location": "Nevada",
+          "body": "I have shopped Kohl mail orders for a few appliances.  They have good sales with some prices lower than Walmart.   I have made Amazon returns and notice how the store is neat and orderly and pick up something from Sephora while I'm there.",
+          "recommendations": 0,
+          "replyCount": 0,
+          "timestamp": 1796591995,
+          "timesPick": false
+        },
+        {
+          "name": "Artista",
+          "location": "San Jose",
+          "body": "As a petite woman it’s getting harder to find clothes that fit me. I hope they bring back petite sizes!",
+          "recommendations": 1,
+          "replyCount": 0,
+          "timestamp": 1796591877,
+          "timesPick": false
+        },
+        {
+          "name": "BRIAN from Ottawa",
+          "location": "Ottawa, Ontario",
+          "body": "As Canadian shoppers, we have a special place for Kohl's in our hearts, as they and JCPenney were the last major chains left for those of us living close to the NY State North Country.  We haven't been to the US for over two years now, and memories of messy stores and a lack of cashiers remain burned in our memory. Great news about the new CEO righting the ship and the stores becoming a better go-to shopping chain.  Someday we might return and hope the improvements continue.",
+          "recommendations": 3,
+          "replyCount": 0,
+          "timestamp": 1796591778,
+          "timesPick": false
+        },
+        {
+          "name": "Cindy Quinn",
+          "location": "Portland Maine",
+          "body": "Our local Kohl’s had become such a tangle of merchandise that looked like it had been tossed onto the shelves that I gave up frequenting  what had been my go to shopping location. I am hopeful that the promised changes will lure me back.\nOne other sorely needed change is to speed up the checkout process by moving the Amazon return process away from the cash registers where the overworked cashiers can barely keep up with ringing up sales while dealing with the demands of Amazon customers.",
+          "recommendations": 6,
+          "replyCount": 0,
+          "timestamp": 1796591659,
+          "timesPick": false
+        },
+        {
+          "name": "Bill",
+          "location": "Chicago/Milwaukee",
+          "body": "I’m glad to see Kohls getting back to basics…was already a great store trying to give hard-working people good prices.  The clean up would make this much more accessible to a larger base.  Well done.",
+          "recommendations": 4,
+          "replyCount": 0,
+          "timestamp": 1796591526,
+          "timesPick": false
+        },
         {
           "name": "Debra, formerly from NYC",
           "location": "formerly from NYC",
           "body": "I shop online a lot but when I need something particular, I’ll go to Kohl’s.  With online, things that you need quickly may wind up being changed to the next morning.  \n\nWith Kohl’s, you’re there and like it says in the article, all of the cashiers are up front and if you want to check out yourself, you can do that, too.\n\nI wish for the best for Mr. Bender.",
-          "recommendations": 1,
+          "recommendations": 7,
           "replyCount": 0,
           "timestamp": 1796590988,
           "timesPick": false
@@ -832,60 +769,6 @@
           "recommendations": 1,
           "replyCount": 0,
           "timestamp": 1796590986,
-          "timesPick": false
-        },
-        {
-          "name": "OpinionA-Z",
-          "location": "Virginia",
-          "body": "The Kohls in Charlottesville, VA suffers, or suffered from a lack of merchandise.  I stopped shopping there for this reason.  I will re-visit and see if that has changed.",
-          "recommendations": 1,
-          "replyCount": 0,
-          "timestamp": 1796590854,
-          "timesPick": false
-        },
-        {
-          "name": "Keith",
-          "location": "Ann Arbor, MI",
-          "body": "I've always found shopping at Kohl's in Ann Arbor, MI to be a pleasurable experience with none of the problems mentioned in this article. Maybe, it's an outlier.",
-          "recommendations": 2,
-          "replyCount": 0,
-          "timestamp": 1796590622,
-          "timesPick": false
-        },
-        {
-          "name": "B",
-          "location": "NJ",
-          "body": "Used to love this store - it felt cozy and affordable in the 2000s. In recent years it feels more like a depressing discount store and yes, the mess and chaos became a thing including the Amazon return section. Fitting rooms are boarded up, merchandise feels low quality and out of style, and the cattle chute-style registers with walls of impulse purchase items feel cheap and off-putting. Really hoping it can be restored to what it used to be. Was a nice option for mid-level shopping.",
-          "recommendations": 10,
-          "replyCount": 0,
-          "timestamp": 1796590512,
-          "timesPick": false
-        },
-        {
-          "name": "Dave R",
-          "location": "San Francisco",
-          "body": "This is great, Mr. Bender clearly knows what to do and what attracts or repels customers. A lot of retailers would be wise to pay attention instead of making excuses or hiring CEOs to downsize.",
-          "recommendations": 4,
-          "replyCount": 0,
-          "timestamp": 1796590439,
-          "timesPick": false
-        },
-        {
-          "name": "Bill Wild",
-          "location": "Co",
-          "body": "I've given up on Kohls for men's clothing and foot ware. Selection is limited and quality is often poor. I buy mostly at thrift stores now to save money, cut waste and avoid feeding the capitalist beast. Buying new or used, I find LL Bean is expensive but worth it. Lands End is a good blend of price and quality, plus I can order odd sizes or lengths on new items. Columbia is great for outerwear. REI for new, quality running shoes.",
-          "recommendations": 3,
-          "replyCount": 0,
-          "timestamp": 1796590272,
-          "timesPick": false
-        },
-        {
-          "name": "MGS",
-          "location": "Michigan",
-          "body": "To Mr. Bender: Bring back the Kohl's card. I don't want a Capitol One card that replaced the store's own. Since that change I haven't shopped at Kohl's. Bring me back as a customer and re-offer your own card.",
-          "recommendations": 3,
-          "replyCount": 0,
-          "timestamp": 1796590136,
           "timesPick": false
         }
       ],
@@ -904,78 +787,78 @@
         "domain": "nytimes.com"
       },
       "url": "https://www.nytimes.com/2026/12/06/opinion/pride-and-prejudice-jane-austen.html",
-      "totalComments": 300,
+      "totalComments": 315,
       "comments": [
         {
-          "name": "Mike Gascoigne",
-          "location": "Illinois",
-          "body": "IMO the best Jane Austen book is the film EMMA. by Autumn de Wilde. For some reason I struggle to understand her novels but I have found several of the movies made from her books to be excellent. The Pride and Prejudice with Keira Knightley. Need to see the Sense and Sensibility with Emma Thompson. Probably won't revisit her books though.",
-          "recommendations": 0,
-          "replyCount": 0,
-          "timestamp": 1796591186,
-          "timesPick": false
-        },
-        {
-          "name": "gloso",
-          "location": "bunker",
-          "body": "The saddest part of human life is that people teach that literature matters.  It's worse than a child dying.",
-          "recommendations": 0,
-          "replyCount": 0,
-          "timestamp": 1796591112,
-          "timesPick": false
-        },
-        {
-          "name": "Martha",
-          "location": "Geneva",
-          "body": "The best version of Pride and Prejudice was the 1995 version with Colin Firth as Darcy, Jennifer Ehle as Elizabeth Bennet, and a superb David Bamber as Mr Collins.  All others pale in comparison.",
-          "recommendations": 4,
-          "replyCount": 0,
-          "timestamp": 1796590777,
-          "timesPick": false
-        },
-        {
-          "name": "Maria",
-          "location": "Portugal",
-          "body": "Relax this is one more version. There is value in being different and having new spots of attention. And it has plenty of comedy. And a lot of very good actors (with a super Colleman). Have you really see the series?",
-          "recommendations": 2,
-          "replyCount": 1,
-          "timestamp": 1796590670,
-          "timesPick": false
-        },
-        {
-          "name": "Sybil",
-          "location": "Mercer Island",
-          "body": "This very odd Elizabeth is supposed to be falling in love with...River Cartwright?   \nWhen we began watching Episode 1, I vowed to suspend disbelief, but twas to no avail.",
-          "recommendations": 5,
-          "replyCount": 0,
-          "timestamp": 1796590282,
-          "timesPick": false
-        },
-        {
-          "name": "Seal Team Sith",
-          "location": "Verdi, Nevada USA",
-          "body": "just finished all six episodes of the 2026 Pride and Prejudice series on Netflix and I very much enjoyed it.  I have no problem with the romantic slant, and I found plenty of humour from Elizabeth's wacko mother, to Parson Collins.  There was much more depth to Lydia's misadventures, and I thought the slow realization for Elizabeth that she was very much wrong in her judgment of Mr. Darcy was done well.  It seems some do not agree with me, and dislike the new adaptation, but I found it true to Jane Austen's writing and very entertaining.",
-          "recommendations": 6,
-          "replyCount": 0,
-          "timestamp": 1796590276,
-          "timesPick": false
-        },
-        {
-          "name": "anonymouse",
-          "location": "underfoot",
-          "body": "How many more adaptations of the same book do we really need. There's the miniseries with Jennifer Ehle and Colin Firth. That hit it right on the money. \n\nThere's the movie with Kiera Knightly and Matthew Macfadyen. Not quite on the money but watch it for Donald Sutherland as the long-suffering sardonic Mr. Bennett.\n\nThere are a few variations, with zombies or as a murder mystery (Death Comes to Pemberley, that one's good) and several modern-day adaptations, but I think at this point everyone can just stop and go find something else to adapt or maybe come up with an original idea?",
+          "name": "Betty Boop",
+          "location": "California",
+          "body": "I loved the naturalistic version with Kiera Knightly and Matthew Mcfaydon. Donald Sutherland  was fantastic. The cinematography was outstanding. Tom Hollander as Mr. Collins was spot on hilarious. Judi Dench as Lady Catherine was suitably imperious. I do like the latest cast but wish the film had better cinematography.",
           "recommendations": 2,
           "replyCount": 0,
-          "timestamp": 1796590196,
+          "timestamp": 1796592345,
           "timesPick": false
         },
         {
-          "name": "Carol W.",
-          "location": "Oregon",
-          "body": "Couldn't agree with you more.  The current rendition of \"Pride and Prejudice\" on Netflix is dull and boring in spite of the heroic efforts of Olivia Coleman whom I adore.  Not even she can save this, even as they put the lines of other characters in the book as hers.  Such a disappointment.  One wonders at the motivation of the screenwriters, directors and so on.  Austen's satire and language are priceless.  Her books have remained among the top ten sellers for over two hundred years.  Why we may ask?  Look at the books.  There are no he said, she said.  It is all dialogue.  Characters shaped by their dialogue.  What a feat and a new invention back then (except in plays).  The rhythm of her language  is brilliant.  Just read this phrase out loud, \"It is a truth universally acknowledged, that a single man in possession of a good fortune, must be in want of a wife.\"  Don't try to fix what isn't broken.",
-          "recommendations": 4,
+          "name": "Howard Schneider",
+          "location": "Rego Park, N.Y.",
+          "body": "Way back in the 1970s I took a college course on the nineteenth-century British novel. \"Pride and Prejudice\" (published in 1813), as I recall, wasn't on the reading list. Constance Grady's essay suggests why it was omitted: Jane Austen's marvelous novel was too playful, too witty for academia. (I do want to point out that my teacher, despite that regrettable exclusion, was otherwise quite good). I might be an old geezer nowadays, but I still like to recommend splendid novels to anyone who seems interested. The first one I always suggest is \"Pride and Prejudice.\" Those who take me up on it have never complained.\n     Incidentally, there was a 1940 movie version of the book that contained humor and pathos. It starred Laurence Olivier and Greer Garson and the script was co-written by Aldous Huxley. What's not to like?",
+          "recommendations": 0,
           "replyCount": 1,
-          "timestamp": 1796589921,
+          "timestamp": 1796592299,
+          "timesPick": false
+        },
+        {
+          "name": "Wilma",
+          "location": "The Netherlands",
+          "body": "I don’t usually watch the adaptations of books I read and loved. I did make an exception for the 1995 adaptation as it seemed to take enough time to tell a rounded version of the story (it did). In Pride and Prejudice the wit and lively nature of Elizabeth is very important for the romance plot. It is what draws Darcy to her, she provokes him in many ways. Their personalities bring out new qualities in the other so that together they are more than the sum of their parts. That is an highly romantic ideal and I haven’t watched Bridgerton either, but that’s also very important in the original books that Julia Quinn wrote (as was the wit in the series, the heroines were very much evoking Elizabeth Bennett in that sense). So it’s sad to hear that these adaptations have turned out to be so flat and devoid of fun.",
+          "recommendations": 2,
+          "replyCount": 0,
+          "timestamp": 1796592179,
+          "timesPick": false
+        },
+        {
+          "name": "Sean",
+          "location": "Croton On Hudson",
+          "body": "The 1940 version with Greer Garson and Laurence Olivier emphasizes the humor and thereby makes it more romantic - the proper balance of same.  In the articles about the most recent version I can’t recall mention of the 1940 one.  It is not the only one with value, but is arguably the best.",
+          "recommendations": 1,
+          "replyCount": 0,
+          "timestamp": 1796592087,
+          "timesPick": false
+        },
+        {
+          "name": "Stephen",
+          "location": "Altadena CA",
+          "body": "The author overlooks my favorite adaptation, the slightly darker, moody, more brooding 1995 Roger Mitchell take on “Persuasion.” That one avoided some of the novel’s plot pitfalls, and made convenient use of the dim, vapid, vain, foppish father as comic relief, while allowing Anne to carry her quiet torch for a Wentworth character (Ciaran Hinds) shaped as much by Maryatt, C.S. Forester, and Patrick O’Brian as by Austen. But then, Jane’s brother Frank was one of Nelson’s captains, rose to Admiral of the Fleet, and was not only the model for Wentworth, but one of the models for Horatio Hornblower and Jack Aubrey.",
+          "recommendations": 0,
+          "replyCount": 0,
+          "timestamp": 1796591909,
+          "timesPick": false
+        },
+        {
+          "name": "LFS",
+          "location": "San Francisco",
+          "body": "I found the recent Pride and Prejudice tedious to watch because of the  dour tone.  No tongue in cheek humor here. And as an aside, I found the leading lady completely miscast.",
+          "recommendations": 2,
+          "replyCount": 0,
+          "timestamp": 1796591630,
+          "timesPick": false
+        },
+        {
+          "name": "Marjie",
+          "location": "Callaway, VA",
+          "body": "Certainly, I’ve had loads of fun on this rainy weekend reading the wide range of comments - from angry & insulted & perplexed to delighted & insightful & full of praise - on this and other forums. I have only a few comments myself: I’d have asked Emma Corrin to put on about 8 lbs. for this film and her wigmakers to keep the bangs straight and relegate the curls to the back of her head, and I’d put Rufus Sewell in every scene. This was favorite Mr. Bingley and favorite Mrs. Bennet - in other versions, both made me cringe. I’m old enough to be Jack Lowden’s granny, so no ill words about my boy! And change is good. Just as the versions change, so do the generations. The good news is that all of this debate has catapulted the 2026 version to #1. Finally, if you’re one who can accept change, take a gander at the delightful “The Other Bennet Sister.”",
+          "recommendations": 0,
+          "replyCount": 0,
+          "timestamp": 1796591597,
+          "timesPick": false
+        },
+        {
+          "name": "Bobbe",
+          "location": "Westchester County, NY",
+          "body": "I'll just agree to disagree regarding Netflix's version.  I find it both amusing and romantic.  I wonder if the people who hate it so instantly do a disservice by judging so hastily. There is definite chemistry between numerous characters developed over the course of the show.  The only negative is the casting of black actors in a time when slavery and its injustices were rampant. While my fav will always remain the P&P with Colin Firth, I was relieved to find something fun and interesting to watch.  The filming is also beautiful.",
+          "recommendations": 1,
+          "replyCount": 0,
+          "timestamp": 1796591488,
           "timesPick": false
         }
       ],
@@ -1000,7 +883,7 @@
           "name": "Dennis Martin",
           "location": "Tolland, CT",
           "body": "The rise of \"populist\" regimes in America and Europe is due to 1) the persistent racism of the white population in the US reignited by the their immanent loss of majority status and aggrivated by the increase of non-white illegal immigration and  2) Europe's reawakened racism caused by war driven emigration into Europe.\nThere is really no need to look for any other explanation.",
-          "recommendations": 0,
+          "recommendations": 3,
           "replyCount": 0,
           "timestamp": 1796590617,
           "timesPick": false
@@ -1009,7 +892,7 @@
           "name": "Lisa",
           "location": "Nashville TN",
           "body": "Oh, stop. Stop lecturing us. It's so condescending. If I had $1 for every NYT op-ed telling Dems what they need, should, must do -- or the ones telling us don't do THAT, do THIS instead -- I'd be as rich as Elon. Republicans are never treated this way. It's always observational. Always, oh look at this Republican doing this thing. Why the paternalistic tone? Democrats just had a historic, generational midterm election win. They obviously know what to do. Donald Trump barely eked out a win in November 2024 and it was all \"vibe shift! MAGA forever! Woke is dead!\" Just stop it. Stop embarrassing yourselves.",
-          "recommendations": 4,
+          "recommendations": 15,
           "replyCount": 0,
           "timestamp": 1796590615,
           "timesPick": false
@@ -1018,7 +901,7 @@
           "name": "The Elders",
           "location": "Calm, Cool & Collected",
           "body": "Sorry.  In the 21st technological century there is NO WAY a polyglot liberal democracy of 340,000,000 can provide the environment whereby 3/4 of the adult population is gainfully employed with enough perceived upward mobility to engender satisfaction.  A Finland of 6 million?  Sure.  But not France, not Britain, not Spain, not Germany and DEFINITELY not the US.  We are seeing the indicators of this sobering development in the present day.  It will grow ever more glaring.  Our cohort is hoping the final flashpoint is a decade away; maybe.  But it IS coming and all the smug liberals will be the first to call for a fascist response. We almost hope to be around to see that.",
-          "recommendations": 0,
+          "recommendations": 2,
           "replyCount": 0,
           "timestamp": 1796590614,
           "timesPick": false
@@ -1027,7 +910,7 @@
           "name": "Greg Ballantyne",
           "location": "Maryland",
           "body": "The very LAST thing anyone needs is a clueless headline like \"What Liberals Need is a Little Sobering Up\". The vast countrywide smackdown and utter repudiation of all things Trump signals a chance to salvage what may be left of the USA from insanity and determined psychotic destruction, and calls for CELEBRATION.",
-          "recommendations": 2,
+          "recommendations": 9,
           "replyCount": 0,
           "timestamp": 1796590614,
           "timesPick": false
@@ -1036,7 +919,7 @@
           "name": "Otis Tarnow-Loeffler",
           "location": "Los Angeles",
           "body": "What liberals need is to stretch out now, get ready, for the fight has just begun.",
-          "recommendations": 1,
+          "recommendations": 5,
           "replyCount": 0,
           "timestamp": 1796590614,
           "timesPick": false
@@ -1045,7 +928,7 @@
           "name": "Anonymous",
           "location": "Los Angeles",
           "body": "Less concerned about the performative Jan 6 rioters than I am about the bail reform laws that have kept dangerous people on the street and claimed the lives of countless women. \nLiberals need to legislate with common sense or their good fortune may fade by election.",
-          "recommendations": 0,
+          "recommendations": 1,
           "replyCount": 0,
           "timestamp": 1796590613,
           "timesPick": false
@@ -1063,7 +946,7 @@
           "name": "DD in LA",
           "location": "CA",
           "body": "“ Most fundamentally, Trump returned to office, after Jan. 6, when he should have been regarded as legally ineligible as an insurrectionist and as politically unacceptable. More than half of Republicans profess to believe he won the 2020 election, most Republican politicians are unwilling to say otherwise”\n\nThis is the truth that tells us we’re not out of the woods yet. Half the country, oodles of people you deal with everyday, voted for this insurrectionist. One blue election helps, but can’t vitiate the harm done to this country by returning him to office. \n\nI still don’t trust my fellow Americans. The average Republican is a traitor to our Constitution, deserving of our scorn for more than one election. I move through my life like a human in Invasion of the Bodysnatchers, wondering when these cryptic fascists will reemerge, this time determined to stay.",
-          "recommendations": 1,
+          "recommendations": 3,
           "replyCount": 0,
           "timestamp": 1796590612,
           "timesPick": false
@@ -1189,7 +1072,7 @@
           "name": "Olivia",
           "location": "Southern Humboldt, Calif",
           "body": "Great article!  We Americans really need a lot more education in  topics like these from reputable sources like the NYT.  Otherwise we are quagmired in fluffy unreal propaganda portrayals of our country as being the hero of the world, existing only to help and correct other countries so they can be better.   Thank you!",
-          "recommendations": 230,
+          "recommendations": 232,
           "replyCount": 0,
           "timestamp": 1796519235,
           "timesPick": false
@@ -1198,7 +1081,7 @@
           "name": "Kingston",
           "location": "Columbia County NY",
           "body": "Thank gawd for journalists. Thank gawd The United States has and will continue to have great journalists that are going to forever make Trump sweat.",
-          "recommendations": 228,
+          "recommendations": 230,
           "replyCount": 0,
           "timestamp": 1796516213,
           "timesPick": false
@@ -1207,7 +1090,7 @@
           "name": "Will",
           "location": "Sydney",
           "body": "Re Chile & Allende, not quite: Allende certainly offended American sensibilities with his extreme left-wing policies (remember, this was the high tide of socialism worldwide - it would recede ever after following North Vietnam’s win in 1975), but he was probably not a Communist. Where the liberal history gets it wrong is that Allende never won a majority. President Frei allowed him to form a coalition government in 1970 on the specific condition that he would not embark on nationalisations, especially of the banks. The Communists repeatedly agitated for this and in early 1973 Allende acceded and nationalised the banks, which would wipe out the middle classes’ savings, and it triggered the coup. What is forgotten in light of Pinochet’s subsequent brutality is that the coup had broad public support, and for all his brutality, Pinochet let the “Chicago boys” (economists trained at the University of Chicago) reform the economy and repair the Left Wing damage. The economy boomed and the democrats in 1990 took over a country that was fiscally sound (in contrast to Spain under 40 years of Franco).",
-          "recommendations": 55,
+          "recommendations": 56,
           "replyCount": 0,
           "timestamp": 1796516180,
           "timesPick": false
@@ -1216,7 +1099,7 @@
           "name": "BD",
           "location": "Florida",
           "body": "And why are you so sure about Kennedy?",
-          "recommendations": 75,
+          "recommendations": 76,
           "replyCount": 1,
           "timestamp": 1796515788,
           "timesPick": false
@@ -1225,7 +1108,7 @@
           "name": "Peace",
           "location": "BOSTON MA",
           "body": "The CIA is a Republican invention. Speaks volumes.",
-          "recommendations": 62,
+          "recommendations": 63,
           "replyCount": 0,
           "timestamp": 1796515770,
           "timesPick": false
@@ -1234,7 +1117,7 @@
           "name": "JOHN COYLE",
           "location": "BELFAST IRELAND",
           "body": "There is little or no mention of the 55 Cubans and Venezuelans killed in the seizure of Maduro and his wife by US forces.\n\n Are these murders not war crimes equivalent to the  249 killings on the boats in the Pacific and Caribean? If not, why so? \n\nNearly one year on and still no 'trial'! Odd.",
-          "recommendations": 302,
+          "recommendations": 309,
           "replyCount": 0,
           "timestamp": 1796515729,
           "timesPick": false
@@ -1243,7 +1126,7 @@
           "name": "Opus",
           "location": "Cape Cod",
           "body": "Under the guise of stopping Communism the United States engaged on a reign of short sighted stupidity and terror that propped up murderous thugs across the globe without a thought or a care about the day after, no less long term ramifications. \n\nNow we have a leader that knows little about history and what little he does know tends to be universally wrong. Thinking himself as a great strongman, when what he actually is, is a war criminal that the Supreme Court might have saved him from seeing the inside of an  American prison will still be considered for the under scrutiny in the Hague",
-          "recommendations": 246,
+          "recommendations": 249,
           "replyCount": 0,
           "timestamp": 1796515688,
           "timesPick": false
@@ -1354,7 +1237,7 @@
         "domain": "nytimes.com"
       },
       "url": "https://www.nytimes.com/2026/12/05/books/mal-evans-beatles-book.html",
-      "totalComments": 204,
+      "totalComments": 205,
       "comments": [
         {
           "name": "DC Reader",
@@ -1486,7 +1369,7 @@
           "name": "Felix",
           "location": "NYC",
           "body": "Rumor has it that Smucker’s is going to roll out Smucker’s Prime subscription for $129/year that will guarantee you a minimum number of Uncrustables each month and allow you into their Uncrustable lounges located in major bus and train stations throughout the United States.",
-          "recommendations": 20,
+          "recommendations": 21,
           "replyCount": 0,
           "timestamp": 1796562436,
           "timesPick": false
@@ -1504,7 +1387,7 @@
           "name": "Michael",
           "location": "Burnsville MN",
           "body": "Just less plastic being thrown away",
-          "recommendations": 9,
+          "recommendations": 10,
           "replyCount": 0,
           "timestamp": 1796562435,
           "timesPick": false
@@ -1533,6 +1416,96 @@
         "name": "The New York Times",
         "domain": "nytimes.com"
       },
+      "url": "https://www.nytimes.com/2026/12/06/nyregion/metropolitan-diary.html",
+      "totalComments": 176,
+      "comments": [
+        {
+          "name": "Robert Roth",
+          "location": "NYC",
+          "body": "On Dec 1st,  the night before I turned 83 I went to dinner in an Indian restaurant when in walked a women who sat facing me at the table in front of me. \nOf all the tables to choose from in the mostly empty restaurant! \nShe had a powerful commanding presence, I thought she could be a musician or a power forward for an WNBA team, beautiful tattoos on her forearms, and after ordering she started writing passionately in a notebook. In a week where there was no way to escape coverage of Jensen Huang, I thought if she were a spy  that would be the surest way to win my heart. Knowing I had no national security secrets to spill and doubting that any spy network would get something that basic that wrong, my heart in fact was captured.",
+          "recommendations": 2,
+          "replyCount": 0,
+          "timestamp": 1796591728,
+          "timesPick": false
+        },
+        {
+          "name": "vickster",
+          "location": "New York City",
+          "body": "OMG GREAT STORIES TODAY!  Turkey Trot reminded me of a Summer day maybe 50 years ago when my ex and I were grilling a flank steak on our Smoky Joe Weber grill.  We were starving students, so this was supposed to be quite a treat. Turned around for a few seconds and it was gone! Our neighbor's Shepard mix had most of it in his mouth, clearly in some ecstasy.  His owner tried to take it away and I insisted, \"oh no, he earned it, let him enjoy it!\" Probably burned his mouth a bit, too, but that didn't stop him.",
+          "recommendations": 0,
+          "replyCount": 0,
+          "timestamp": 1796591453,
+          "timesPick": false
+        },
+        {
+          "name": "Susan B.",
+          "location": "Athens, Ohio",
+          "body": "Dolly. She was blond, bold, and beautiful just like our beloved singing one. A Golden Retriever and German Shepard mix very intelligent and well behaved who surprised me once when an entire stick of butter disappeared from the kitchen counter. Then there was Tietse, a Shiatsu mix, who one Christmas while the folks were away got into a chocolate gift left under the Christmas tree. Fortunately after a visit to the vet she survived that  (and later a cancer operation ) to be my beloved companion to the age of seventeen. Memories of our treasured pets bring such warm memories and yes, tears.",
+          "recommendations": 0,
+          "replyCount": 0,
+          "timestamp": 1796590517,
+          "timesPick": false
+        },
+        {
+          "name": "Dan Hewson",
+          "location": "Montclair N.J",
+          "body": "As always, interesting stories.But \"Familiar Sound\" caught my attention in a most unexpected manner. The writer's mother was Norwegian and he had clearly learned the language. My late Dutch mother didn't teach us her native tongue, and had little use for it in America. But her maiden surname was Norwegian, as a great grandfather many generations ago had emigrated from Norway to Holland, which also happened to be the writer's surname.",
+          "recommendations": 4,
+          "replyCount": 0,
+          "timestamp": 1796587376,
+          "timesPick": false
+        },
+        {
+          "name": "Susan B.",
+          "location": "Athens, Ohio",
+          "body": "The dog stories won me over today.",
+          "recommendations": 8,
+          "replyCount": 0,
+          "timestamp": 1796586369,
+          "timesPick": false
+        },
+        {
+          "name": "Guido",
+          "location": "Cincinnati",
+          "body": "This is Sunday, and the question arises, what'll I start tomorrow?\n--Kurt Vonnegut\n\nWhen I'm home, I spend Sunday with my husband. If we're not cooking, we travel around in our camper, stop at fast-food restaurants, and picnic. We love that stuff that will harden your arteries in a hurry.\n--Dolly Parton\n\nI want there to be no peasant in my kingdom so poor that he cannot have a chicken in his pot every Sunday.\n--Henry IV",
+          "recommendations": 9,
+          "replyCount": 0,
+          "timestamp": 1796586325,
+          "timesPick": false
+        },
+        {
+          "name": "Mike",
+          "location": "Toronto",
+          "body": "Happy Hanukkah from chilly Toronto. “Turkey Trot” was my favourite today. You have to feel for the chef. One of life’s unsolved mysteries undoubtedly. My wife and I were hiking in the creek with our chocolate lab Zelda a number of years ago. She was having a grand old time romping in and out of the creek with another dog. Suddenly the other owner exclaimed “Omg he’s got a skeleton!” Her dog came running towards our dog with some sort of carcass in its mouth. My wife and I “high tailed” it out of there. Memories. May Zelda rest in peace. Have a great week my friends.",
+          "recommendations": 6,
+          "replyCount": 0,
+          "timestamp": 1796586310,
+          "timesPick": false
+        },
+        {
+          "name": "Judith",
+          "location": "Reality",
+          "body": "Our cat (now 21 years old) loves Epoisses. (As do I.)",
+          "recommendations": 3,
+          "replyCount": 0,
+          "timestamp": 1796584066,
+          "timesPick": false
+        }
+      ],
+      "title": "‘In That Moment, I Knew That I Couldn’t Be Right’",
+      "byline": "",
+      "publishedAt": "December 6, 2026",
+      "summary": "A too-good-to-be-true sale in Hell’s Kitchen, Sunset Park birthdays and more reader tales of New York City in this week’s Metropolitan Diary.",
+      "section": "nyregion",
+      "thumbnail": "https://static01.nyt.com/images/2026/12/06/nyregion/06diary-illos-1-sub/06diary-illos-1-sub-largeHorizontalJumbo.jpg",
+      "modifiedAt": ""
+    },
+    {
+      "source": {
+        "id": "nytimes",
+        "name": "The New York Times",
+        "domain": "nytimes.com"
+      },
       "url": "https://www.nytimes.com/2026/12/05/opinion/filibuster-senate-majority-minority.html",
       "totalComments": 176,
       "comments": [
@@ -1540,7 +1513,7 @@
           "name": "Matt Mullen",
           "location": "Minneapolis",
           "body": "I think eliminating the filibuster would make senators more accountable to voters. With the filibuster in place, they can use it to avoid taking on wealthy, powerful special interests, like the health insurance industry and energy companies. \"Sorry, voters, our hands are tied.\" I think they should roll the dice, eliminate it, and then pass a lot of legislation people like. Then come what may in the next election.",
-          "recommendations": 125,
+          "recommendations": 129,
           "replyCount": 0,
           "timestamp": 1796515929,
           "timesPick": false
@@ -1585,7 +1558,7 @@
           "name": "dmanuta",
           "location": "Waverly, OH",
           "body": "I came of age during the Civil Rights Era and I remain acutely aware of those who used the filibuster in the years before LBJ signed two (2) pieces of landmark legislation.  Without GOP votes, The Civil Rights Act of 1964 and The Voting Rights Act of 1965 would not have become law.\n\nReading the roll call votes in the US Senate are worth doing.\n\nThe southern Democrat filibusters slowed this inevitable process toward POTUS Lincoln's More Perfect Union.  To conflate preserving Jim Crow with the current political hurly-burly, to me, strains credulity.",
-          "recommendations": 13,
+          "recommendations": 14,
           "replyCount": 0,
           "timestamp": 1796511678,
           "timesPick": false
@@ -1594,7 +1567,7 @@
           "name": "Paul",
           "location": "Ohio",
           "body": "The most fundamental problem in this country is unending failure to reach a conclusion, whether it be in legislation or litigation. Our courts are a farce and I don't know a term to describe our Congress. That a person or corporation can drag an issue through the courts until the litigants are all dead isn't acceptable. Neither should legislation be debated until the issue is moot. Thoughtful consideration is necessary but deliberate delay is not.",
-          "recommendations": 37,
+          "recommendations": 38,
           "replyCount": 0,
           "timestamp": 1796511640,
           "timesPick": false
@@ -1615,96 +1588,6 @@
       "summary": "Does the filibuster really protect vulnerable minorities?",
       "section": "opinion",
       "thumbnail": "https://static01.nyt.com/images/2026/12/04/multimedia/04bouie-newsletter-kvqg/04bouie-newsletter-kvqg-largeHorizontalJumbo.jpg",
-      "modifiedAt": ""
-    },
-    {
-      "source": {
-        "id": "nytimes",
-        "name": "The New York Times",
-        "domain": "nytimes.com"
-      },
-      "url": "https://www.nytimes.com/2026/12/06/nyregion/metropolitan-diary.html",
-      "totalComments": 173,
-      "comments": [
-        {
-          "name": "Susan B.",
-          "location": "Athens, Ohio",
-          "body": "Dolly. She was blond, bold, and beautiful just like our beloved singing one. A Golden Retriever and German Shepard mix very intelligent and well behaved who surprised me once when an entire stick of butter disappeared from the kitchen counter. Then there was Tietse, a Shiatsu mix, who one Christmas while the folks were away got into a chocolate gift left under the Christmas tree. Fortunately after a visit to the vet she survived that  (and later a cancer operation ) to be my beloved companion to the age of seventeen. Memories of our treasured pets bring such warm memories and yes, tears.",
-          "recommendations": 0,
-          "replyCount": 0,
-          "timestamp": 1796590517,
-          "timesPick": false
-        },
-        {
-          "name": "Dan Hewson",
-          "location": "Montclair N.J",
-          "body": "As always, interesting stories.But \"Familiar Sound\" caught my attention in a most unexpected manner. The writer's mother was Norwegian and he had clearly learned the language. My late Dutch mother didn't teach us her native tongue, and had little use for it in America. But her maiden surname was Norwegian, as a great grandfather many generations ago had emigrated from Norway to Holland, which also happened to be the writer's surname.",
-          "recommendations": 4,
-          "replyCount": 0,
-          "timestamp": 1796587376,
-          "timesPick": false
-        },
-        {
-          "name": "Susan B.",
-          "location": "Athens, Ohio",
-          "body": "The dog stories won me over today.",
-          "recommendations": 7,
-          "replyCount": 0,
-          "timestamp": 1796586369,
-          "timesPick": false
-        },
-        {
-          "name": "Guido",
-          "location": "Cincinnati",
-          "body": "This is Sunday, and the question arises, what'll I start tomorrow?\n--Kurt Vonnegut\n\nWhen I'm home, I spend Sunday with my husband. If we're not cooking, we travel around in our camper, stop at fast-food restaurants, and picnic. We love that stuff that will harden your arteries in a hurry.\n--Dolly Parton\n\nI want there to be no peasant in my kingdom so poor that he cannot have a chicken in his pot every Sunday.\n--Henry IV",
-          "recommendations": 8,
-          "replyCount": 0,
-          "timestamp": 1796586325,
-          "timesPick": false
-        },
-        {
-          "name": "Mike",
-          "location": "Toronto",
-          "body": "Happy Hanukkah from chilly Toronto. “Turkey Trot” was my favourite today. You have to feel for the chef. One of life’s unsolved mysteries undoubtedly. My wife and I were hiking in the creek with our chocolate lab Zelda a number of years ago. She was having a grand old time romping in and out of the creek with another dog. Suddenly the other owner exclaimed “Omg he’s got a skeleton!” Her dog came running towards our dog with some sort of carcass in its mouth. My wife and I “high tailed” it out of there. Memories. May Zelda rest in peace. Have a great week my friends.",
-          "recommendations": 6,
-          "replyCount": 0,
-          "timestamp": 1796586310,
-          "timesPick": false
-        },
-        {
-          "name": "Judith",
-          "location": "Reality",
-          "body": "Our cat (now 21 years old) loves Epoisses. (As do I.)",
-          "recommendations": 3,
-          "replyCount": 0,
-          "timestamp": 1796584066,
-          "timesPick": false
-        },
-        {
-          "name": "The Chief from Cali",
-          "location": "Port. Hueneme CA",
-          "body": "Good first December wishes. Too good to be true struck a nerve. I too have misread items for sale \nThanks Marge for your “sock story”This is a month of remembrance and celebration. Sure fortunate to have Marge\nand PH, Guido,Phil G, JC,JSC,OC,Sivaram, Mary C and Petey,\nPraire Flax,Stefani, 777FSC and Lorie R and all the MD crowd on the stoop.\n From this soggy edge of North American Continent",
-          "recommendations": 5,
-          "replyCount": 2,
-          "timestamp": 1796584062,
-          "timesPick": false
-        },
-        {
-          "name": "Kathryn",
-          "location": "Milwaukee",
-          "body": "Lovely!🐝 Bravo!",
-          "recommendations": 4,
-          "replyCount": 0,
-          "timestamp": 1796584033,
-          "timesPick": false
-        }
-      ],
-      "title": "‘In That Moment, I Knew That I Couldn’t Be Right’",
-      "byline": "",
-      "publishedAt": "December 6, 2026",
-      "summary": "A too-good-to-be-true sale in Hell’s Kitchen, Sunset Park birthdays and more reader tales of New York City in this week’s Metropolitan Diary.",
-      "section": "nyregion",
-      "thumbnail": "https://static01.nyt.com/images/2026/12/06/nyregion/06diary-illos-1-sub/06diary-illos-1-sub-largeHorizontalJumbo.jpg",
       "modifiedAt": ""
     },
     {
@@ -1738,7 +1621,7 @@
           "name": "DP",
           "location": "Portland, OR",
           "body": "In this interview Marchese references an article by Vivian Gornick that accuses contemporary Jewish novelists such as Michael Chabon and Nathan Englander as being \"cosplay\" Jewish novelists because Jews are \"fully assimilated\" (the quoted words are spoken by Marchese in this interview). For a rebuttal I will link to an opinion piece in the Times by Englander: https://www.nytimes.com/2017/08/15/opinion/jewish-charlottesville-anti-semitism.html. \n\nGiven the rise in antisemitic acts in America and across the globe, it is on its face absurd to claim that Jews are \"fully assimilated.\"",
-          "recommendations": 0,
+          "recommendations": 1,
           "replyCount": 0,
           "timestamp": 1796590381,
           "timesPick": false
@@ -1803,14 +1686,95 @@
         "name": "The New York Times",
         "domain": "nytimes.com"
       },
+      "url": "https://www.nytimes.com/2026/12/06/magazine/embryos-ivf-pregnancy-cryobanks.html",
+      "totalComments": 153,
+      "comments": [
+        {
+          "name": "MDCooks8",
+          "location": "The Old New World",
+          "body": "If there are millions of embryos being stored every year, it would seem to be a very lucrative business not to encourage the women to destroy any unused embryos they may be holding onto when the total annual storage fees can range anywhere from $300 million to well over a billion dollars a year.",
+          "recommendations": 0,
+          "replyCount": 0,
+          "timestamp": 1796592736,
+          "timesPick": false
+        },
+        {
+          "name": "Carl",
+          "location": "Virginia",
+          "body": "Keep them until we have technology to grow outside of uterus. Then we can have a real philosophical discussion.",
+          "recommendations": 0,
+          "replyCount": 0,
+          "timestamp": 1796592721,
+          "timesPick": false
+        },
+        {
+          "name": "Mark Davis",
+          "location": "Las Cruces",
+          "body": "Triple the storage fees.\n\nThat will help people to make a decision.",
+          "recommendations": 0,
+          "replyCount": 0,
+          "timestamp": 1796592704,
+          "timesPick": false
+        },
+        {
+          "name": "Alexisa1",
+          "location": "East Village",
+          "body": "As an embryologist who has lovingly cared for your embryos for decades, yes they have an amazing potential, but they are but a clump of cells. Pay your bills so your baby sitters can get paid. Or make the decision to pull the plug. Donate them to research, there are plenty of us humans, we could use them.",
+          "recommendations": 0,
+          "replyCount": 0,
+          "timestamp": 1796592696,
+          "timesPick": false
+        },
+        {
+          "name": "Ok",
+          "location": "Nyc",
+          "body": "I donated my embryos and have no regrets.  It just felt like the right thing to do.  I’m not religious and harbored zero feelings about the embryos being “lives,” but I knew the work and hope that went into making them and couldn’t discard them for that reason.  The ability to help a friend have a baby was icing on the cake.  People in my life have definitely told me it was “weird” to donate them and have a genetic offspring who’s not mine, but I feel it’s only weird if you make it weird.",
+          "recommendations": 0,
+          "replyCount": 0,
+          "timestamp": 1796592674,
+          "timesPick": false
+        },
+        {
+          "name": "Gowan McAvity",
+          "location": "Bedford, NY",
+          "body": "I had bilateral seminoma and had to bank my sperm twenty-four years ago. Surgery and radiation ended my fertility. Even though my marriage ended ten years ago, childless by choice and I’m sixty-two years old soon, I cannot bring myself to terminate storage. I can’t imagine what it’s like with embryos.",
+          "recommendations": 0,
+          "replyCount": 0,
+          "timestamp": 1796592636,
+          "timesPick": false
+        },
+        {
+          "name": "Julie",
+          "location": "Pennsylvania",
+          "body": "I am the mother of 31 year old twins through IVF.  I remember the pain of going through IVF while watching all of my friends conceive.   You were so fortunate to conceive naturally after so many failed IVF attempts - I got pregnant on our fourth attempt due to a new scientific breakthrough called ICSI - intracytoplasmic sperm injection.  How lucky we were that this new procedure came about at the right time for us (I was 34).  I read your article and could relate to all of your emotions about your \"frozens\" as we had them too.  Luckily, some years later, we were given the option to donate the frozen embryos to science which is what we did.  While reading your article I was sad for all the potential mothers who waited for you to respond after advertising that you wanted to donate your embryos - one of them waited for two years until you gave her hope - and then you changed your mind.  My heart is broken for those potential mothers, the roller coaster that they must have been on with the potential of an embryo and then not hearing back from you.  I was surprised you did not mention any thought for these women's feelings  - the same heartbreak that you must have felt and I definitely felt after a failed IVF attempt.",
+          "recommendations": 1,
+          "replyCount": 0,
+          "timestamp": 1796592187,
+          "timesPick": false
+        }
+      ],
+      "title": "There Are Millions of Unused Embryos Sitting on Ice. Including Mine.",
+      "byline": "Shaila Dewan",
+      "publishedAt": "December 6, 2026",
+      "summary": "Like many women, I faced a decision about what to do with my leftover embryos. It was much harder than I thought.",
+      "section": "magazine",
+      "thumbnail": "https://static01.nyt.com/images/2026/12/20/magazine/20mag-embryos-1/20mag-embryos-1-largeHorizontalJumbo-v3.jpg",
+      "modifiedAt": ""
+    },
+    {
+      "source": {
+        "id": "nytimes",
+        "name": "The New York Times",
+        "domain": "nytimes.com"
+      },
       "url": "https://www.nytimes.com/2026/12/06/us/nantucket-christmas-stroll-weekend.html",
-      "totalComments": 138,
+      "totalComments": 141,
       "comments": [
         {
           "name": "PB fan",
           "location": "Minneapolis",
           "body": "I grew up going to Nantucket in the summers in the 60s and 70s as a baby and child. It was a truly incredible place, where we could ride our bikes all over the island, take wonderful art and theater classes, and ride horses on the beach. It was full of families in old Volvos, longtime residents who never flaunted their wealth, and charming dogs in bandannas. I remember standing on the deck of the ferry we took from Woods Hole and jumping up and down with my sisters at the first sighting of the island on the edge of the foggy horizon. No tv, no traffic lights…just sun, swimming, library books, ice cream cones, band concerts, and island magic. How sad that the need for social media exposure and monetization has changed everything.",
-          "recommendations": 2,
+          "recommendations": 7,
           "replyCount": 0,
           "timestamp": 1796590321,
           "timesPick": false
@@ -1819,7 +1783,7 @@
           "name": "Jersey Gurl",
           "location": "Youngest of 4 kids",
           "body": "Now you know what the Europeans have been complaining about. Austria is beautiful at Christmas, too. But there are so many tourists now, it's hard for citizens to enjoy the season and the traditions that came with it,",
-          "recommendations": 2,
+          "recommendations": 8,
           "replyCount": 0,
           "timestamp": 1796586773,
           "timesPick": false
@@ -1837,7 +1801,7 @@
           "name": "Suburban James",
           "location": "Fairfield County, CT",
           "body": "I’d argue that most people don’t even enjoy Nantucket - they enjoy the *exclusivity* that has become Nantucket, and the photo ops that will prove they were there when the publish them to social media. \n\nIt’s a rough supply and demand model. The shop-owner was fine to control “influencers.” The influencers were demanding a supply of social media posts and immediate gratification - something the shop doesn’t sell.\n\nI recognize the island community may profit from the droves of tourists - but I watch this as a fascinating experiment from afar.\n\nWhen gentrification and pop culture are confined to an island - what gives first?\n\nUnfortunately, first are the locals and workforce who are being squeezed out.\n\nIronic because it’s them and their history that built the New England community that everyone else is flocking there to feel and take pictures with.\n\nA supersaturated solution. At some point, the hardworking local folks will all be gone and the island inaccessible to most families and people - and everything that people loved about the island will be at risk of getting on the off-island ferries with them.\n\nIf you replace every piece of the ship - is it the same\nship?",
-          "recommendations": 3,
+          "recommendations": 6,
           "replyCount": 0,
           "timestamp": 1796586772,
           "timesPick": false
@@ -1846,7 +1810,7 @@
           "name": "Decent customer",
           "location": "U.S.",
           "body": "The idea that there’s a significant group of people who can afford $5m second or third homes is what we need to fix. Midwestern or southern or anywhere red voters or coastal or big city or anywhere blue voters, most of us are tired of working hard while these folks live off the insider investments and arbitrarily large compensation the in crowd gets.",
-          "recommendations": 4,
+          "recommendations": 8,
           "replyCount": 0,
           "timestamp": 1796586771,
           "timesPick": false
@@ -1855,7 +1819,7 @@
           "name": "LS",
           "location": "Northeast",
           "body": "Fly a bit further north for an authentic and less \"trendy\" holiday experience.   We spent a lovely long weekend in Quebec City enjoying the Christmas Markets, quaint cobblestone lanes and a toboggan run.  There was gluhwein and spiked warm cider, carolers and outdoor ice skating.   There are cozy French Bistros and lovely independent cafes.  We enjoyed staying at the Devine Auberge St. Antoine.  A gorgeous hotel with a cozy lobby with a big fireplace and great hotel bar.   They served a really nice afternoon tea or you could order the hot chocolate and scones for two....scrumptious. There was a pianist in the afternoon who played again at night while singing.  She was amazingly talented....even sang some Christmas songs.  It was like a mini trip to Europe.   And while I'm sure there are influencers who travel here, we didn't see a single one.  We also did not see a single inebriated person.",
-          "recommendations": 6,
+          "recommendations": 9,
           "replyCount": 0,
           "timestamp": 1796586770,
           "timesPick": false
@@ -1894,8 +1858,17 @@
         "domain": "nytimes.com"
       },
       "url": "https://www.nytimes.com/2026/12/05/well/telehealth-state-laws.html",
-      "totalComments": 136,
+      "totalComments": 137,
       "comments": [
+        {
+          "name": "Shannon",
+          "location": "Boston",
+          "body": "As a radiation oncologist, some of my most important conversations are with older patients facing a new diagnosis or a hard treatment decision. They go better when family is there.\n\nVideo lets an adult child join from home or work without taking a day off or booking a flight. Frightening news is hard to absorb. A second set of ears can ask the question the patient was too overwhelmed to ask and help talk it through afterward.\n\nBut if the patient is in a state where I'm not licensed, that visit is off-limits. Patients travel instead, often alone, paying for flights and hotels and missing work, for follow-ups that could have been a conversation.\n\nThat is what these visits are: conversations. I can't deliver radiation over video, yet even giving advice is forbidden. Licensure laws made sense when they were written more than a century ago, before cars or airplanes, when few homes had a telephone and seeing a doctor meant one who lived nearby. Over video, distance disappears.\n\nI was initially skeptical of telemedicine,but I found unanticipated benefits. Patients at home are less anxious. They can hold up their medication bottles. And I get a glimpse of who they are beyond their illness: their art, their pets, their families. Often the choice isn't between a video visit and an in-person one. It's between a video visit and no visit at all.",
+          "recommendations": 0,
+          "replyCount": 0,
+          "timestamp": 1796592525,
+          "timesPick": false
+        },
         {
           "name": "John Ondespot",
           "location": "Ohio",
@@ -1958,15 +1931,6 @@
           "replyCount": 0,
           "timestamp": 1796569676,
           "timesPick": false
-        },
-        {
-          "name": "hen3ry",
-          "location": "Westchester, NY",
-          "body": "Other countries do a better job with medical care for ALL their citizens. Why can’t the United States learn from them and do better by all of its citizens?  A healthier old age starts with being able to receive the care we need when we’re younger.",
-          "recommendations": 3,
-          "replyCount": 0,
-          "timestamp": 1796569026,
-          "timesPick": false
         }
       ],
       "title": "Telehealth Is a Boon for Older Patients, but Will It Get Taken Away?",
@@ -1984,8 +1948,17 @@
         "domain": "nytimes.com"
       },
       "url": "https://www.nytimes.com/2026/12/06/climate/el-nino-drought-fires.html",
-      "totalComments": 119,
+      "totalComments": 121,
       "comments": [
+        {
+          "name": "Steve",
+          "location": "Whidbey Island",
+          "body": "As humans continue reducing Planet Earth's long term carrying capacity for humans and other multicellular organisms, economists screech about the horror of the human population ceasing its exponential growth. While those developing AI warn that it may result in the extinction of humans the \"economy\" commands full speed ahead for AI. Get it while you can. Primate evolution has bequeathed us with fantastic skills for dealing with threats such as large predators, but virtually none for surviving the world we've created.",
+          "recommendations": 1,
+          "replyCount": 0,
+          "timestamp": 1796592391,
+          "timesPick": false
+        },
         {
           "name": "Raoul Rafsanjani",
           "location": "Marianas Trench",
@@ -2009,7 +1982,7 @@
           "location": "New York Area",
           "body": "“In a warmer world with more intense droughts”\n\nI would think in a warmer world, there would be more clouds and precipitation. Clouds would reflect sunlight to space before reaching Earth. Higher precipitation would lead to higher plant growth, at least in the northern hemisphere, and thus in the aftermath of El Niño, more photosynthesis and more CO2 removal from the atmosphere.",
           "recommendations": 1,
-          "replyCount": 1,
+          "replyCount": 2,
           "timestamp": 1796589336,
           "timesPick": false
         },
@@ -2017,7 +1990,7 @@
           "name": "richard",
           "location": "the west",
           "body": "The glimmer of hope we have is that, possibly in unconscious response to the various forms of environmental degradation and collapse by which they're surrounded, the people of the world are having fewer children, potential future consumers.   On the other hand people's unconscious and addictive use of whatever the newest technology is with which they're presented and of the biological resources required to support that behavior means that the human population of the earth will continue to tax the environment unsustainably.  Eventual collapse seems built in.  I'll be long dead when it happens but I'm pretty sure it won't be pleasant for any being, human or non.",
-          "recommendations": 3,
+          "recommendations": 5,
           "replyCount": 0,
           "timestamp": 1796588054,
           "timesPick": false
@@ -2026,7 +1999,7 @@
           "name": "jerry",
           "location": "Wisconsin",
           "body": "As a subscriber to the Times and an environmental news website, I read a lot of stories on climate change, political inaction, and the need for more urgent change by humans to stop the insanity of burning more fossil fuels.  The problem for humans, we are addicted to cheap energy, and the infrastructure that brings it to our homes and businesses.  The super charged El Nino, and hotter summers is causing havoc around the globe.  Every year new records are broken on the warming climate and its effects.  This will continue unless drastic action is taken.",
-          "recommendations": 3,
+          "recommendations": 5,
           "replyCount": 0,
           "timestamp": 1796587502,
           "timesPick": false
@@ -2035,7 +2008,7 @@
           "name": "Son Of Liberty",
           "location": "nyc",
           "body": "While some have claimed that human irresponsibility is damaging planet earth (our home), that conclusion holds only if you evaluate what is happening through science. For Republicans, ocean warming is fake news, and El Niño isn't really happening either. For  our president and his party, it's just stuff happening, much like rising cancer rates and other pollution-caused diseases, which are simply character-building events, especially for America's children.",
-          "recommendations": 6,
+          "recommendations": 7,
           "replyCount": 0,
           "timestamp": 1796587010,
           "timesPick": false
@@ -2044,18 +2017,9 @@
           "name": "Detective Number One",
           "location": "Springfield MA",
           "body": "Excellent reporting. As if to add insult to injury, we also now need to address the excess energy and emissions that AI data centers present, not to mention all the precious water these centers use. Years ago in his film, An Inconvenient Truth, Al Gore asked, what will future generations think of us( for not addressing our greenhouse gas emissions)? We should act to help not only ourselves but also future generations whose lives will be far worse off 100 years or more if we don’t act now.",
-          "recommendations": 7,
+          "recommendations": 9,
           "replyCount": 0,
           "timestamp": 1796585729,
-          "timesPick": false
-        },
-        {
-          "name": "Carolyn",
-          "location": "Texas",
-          "body": "Do folks seriously believe a billionaire is going to be able to buy their way out of climate-related disasters? Who will run their power plants, farm their food, make their things, ship them things, provide medicine and medical care? Insanely short sighted…",
-          "recommendations": 3,
-          "replyCount": 0,
-          "timestamp": 1796585554,
           "timesPick": false
         }
       ],
@@ -2155,96 +2119,6 @@
       "summary": "A volcanic eruption has made two-thirds of the Caribbean island uninhabitable. With a diminished population and no flashy development, its beauty endures.",
       "section": "travel",
       "thumbnail": "https://static01.nyt.com/images/2026/12/01/trav-montserrat-caribbean1-39154-cover/trav-montserrat-caribbean1-39154-cover-largeHorizontalJumbo.jpg",
-      "modifiedAt": ""
-    },
-    {
-      "source": {
-        "id": "nytimes",
-        "name": "The New York Times",
-        "domain": "nytimes.com"
-      },
-      "url": "https://www.nytimes.com/2026/12/06/magazine/embryos-ivf-pregnancy-cryobanks.html",
-      "totalComments": 101,
-      "comments": [
-        {
-          "name": "Anonymous",
-          "location": "Brooklyn",
-          "body": "Every now and then I think about the viable embroyos we kept on ice for a few years before eventually destroying, an agonizing decision about a year after a successful transfer. It still breaks my heart a bit and a part of me will always long for those ghosts of possibility and the what-might-have-been. Thank you for sharing. This really got me.",
-          "recommendations": 10,
-          "replyCount": 0,
-          "timestamp": 1796578291,
-          "timesPick": false
-        },
-        {
-          "name": "DDD",
-          "location": "Boston, MA",
-          "body": "I conceived naturally at 29 and never gave any thought to such issues presented in this article. Thank you for sharing your experience with me as it helped me truly to understand how lucky I was and how fraught of an issue this is for so many. I really appreciate your candor regarding your ever-changing feelings towards your frozen embryos. I am staunchly pro-choice, yet my voluntary abortion at 30 (while married) haunts me still to this day. I’m not making any morale statement on equating terminating a pregnancy with a the potential of life inherent in a frozen embryo, but am sharing that the complex human emotions, moral and ethical issues surrounding the disposition of something between sperm-and-egg and a live birth are challenging topics even for those of us who are staunch believers in a women’s right to access each option.",
-          "recommendations": 18,
-          "replyCount": 0,
-          "timestamp": 1796578257,
-          "timesPick": false
-        },
-        {
-          "name": "Olive",
-          "location": "VA",
-          "body": "We were lucky to receive a donated embryo through our fertility clinic's internal, anonymous donor bank. I wish it weren't anonymous, but it's what was available to us. I hope that the embryo donors and the half-siblings out there who share our son's egg donor will come find us on the Donor Sibling Registry.\n\nHe's the light of our lives! Parenthood takes radical letting go of both control and responsibility, and I think the choice of what to do with embryos is a small reflection of that. I'm glad to know, from the notes they wrote, that our son's donor parents made that decision with open hearts.",
-          "recommendations": 21,
-          "replyCount": 0,
-          "timestamp": 1796578231,
-          "timesPick": false
-        },
-        {
-          "name": "Jennifer",
-          "location": "Ohio",
-          "body": "Not knowing what to do with leftover embryos is one reason I didn’t choose to go through with IVF.",
-          "recommendations": 31,
-          "replyCount": 0,
-          "timestamp": 1796578213,
-          "timesPick": false
-        },
-        {
-          "name": "Jason Lovell",
-          "location": "Atlanta",
-          "body": "Your compelling story touched this grandfather (thank you IVF) deeply. Thank you for sharing it.",
-          "recommendations": 9,
-          "replyCount": 0,
-          "timestamp": 1796578208,
-          "timesPick": false
-        },
-        {
-          "name": "Anna",
-          "location": "Colorado",
-          "body": "This morning I found it stunning to read both this article and a very different article regarding parenting in today's NYT: Nicholas Kristof's article about starving children and mothers who stop eating to try to feed them instead. His article explains the nutritional support that is available to prevent starvation at the cost of less than 8 cents a day per child (less than $30 a year) -- a solution that is recommended by both the World Health Organization and UNICEF. He asks, \"If you could save a life for almost no money, would you?\" and encourages people to help those children and those parents by donating to Edesia Nutrition. Perhaps this could be a beautiful option for people who are struggling with conflicting feelings about the complex decision of whether to continue spending money on maintaining frozen blastocysts/embryos. I don't know what I would do if I faced this difficult decision myself, but I feel riveted by the awareness that every dollar I spend can now be weighed against this opportunity cost. Instead of paying for this or that, I can help in a very real and direct way. I hope I never lose sight of this.",
-          "recommendations": 76,
-          "replyCount": 0,
-          "timestamp": 1796575062,
-          "timesPick": false
-        },
-        {
-          "name": "Calafi",
-          "location": "Orange County, CA",
-          "body": "The tortuous and expensive pursuit of IVF is not so much about becoming a parent as it is about passing on one's own genes. \n\nIt's curious that we attach so much importance to genetic lineage when we already share 99.9% of our DNA.",
-          "recommendations": 51,
-          "replyCount": 0,
-          "timestamp": 1796574972,
-          "timesPick": false
-        },
-        {
-          "name": "Anonymous",
-          "location": "USA",
-          "body": "I’ve met enough people in the world that I wouldn’t leave a plant with. Scientists will help future people researching my embryos. \n\nWhile pregnant with my child, I watched many parents stare at phones at restaurants, ignoring their children. I read daily in the news about domestic violence, sexual assault, and child abuse. This newspaper wrote an article about a woman in her 60s giving birth. I hear people’s incredibly biased and dark perspectives on the roles of women…\n\nWanting a child isn’t the same as bringing life into this world. I feel a far greater moral obligation to the quality of that life than giving another couple ‘joy’ from parenthood. There are a lot of ways to get meaning from life than being parents.",
-          "recommendations": 66,
-          "replyCount": 0,
-          "timestamp": 1796574672,
-          "timesPick": false
-        }
-      ],
-      "title": "There Are Millions of Unused Embryos Sitting on Ice. Including Mine.",
-      "byline": "Shaila Dewan",
-      "publishedAt": "December 6, 2026",
-      "summary": "Like many women, I faced a decision about what to do with my leftover embryos. It was much harder than I thought.",
-      "section": "magazine",
-      "thumbnail": "https://static01.nyt.com/images/2026/12/20/magazine/20mag-embryos-1/20mag-embryos-1-largeHorizontalJumbo-v3.jpg",
       "modifiedAt": ""
     },
     {
@@ -2434,13 +2308,49 @@
         "domain": "nytimes.com"
       },
       "url": "https://www.nytimes.com/2026/12/06/world/europe/bar-in-stockholm-only-for-those-over-age-55.html",
-      "totalComments": 73,
+      "totalComments": 79,
       "comments": [
+        {
+          "name": "Me",
+          "location": "Home",
+          "body": "I am under 55 but cannot stand overly loud music, especially in a decent (aka, not cheap) restaurant and particularly when it doesn't match the vibe. I often choose restaurants in part for the ambiance. So recently, whilst dining with a friend at a lovely hotel restaurant, I asked the server  if she would please ask the manager to please turn down the blasting 50's music. It was difficult to talk, too loud and aesthetically out of step with the atmosphere of the establishment. She agreed, no big deal, then returned a few minutes later reporting that the mgr. didn't want to turn the music down because he loved this playlist. I was astounded. Fortunately the volume was lowered several minutes later but enough harm was done that I won't go there again.",
+          "recommendations": 0,
+          "replyCount": 0,
+          "timestamp": 1796592628,
+          "timesPick": false
+        },
+        {
+          "name": "Hannah W",
+          "location": "Hamilton Heights, NYC",
+          "body": "Perhaps someone has already asked this question… I love the idea of a bar that isn’t loud. It would be great for my partner (62 and deaf in one ear since birth - refuses to get a hearing aid). However, I am only 39. How does that work in the rules of the bar? We would only go there on vacation, so it would just be us or perhaps some of his friends or my relatives who are also 55 plus. Do I just go out somewhere else by myself? I know this is slightly humorous, but I am curious as to how it might work in similar situations.",
+          "recommendations": 1,
+          "replyCount": 0,
+          "timestamp": 1796592030,
+          "timesPick": false
+        },
+        {
+          "name": "Rocky",
+          "location": "Arizona",
+          "body": "This is an excellent idea that should be tested everywhere.  The growing boomer generation needs age specific community so they can interact.  Although older women are far more social then men, this would encourage men to get out and meet new people.  The comments about 'no music' resonated with me as, at 77, I cannot stand being in a restaurant where the owners think that loud music makes the place seem hip.",
+          "recommendations": 2,
+          "replyCount": 0,
+          "timestamp": 1796591702,
+          "timesPick": false
+        },
+        {
+          "name": "Unsocialize",
+          "location": "So.WestWashington",
+          "body": "I love this idea so much. Even though Im barely of age to be admitted, a place to socialize without the overall noise is awesome.  You might actually be able to hear what your friends say!",
+          "recommendations": 3,
+          "replyCount": 0,
+          "timestamp": 1796591643,
+          "timesPick": false
+        },
         {
           "name": "Glenda McCarthy",
           "location": "Los Angeles",
           "body": "Great idea! I love music and go to concerts, but love the idea of no music in a place designed for socializing. Aside from the volume, which does make hearing conversation more difficult with aging ears, the music played in public places rarely pleases everyone. Think that's especially true for people who've enjoyed different kinds of music over many years. Trying for a common denominator often winds up with the over-played boring music we often hear in stores.",
-          "recommendations": 1,
+          "recommendations": 4,
           "replyCount": 0,
           "timestamp": 1796590263,
           "timesPick": false
@@ -2449,7 +2359,7 @@
           "name": "Scout",
           "location": "MKE on Lake MI",
           "body": "I love this idea! There are many people who would go to an establishment like this. Although this Boomer prefers younger people and places I’d definitely check out a social place for seniors!",
-          "recommendations": 0,
+          "recommendations": 4,
           "replyCount": 0,
           "timestamp": 1796590148,
           "timesPick": false
@@ -2458,7 +2368,7 @@
           "name": "NYT Reader",
           "location": "Michigan",
           "body": "Sounds great to me.  Happy Hour 2-4pm, last call at 7:15.",
-          "recommendations": 4,
+          "recommendations": 10,
           "replyCount": 0,
           "timestamp": 1796589642,
           "timesPick": false
@@ -2467,45 +2377,9 @@
           "name": "Lauren",
           "location": "Mount Shasta, CA",
           "body": "It would be nice to see more places that cater to those who don't want loud ambient noise in their gathering places. Should not just be those over 55, though this is a good start.",
-          "recommendations": 6,
+          "recommendations": 9,
           "replyCount": 0,
           "timestamp": 1796589299,
-          "timesPick": false
-        },
-        {
-          "name": "Angus",
-          "location": "North Devon (UK)",
-          "body": "We put on seniors lunches at our village hall - it's only £5 and they seem to have a rare old time, although some of them get a bit grumpy if the desert is a bit slow coming and they have to rush for the bus.\n\nNot quite the same but it's a start!",
-          "recommendations": 7,
-          "replyCount": 0,
-          "timestamp": 1796589127,
-          "timesPick": false
-        },
-        {
-          "name": "Eugene L",
-          "location": "Gulf of MEXICO",
-          "body": "I love the idea of no/low music, which makes conversation more manageable. Although I share my mother's gene for socializing in my golden (silver?) years-- I often prefer to hang out with people half my age (72). It makes me feel younger, and too often the geriatric set leans into excessive kvetching. At my recent 50th college reunion, the most meaningful conversations I had were with a 19-year-old sophomore!",
-          "recommendations": 3,
-          "replyCount": 0,
-          "timestamp": 1796589076,
-          "timesPick": false
-        },
-        {
-          "name": "Citizen Vox",
-          "location": "San Francisco",
-          "body": "At age 87, I'm three months into a retirement community I joined for the reason I was losing energy to keep house and to keep up with social contacts. I now have the company of 283 elderly folks, with the average age of 87 years and most are interesting and lively. Consequently lunches and dinners usually each take up two hours as we chat away and eat through our four course meals. The conversations along with multiple exercise classes and lectures, concerts, movies all surely contribute to mental and physical health. Alcohol is not served but BYOB is allowed.\n\nThis is a non-profit retirement home, but the residents are mostly well off and we know high economic status is associated with longer lives in good health. I've spent my working years in medicine/public health trying to democratize healthy living and access to medical services. Unfortunately, there was always the brick wall of lack of political will. So I have to admit, I am part of a privileged group even though I tried very hard to pull up others to my level. Such is our non-democratic oligarchy.",
-          "recommendations": 7,
-          "replyCount": 0,
-          "timestamp": 1796588549,
-          "timesPick": false
-        },
-        {
-          "name": "SmartOne",
-          "location": "dystopianUSA",
-          "body": "Many restaurants are now designed to be acoustically loud: high ceilings with metal roofs, solid walls, no soft surfaces.  Working at such establishments must be bad for the help also. Premature hearing loss  for sure!",
-          "recommendations": 2,
-          "replyCount": 1,
-          "timestamp": 1796588466,
           "timesPick": false
         }
       ],
@@ -2647,7 +2521,7 @@
           "name": "James",
           "location": "Seattle",
           "body": "Once again the Times is almost entirely omitting professional audiobook narrators, the very talented people who narrate for a living every day.  Audiobook narration is both an art and a craft, not quickly mastered by authors and those actors whose main work is in television and movies.  If you're going to give year-end recognition to audiobooks as a special category, I hope in the future you will give more recognition to the actual masters of the field.",
-          "recommendations": 15,
+          "recommendations": 17,
           "replyCount": 2,
           "timestamp": 1796566238,
           "timesPick": false
@@ -2674,7 +2548,7 @@
           "name": "Tom Stackhouse",
           "location": "Bethlehem PA",
           "body": "I recommend the \"Dungeon Crawler Carl\" series if for no other reason the virtuosity of the narrator, Jeff Hays who voice acts the multitude of characters in this profane and absolutely hilarious series.",
-          "recommendations": 4,
+          "recommendations": 5,
           "replyCount": 1,
           "timestamp": 1796561558,
           "timesPick": false
@@ -2704,13 +2578,22 @@
         "domain": "nytimes.com"
       },
       "url": "https://www.nytimes.com/2026/12/05/us/susan-russo-dead.html",
-      "totalComments": 33,
+      "totalComments": 34,
       "comments": [
+        {
+          "name": "GGram",
+          "location": "Newberg, Oregon",
+          "body": "What an incredible woman.  I agree with her.  Unfortunately, we have not come that far as a country.  She is a human rights advocate and Star!  RIP and condolences to her family!",
+          "recommendations": 1,
+          "replyCount": 0,
+          "timestamp": 1796591809,
+          "timesPick": false
+        },
         {
           "name": "Cheryl",
           "location": "Oregon",
           "body": "I taught high school art and English in  S CA 1985-2016. Around 2005 I asked the principal why the pledge of allegiance was played over the PA system every morning.  She said it is because the school district receives  federal funds. In my classroom no one stood or recited the pledge; we ignored it and went on with our lessons. Since we didn't have an autocrat for principal  we were ignored as well.",
-          "recommendations": 2,
+          "recommendations": 5,
           "replyCount": 0,
           "timestamp": 1796587443,
           "timesPick": false
@@ -2719,7 +2602,7 @@
           "name": "Dr. J",
           "location": "WH",
           "body": "I pledge to work for justice and liberty for all.\n\nI don’t stand or say the Pledge of Allegiance — for starters, I’ve long wondered about what pledging allegiance to a flag even means. But if I say anything, it’s what I wrote above.",
-          "recommendations": 3,
+          "recommendations": 4,
           "replyCount": 0,
           "timestamp": 1796586210,
           "timesPick": false
@@ -2728,7 +2611,7 @@
           "name": "DB",
           "location": "arVaDa",
           "body": "“It is our conclusion that the right to remain silent in the face of an illegitimate demand for speech is as much a part of First Amendment protections as the right to speak out in the face of an illegitimate demand for silence.”\n\nThank you, Susan Russo.",
-          "recommendations": 9,
+          "recommendations": 10,
           "replyCount": 0,
           "timestamp": 1796586153,
           "timesPick": false
@@ -2737,7 +2620,7 @@
           "name": "PLombard",
           "location": "Ferndale, MI",
           "body": "I would have thought since the Seventh day Adventist pledge court case in the 40s (I think) this would not have popped up in the 70s or since.\nThanks for the obit, NYT.",
-          "recommendations": 1,
+          "recommendations": 3,
           "replyCount": 0,
           "timestamp": 1796586069,
           "timesPick": false
@@ -2746,7 +2629,7 @@
           "name": "Chevy",
           "location": "South Hadley, MA",
           "body": "I am proud to recite the Pledge of Allegiance to our American flag, a country that, arguably, I admit, has given more opportunity and a better life to more people since its founding than any other nation in the world.\n\nHowever, I respect the right of those who do not join in or even sit for the Pledge.  I do something similar: I will not mouth the words \"under God\" as I feel that this addition to the pledge violates my freedom of conscience, that is, freedom from religion.  Instead, I stretch out \"one nation . . . indivisible\" to cover my omission.\n\nOnce the State and official proceedings endorse \"the one True God and His One True Faith\", once we put pressure on citizens to endorse the supernatural, we are - by definition - divided.\n\nNo kings - and no gods, please!",
-          "recommendations": 10,
+          "recommendations": 13,
           "replyCount": 0,
           "timestamp": 1796585982,
           "timesPick": false
@@ -2755,7 +2638,7 @@
           "name": "Matt G.",
           "location": "Oregon",
           "body": "I was expelled from middle school in 1973 for refusing to recite the pledge.\nAfter a week I was allowed back in school but I had to stand out in the hallway so that I didn’t “Insult “ the others in my class.\nNow? I am a Veteran who still refuses to recite the pledge and yes I do get harassed for not participating.\nPatriotism? I took an oath to uphold the Constitution. I still refuse to recite the pledge as that is my right especially in the face of the MAGA dunces.",
-          "recommendations": 20,
+          "recommendations": 22,
           "replyCount": 0,
           "timestamp": 1796585231,
           "timesPick": false
@@ -2767,15 +2650,6 @@
           "recommendations": 0,
           "replyCount": 0,
           "timestamp": 1796585150,
-          "timesPick": false
-        },
-        {
-          "name": "AusTex",
-          "location": "Austin TX",
-          "body": "I am constantly amazed how few people know that the Pledge of Allegiance was written to sell flags. Can you imagine if anyone required a Coca Cola jingle like “I’d like to teach the world to sing” to be said out loud every day in school? Its ridiculous that this marketing copy is now a test of patriotism.",
-          "recommendations": 10,
-          "replyCount": 0,
-          "timestamp": 1796585089,
           "timesPick": false
         }
       ],
@@ -2884,7 +2758,7 @@
         "domain": "nytimes.com"
       },
       "url": "https://www.nytimes.com/2026/12/06/business/retirement-illness-cystic-fibrosis.html",
-      "totalComments": 24,
+      "totalComments": 26,
       "comments": [
         {
           "name": "Lulu",
@@ -2908,7 +2782,7 @@
           "name": "Maureen M.",
           "location": "Atlanta, GA",
           "body": "Not the same as CF, but as a Type I diabetic diagnosed at age 10 in 1981, when urine testing was state-of-the-art, I was told I'd be lucky to have children but probably shouldn't, that I could expect to live maybe 20-30 years before I lost my sight and/or my legs. Now I'm 55, mom of 2, well-controlled thanks to an insulin pump and a continuous glucose monitoring sensor and a lot of work.\n\n I am planning for retirement, but I worry what will be covered when I no longer have insurance. I hate that I can't stockpile supplies for emergencies. And there are few studies on diabetics like me who live this long with the disease. Will I lose my sight? What effect does years of low blood sugars have on my brain? Lots of questions and no answers, and none forthcoming in this administration at least.",
-          "recommendations": 17,
+          "recommendations": 18,
           "replyCount": 1,
           "timestamp": 1796571200,
           "timesPick": false
@@ -2935,8 +2809,8 @@
           "name": "Tim",
           "location": "FL",
           "body": "The tragedy of diseases like CF and AIDS should not be compounded by forcing patients into focusing almost entirely on paying for life sustaining treatment rather than enjoying the prospect and actual opportunities of a more typical lifespan that most expect without much thought, or self care to promote.\n\nThat America has the resources to fund wars, massive deportation, AI data centers, rampant political corruption, tax loopholes for the wealthiest individuals and corporations; but, somehow can’t accomplish a national healthcare policy initiative that guarantees the right to access necessary treatment and services for all is a reflection of our skewed values and failures as a society.\n\nI would like to believe that this inequity might be addressed in my lifetime; but, at 71, I am sad to say I find it highly unlikely within the capitalist system that has promoted greed as the most prominent quality which defines too many of our people.\n\nTaking care of everyone’s needs in a country with as much combined wealth as ours seems like an obvious goal to me; but, clearly is not a priority reflected in most government policies and programs.",
-          "recommendations": 52,
-          "replyCount": 0,
+          "recommendations": 55,
+          "replyCount": 2,
           "timestamp": 1796568690,
           "timesPick": false
         },
@@ -2944,7 +2818,7 @@
           "name": "Nancy SM",
           "location": "Massachusetts",
           "body": "My daughter is a patient support specialist helping CF patients and their caregivers ensure that they are able to access the necessary (and expensive) meds that are keeping them alive. This means working with medical centers, physicians, pharmacists and insurance companies to make sure that everyone and everything is perfectly aligned to keep the life-saving meds flowing. It's exhausting work, especially for the patients and their loved ones who have to advocate so fiercely for themselves. When my daughter started her job, she asked me why our healthcare system is so broken that people who have this often-fatal disease might be allowed to die without the right insurance. I had no easy answer, and still don't.",
-          "recommendations": 26,
+          "recommendations": 27,
           "replyCount": 1,
           "timestamp": 1796567461,
           "timesPick": false
@@ -2953,7 +2827,7 @@
           "name": "firstnofear",
           "location": "Home",
           "body": "My grandson, soon to be 13, has CF. The new drugs are certainly game changers for those like him that it helps (sadly some CF patients aren’t as lucky).\nThen comes the financial issue. He is currently covered by my son's insurance and Medicad.\nI have wanted to open a savings account for him to teach him about savings. Yet if I do that, that money will become an issue when he turns 18 because it could cause him to lose the benefit (law changes between now and then could make it harder for him to qualify again). And if he wants to attend college FAFSA will also claim it.\nThose issues make it harder to actually WANT to save if it will eventually cause harm.\nThe few thousands (neither parent nor grandparents are financially prosperous) we might get saved would be a spit in the bucket and never cover just ONE MONTH his trikafta and creon.\nI am grateful every day that insurance changes years ago took away pre-existing medical issues and the cap of how much insurance had to cover. Politicians should be making sure that that never changes.\nPeople like my grandson deserve a chance to live a full life. It is just shameful that insurance companies can charge such high prices for these necessary life supporting drugs. \nThe CF Foundation has been at great fundraising. Pharmaceutical companies must remember that they were aided by those contributions and not charge the very people they made the drugs to help such outrageous prices.",
-          "recommendations": 35,
+          "recommendations": 36,
           "replyCount": 2,
           "timestamp": 1796566605,
           "timesPick": false
@@ -2974,8 +2848,17 @@
         "domain": "nytimes.com"
       },
       "url": "https://www.nytimes.com/2026/12/06/arts/music/michael-giles-dead.html",
-      "totalComments": 20,
+      "totalComments": 21,
       "comments": [
+        {
+          "name": "scratchbaker",
+          "location": "OV AZ unfortunately",
+          "body": "Sage advice to all musicians, particularly vocalists:\n“The music always benefits when you are serving the song and not your ego.”\n\nRIP",
+          "recommendations": 0,
+          "replyCount": 0,
+          "timestamp": 1796592723,
+          "timesPick": false
+        },
         {
           "name": "Sedat Nemli",
           "location": "İstanbul. Turkey",
@@ -2989,7 +2872,7 @@
           "name": "Angus",
           "location": "North Devon (UK)",
           "body": "I must follow up on some of his other work. I have never been a follower of prog rock bands but find I can listen to Court of the Crimson King over and over and suspect it might have something to do with the drumming which is complicated but fits perfectly and is very uplifting",
-          "recommendations": 2,
+          "recommendations": 3,
           "replyCount": 0,
           "timestamp": 1796583590,
           "timesPick": false
@@ -3037,15 +2920,6 @@
           "recommendations": 5,
           "replyCount": 0,
           "timestamp": 1796575086,
-          "timesPick": false
-        },
-        {
-          "name": "JW",
-          "location": "NY",
-          "body": "After leaving King Crimson, he and Ian McDonald recorded an LP, \"McDonald and Giles.\" One song features the same music as a track on Crimson's Poseidon album. Another features drumming later sampled by the Beastie Boys. A lot of the album consists of groggy multi-part jams of which I recommend a piece called \"(d) Birdman Flies\".",
-          "recommendations": 9,
-          "replyCount": 0,
-          "timestamp": 1796572424,
           "timesPick": false
         }
       ],
@@ -3151,7 +3025,7 @@
           "name": "Otherwise",
           "location": "Washington, DC",
           "body": "Ms. Barrett has my admiration. She honored her parents in her choices and was also true to herself. What a strong and beautiful family. I'm sad that her life was cut short and with such a definitive warning only two years ago.",
-          "recommendations": 2,
+          "recommendations": 3,
           "replyCount": 0,
           "timestamp": 1796589953,
           "timesPick": false
@@ -3160,7 +3034,7 @@
           "name": "Edwina",
           "location": "New York",
           "body": "Extremely sad news. She played one of my favorite characters on The Wire. As a savvy, adept Council President and eventual mayor that navigated both government and street politics, she exuded power and class in the role. She was beautiful and a terrific actress. Deepest condolences to her family, especially her children.",
-          "recommendations": 9,
+          "recommendations": 10,
           "replyCount": 0,
           "timestamp": 1796583449,
           "timesPick": false
@@ -3169,7 +3043,7 @@
           "name": "Sally",
           "location": "California",
           "body": "Truly sorry to hear this sad news. SHe was a wonderful actress. Consolations to her children and partner.",
-          "recommendations": 18,
+          "recommendations": 19,
           "replyCount": 0,
           "timestamp": 1796579667,
           "timesPick": false
@@ -3178,7 +3052,7 @@
           "name": "Molly",
           "location": "New York",
           "body": "Very sad. She was one of the main reasons for watching the show. Beautiful person and great acting. Blessings to your family. RIP.",
-          "recommendations": 29,
+          "recommendations": 30,
           "replyCount": 0,
           "timestamp": 1796577233,
           "timesPick": false
@@ -3187,7 +3061,7 @@
           "name": "Randy",
           "location": "Texas",
           "body": "A terrible loss and way too young.  Many good thoughts to her family, especially the children.  RIP, Maggie.",
-          "recommendations": 35,
+          "recommendations": 36,
           "replyCount": 0,
           "timestamp": 1796575661,
           "timesPick": false
@@ -3196,7 +3070,7 @@
           "name": "SaraK",
           "location": "South Carolina",
           "body": "Maggie Lockwood was our favorite character on Chicago Med.  She gave the to,e such grace and spirit.  RIP and best wishes to her family.",
-          "recommendations": 28,
+          "recommendations": 29,
           "replyCount": 0,
           "timestamp": 1796574450,
           "timesPick": false
@@ -3205,7 +3079,7 @@
           "name": "Wm Thompson",
           "location": "Moscow Oh",
           "body": "Wow!! Such a wonderful story of perseverance and commitment by an immigrant who made good!! The story of America! May she rest in peace!!",
-          "recommendations": 33,
+          "recommendations": 34,
           "replyCount": 0,
           "timestamp": 1796573714,
           "timesPick": false
@@ -3226,8 +3100,17 @@
         "domain": "nytimes.com"
       },
       "url": "https://www.nytimes.com/2026/12/06/technology/toys-ai-amazon-ebay.html",
-      "totalComments": 4,
+      "totalComments": 5,
       "comments": [
+        {
+          "name": "ariadne",
+          "location": "london",
+          "body": "Gun control, crypto-assets, chemical plants exempted from pollution rules, AI models providing medical advise and generating sexualised deepfake, social platforms exploiting attention of children and exposing them to inappropriate content, abandon of nuclear warfare proliferation controls, smart glasses and watches recording in public without warning, AI companies cyber-attacking foreign organisations, FCC allowing Starmind to deploy one million low-orbit satellites against the recommendations of the scientific community, etc., etc. ... \n\nWhy is the US so systematically poor at protecting its population and so strongly biased in favour of businesses? \n\nWhy do surveys of American people on some of these issues (e.g. ultra-process food, climate change mitigation, AI regulation, gun control) show large support for changes yet the laws or enforcement don't changes in years? \n\nI'm genuinely wondering. And please don't say Trump, or Republicans. That's a shallow response. They were all elected and voters knew what they were standing for.",
+          "recommendations": 0,
+          "replyCount": 0,
+          "timestamp": 1796592206,
+          "timesPick": false
+        },
         {
           "name": "Hk",
           "location": "La",
