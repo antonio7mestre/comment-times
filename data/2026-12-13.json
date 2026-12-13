@@ -1,0 +1,1567 @@
+{
+  "generatedAt": "2026-12-13T05:06:58.416Z",
+  "days": [
+    "2026-12-12",
+    "2026-12-13"
+  ],
+  "mode": {
+    "deep": true,
+    "past24Hours": true,
+    "scanAllCandidates": true,
+    "todayOnly": false,
+    "commentLimit": 8,
+    "commentsToStore": 8,
+    "windowEnd": "2026-12-13T05:06:03.771Z",
+    "windowHours": 24,
+    "windowStart": "2026-12-12T05:06:03.771Z"
+  },
+  "sources": [
+    {
+      "id": "nytimes",
+      "name": "The New York Times",
+      "domain": "nytimes.com"
+    },
+    {
+      "id": "wsj",
+      "name": "The Wall Street Journal",
+      "domain": "wsj.com"
+    },
+    {
+      "id": "wapo",
+      "name": "The Washington Post",
+      "domain": "washingtonpost.com"
+    }
+  ],
+  "articles": [
+    {
+      "source": {
+        "id": "nytimes",
+        "name": "The New York Times",
+        "domain": "nytimes.com"
+      },
+      "url": "https://www.nytimes.com/2026/12/12/us/politics/who-will-be-next-race-for-president-is-the-most-wide-open-in-generations.html",
+      "totalComments": 1059,
+      "comments": [
+        {
+          "name": "Paul Ryan",
+          "location": "Janesville",
+          "body": "\"Leave it to Mr. Trump to playfully tease the emerging presidential campaign almost as if it were a reality show contest.\" \n\nWhy must NYT reporters play along with Trump's narcissistic destruction of national treasures, such as the White House? The walk of fame is one more disgraceful act of bad taste that should be called what it is.",
+          "recommendations": 85,
+          "replyCount": 0,
+          "timestamp": 1797132348,
+          "timesPick": false
+        },
+        {
+          "name": "Sam",
+          "location": "New Orleans",
+          "body": "“ Republicans like Gov. Ron DeSantis of Florida, Senators Ted Cruz of Texas and Josh Hawley of Missouri and former Gov. Chris Christie of New Jersey are contemplating a race.”  Ugh!  They’re all odious and unelectable.",
+          "recommendations": 32,
+          "replyCount": 0,
+          "timestamp": 1797132346,
+          "timesPick": false
+        },
+        {
+          "name": "Ed A",
+          "location": "Santa Fe, NM",
+          "body": "Kelly/Whitmer would win.",
+          "recommendations": 12,
+          "replyCount": 0,
+          "timestamp": 1797132346,
+          "timesPick": false
+        },
+        {
+          "name": "J",
+          "location": "Chicago",
+          "body": "Omg NYT - you guys are way too desperate for the next newsreel drama. Nobody is in any rush to talk about presidential candidates but you. Stop trying to wag the dog so much and let people enjoy the holidays before the new Congress takes effect. Jeez...",
+          "recommendations": 54,
+          "replyCount": 0,
+          "timestamp": 1797132346,
+          "timesPick": false
+        },
+        {
+          "name": "M",
+          "location": "Arizona",
+          "body": "That walk of fame will be ripped out on day 1 of the next Democratic president,followed by the ballroom.",
+          "recommendations": 29,
+          "replyCount": 0,
+          "timestamp": 1797132345,
+          "timesPick": false
+        },
+        {
+          "name": "PMD",
+          "location": "Arlington, Virginia",
+          "body": "Senator Joel Ossoff, Georgia. Hoya Saxa",
+          "recommendations": 8,
+          "replyCount": 0,
+          "timestamp": 1797132344,
+          "timesPick": false
+        },
+        {
+          "name": "Ken",
+          "location": "USA",
+          "body": "NYT hyperbole much?  Most wide open in generations?",
+          "recommendations": 21,
+          "replyCount": 0,
+          "timestamp": 1797132344,
+          "timesPick": false
+        },
+        {
+          "name": "Michael Davitt",
+          "location": "Galway, NY",
+          "body": "Got to be Markwayne Mullin for the GOP",
+          "recommendations": 7,
+          "replyCount": 0,
+          "timestamp": 1797132343,
+          "timesPick": false
+        }
+      ],
+      "title": "‘Who Will Be Next?’ Race for President Is the Most Wide Open in Generations",
+      "byline": "Peter Baker",
+      "publishedAt": "December 12, 2026",
+      "summary": "Washington is entering a two-year transition marked by uncertainty and generational change as both parties begin to redefine themselves for the post-Trump era.",
+      "section": "us",
+      "thumbnail": "https://static01.nyt.com/images/2026/12/12/multimedia/12dc-transition-02-pvcm/12dc-transition-02-pvcm-largeHorizontalJumbo.jpg",
+      "modifiedAt": ""
+    },
+    {
+      "source": {
+        "id": "nytimes",
+        "name": "The New York Times",
+        "domain": "nytimes.com"
+      },
+      "url": "https://www.nytimes.com/2026/12/12/magazine/sarah-huckabee-sanders-interview.html",
+      "totalComments": 809,
+      "comments": [
+        {
+          "name": "ATN",
+          "location": "Boston",
+          "body": "Too bad she’s chosen to be one of the Republicans sticking with, to put it in his language, a very big loser, Trump. A man of no redeeming qualities, no talents, no morals, no belief in this country, no ability to grasp the most basic concept of how things (like tariffs, and rate hikes) work. A grifter, a sexual abuser, a felon, a man who prefers billionaires to Joes, who calls women Nasty and Piggy. Sure, it’s Arkansas, but don’t tell me she doesn’t know all this.",
+          "recommendations": 0,
+          "replyCount": 0,
+          "timestamp": 1797138307,
+          "timesPick": false
+        },
+        {
+          "name": "Labruja",
+          "location": "Santa fe nm",
+          "body": "Sarah Huckabee-Sanders is mistaken. MAGA is on life support and in a decade, no one will admit to being a believer.",
+          "recommendations": 0,
+          "replyCount": 0,
+          "timestamp": 1797138296,
+          "timesPick": false
+        },
+        {
+          "name": "Layercake",
+          "location": "New York",
+          "body": "Yeah, those inconvenient affordability things - such a shame we couldn't get rid of those unhandy, ill-timed affordability things that everyone was complaining about. That's why we had such a bad night, 'cause y'all gotta understand: elections are just like a football game, and we just had a bad night, is all. The other night, though, we would've been in tip top shape, y'all, but those affordability things really threw us off. We're great, though, we're good! We're still kicking and going just like before. And please, everyone, just stop with that nonsense already. You're just complaining and whining, y'all, is what you're doing. It's all just such a hoax - there's no such thing as an affordability thing.",
+          "recommendations": 0,
+          "replyCount": 0,
+          "timestamp": 1797138281,
+          "timesPick": false
+        },
+        {
+          "name": "SK",
+          "location": "Chicago",
+          "body": "There are few people more hypocritical than Huckabee Sanders. An evangelical supporting Trump who lies repeatedly. Furthermore, who is she to claim that others have taken Bible verses out of context? Was she somehow present when the Bible was written to understand the context? She didn’t even answer the question about healthcare. She and anyone else like her have no shot at the Presidency.",
+          "recommendations": 0,
+          "replyCount": 0,
+          "timestamp": 1797138259,
+          "timesPick": false
+        },
+        {
+          "name": "TK",
+          "location": "19465",
+          "body": "I can't stop laughing. This is the funniest thing -- written, sung, acted, or spoken -- that has so completely tickled my funny bone ever since 2016. She should take her furious emoting act on the road. She'd slay audiences on both coasts. Thank you, New York Times, for returning humor to our lives. You're great!",
+          "recommendations": 2,
+          "replyCount": 0,
+          "timestamp": 1797136535,
+          "timesPick": false
+        },
+        {
+          "name": "Mr. P",
+          "location": "St. Louis",
+          "body": "I won't read past this article's headline, but will reply: Hope she's wrong as usual.\n\nFor any out there even slightly on the fence about what should come next for the country, know that our responsibility for real change starts now. There is no going back. That's over and done with. Most anyone Trump-adjacent is being thrown out with the bath water already, and good riddance. \n\nNow it's time that the young, and the not-so-silent minorities, as well as the beleaguered majority wake up and vote to usher in at least the start of new action towards saving ourselves, our govt, our land. \n\nDon't get caught on the wrong side when the tide comes in.",
+          "recommendations": 4,
+          "replyCount": 0,
+          "timestamp": 1797135793,
+          "timesPick": false
+        },
+        {
+          "name": "Jens",
+          "location": "Mililani Mauka",
+          "body": "I have a female family member who lives in Little Rock and has close friends who are pretty high up in Republican party politics there. The stories they tell about the personality and the graft associated with SHS are just exactly as you would imagine. She also “ain’t the sharpest knife in the draw’”.",
+          "recommendations": 8,
+          "replyCount": 0,
+          "timestamp": 1797135792,
+          "timesPick": false
+        },
+        {
+          "name": "GRH",
+          "location": "New England",
+          "body": "Ms. Huckabee-Sanders, on the Iran War & why she supports it even though it is brutally negatively impacting Arkansans and Arkansas farmers, who are filing for bankruptcy now at enormous rates: \"Let me go a little bit further. It’s not just the economic cost. What’s the cost of an American life? Do we allow Iran to continue to target and kill Americans? Is that worth something? To me it is. I think we have to fight for the existence of our country, we have to protect our people, and you can’t put a price on an American life.\"\n\n Iran did not attack America. Period.  And while Iran is not an ally and has not been since the Iranian Revolution that was in response to the US and UK toppling Iran's democracy in 1950's to install the Shah as dictator,  in what world has Iran been a threat for the existence of our country? \n\nThis person does not seem grounded in reality in any way.  This person seems to be solely a kind of \"on message\" sound-bite person.",
+          "recommendations": 7,
+          "replyCount": 0,
+          "timestamp": 1797135792,
+          "timesPick": false
+        }
+      ],
+      "title": "Sarah Huckabee Sanders Says MAGA Isn’t Dead",
+      "byline": "Lulu Garcia-Navarro",
+      "publishedAt": "December 12, 2026",
+      "summary": "The governor of Arkansas and Trump loyalist on what comes next for Republicans.",
+      "section": "magazine",
+      "thumbnail": "https://static01.nyt.com/images/2026/12/20/magazine/20mag-interview-sanders-04/20mag-interview-sanders-04-largeHorizontalJumbo.jpg",
+      "modifiedAt": ""
+    },
+    {
+      "source": {
+        "id": "nytimes",
+        "name": "The New York Times",
+        "domain": "nytimes.com"
+      },
+      "url": "https://www.nytimes.com/2026/12/12/us/politics/trump-political-appointees-federal-government.html",
+      "totalComments": 808,
+      "comments": [
+        {
+          "name": "Queenie",
+          "location": "Henderson, NV",
+          "body": "All these lackeys will be gone in two years. All the stuff he is building or slapping his name on will be torn down in two years. Until then, Democrats in both houses must erect every roadblock  they can think of to slow him down. Or just impeach and actually convict. My guess is erecting roadblocks is easier.",
+          "recommendations": 74,
+          "replyCount": 0,
+          "timestamp": 1797110186,
+          "timesPick": false
+        },
+        {
+          "name": "'Rick Gray",
+          "location": "Cannon Beach, Oregon q 1",
+          "body": "I've argued this before, and I will continue to do so.  The Trump Era could be ended next month if twelve Republican Senators - and the incoming House majority - made a \"grand bargain\" to remove both Trump and Vance (Vance first) in favor of a competent \"caretaker\" President.\n\nThe \"caretaker\" would have to be elected Speaker for a brief period - after whoch Mr. Jeffries could take back the gavel. The \"caretaker\" would also have to swear a blood oath not to seek a full term in 2028.\n\nBut with twelve of the 44 Republicans, this could be done in a hurry. \n\nFaced with impeachment, Vance would likely resign - to retain eligibility for future public office. To avoid a long trial, Trump could be impeached for what he did NOT do on January 6, 2021 - \"preserve, protect, and defend the Constitution\" according to his oath of office. Not much evidence needed there.\n\nIt is generally accepted that the House is not required to elect a Member as Speaker.  There are a lot of competent Americans who could be better trusted with two years in power than a wounded, malignant narcissist.\n\nWith Trump and Vance gone, the two parties could attempt to start cleaning up the mess, while each party chose its best candidates for a wide open election in 2028.\n\nI've been told that this idea is fanciful.  Perhaps.  But it requires nowhere near the imagination one would need to picture the damage resulting from two more years of Trump.",
+          "recommendations": 72,
+          "replyCount": 0,
+          "timestamp": 1797109210,
+          "timesPick": false
+        },
+        {
+          "name": "Marcy",
+          "location": "West Bloomfield, MI",
+          "body": "Trump will do what Congress and the Supreme Court let him do.  The GOP-dominated Congress for the last 2 years has had neither the backbone nor the honesty to try to uphold the law or to make the administration obey the law.\n\nWith a few exceptions, the Supreme Court has been little more than a Trump cheering section.\n\nThe GOP has had a blatant double standard, in which they do what they want (e.g., run up massive deficits) when in power, but they then discover (e.g.) fiscal responisibility when the Democrats are in power and complain endlessly about \"the liberals\" overspending.\n\nHopefully, the incoming Congress will force the issue and make sure the excesses of the first two years are expunged, Trump's illegal appointments included.",
+          "recommendations": 30,
+          "replyCount": 0,
+          "timestamp": 1797109162,
+          "timesPick": false
+        },
+        {
+          "name": "sheikyerbouti",
+          "location": "california",
+          "body": "Project 2025 is no light read. But even a cursory skim should have told you what was coming if Trump was to win the '24 election.",
+          "recommendations": 51,
+          "replyCount": 0,
+          "timestamp": 1797109083,
+          "timesPick": false
+        },
+        {
+          "name": "eldroid",
+          "location": "Kentucky",
+          "body": "I've wondered for a long time how these spokespeople, read: mouthpieces, sleep at night having made so many barely believable justifications from day to day.",
+          "recommendations": 17,
+          "replyCount": 0,
+          "timestamp": 1797109082,
+          "timesPick": false
+        },
+        {
+          "name": "A geologist",
+          "location": "US",
+          "body": "We have 2x - 3x the number of political appointees than any western democracy adjusted for population. It's a rampent political graft system. That must change for obvious reasons especially increasingly weaponized politics.\n\nNot reported, appointees and the additional people they bring on are often not qualified, their salaries are also at the top pay grades. Plus their oay and staff/office costs come directly out of program budgets.\n\nNot only are many not qualified, it is a kick in the face to dedicated civil servants who make the complex gears of government run. By not qualified we often get lobbiests, money donors, and sychophants even for science based organizations like USEPA, NOAA, ATSDR, USGS, CDC ... on and on. I clearly recall Bush Jr put in a regional EPA appointee head who was a lobbiest, who then hired cronies who often did little more than scan media and social media to see how their politically motivated boss was portrayed, and wrote speeches and press releases and   countered negative press with a favorable positive spin.\n\nBut, importantly, as to value added ...?",
+          "recommendations": 16,
+          "replyCount": 0,
+          "timestamp": 1797109080,
+          "timesPick": false
+        },
+        {
+          "name": "The Reader",
+          "location": "Palm Beach",
+          "body": "Trump is all hat and no cattle. He only hires people who are more pathetic than he is. That's why it's called the \"Administration of Incompetents\",",
+          "recommendations": 30,
+          "replyCount": 0,
+          "timestamp": 1797109079,
+          "timesPick": false
+        },
+        {
+          "name": "Buck",
+          "location": "Flemington",
+          "body": "And it shows. This is the most incompetent administration in the history of our country.",
+          "recommendations": 29,
+          "replyCount": 0,
+          "timestamp": 1797109076,
+          "timesPick": false
+        }
+      ],
+      "title": "Trump Expands Use of Political Appointees Across Federal Government",
+      "byline": "Eileen Sullivan and Arfa Momin",
+      "publishedAt": "December 12, 2026",
+      "summary": "In his second term, President Trump has placed more allies who do not need Senate confirmation in key agencies, helping drive his agenda as the civilian work force has shrunk.",
+      "section": "us",
+      "thumbnail": "https://static01.nyt.com/images/2026/12/10/us/dc-appointees-top/dc-appointees-top-largeHorizontalJumbo.png",
+      "modifiedAt": ""
+    },
+    {
+      "source": {
+        "id": "nytimes",
+        "name": "The New York Times",
+        "domain": "nytimes.com"
+      },
+      "url": "https://www.nytimes.com/2026/12/12/opinion/losers-winners-politics-2026.html",
+      "totalComments": 624,
+      "comments": [
+        {
+          "name": "angelique craney",
+          "location": "Ct",
+          "body": "Bravo!",
+          "recommendations": 4,
+          "replyCount": 0,
+          "timestamp": 1797115511,
+          "timesPick": false
+        },
+        {
+          "name": "Rick Morris",
+          "location": "Montreal",
+          "body": "Great back and forth. Agree on the winners and losers. \nMy fearless prediction for the Dem side in 2028, out of a sizzling array of quality candidates: Gavin Newsom on top/Gretchen Whitmer for VP. On the GOP side, out of an array of unappealing, baggage laden hopefuls: Marco Rubio/Sarah Huckabee Sanders. For what it's worth.",
+          "recommendations": 6,
+          "replyCount": 0,
+          "timestamp": 1797115493,
+          "timesPick": false
+        },
+        {
+          "name": "Jim",
+          "location": "Hawaii",
+          "body": "Why not the Trump meme coin or World Liberty Financial. That's where he's making the most money. It's legal bribery. Selling pardons should also be mentioned.",
+          "recommendations": 16,
+          "replyCount": 0,
+          "timestamp": 1797115471,
+          "timesPick": false
+        },
+        {
+          "name": "Melanie",
+          "location": "California",
+          "body": "Some other notables for\nthe Worst for 2026:\n1. Graham Platner\n2. Cesar Chavez\n3. Greg Abbott\n4. Mike Johnson\n5. Katie Zacharia\n6. Kristi Noem\n7. The Melania Movie",
+          "recommendations": 26,
+          "replyCount": 0,
+          "timestamp": 1797112658,
+          "timesPick": false
+        },
+        {
+          "name": "ABC123",
+          "location": "USA",
+          "body": "Sometimes pundits confuse me very much. Kamala has absolutely zero chance of being elected President. Perhaps her chances of winning the Democratic nomination are not absolutely zero, but they are darn near close to it. As for AOC, there is no way that she could win the Presidency in 2028 and presumably she is smart enough to understand that. Perhaps that factored into her decision. Perhaps not. But she was never going to be elected President in 2028.",
+          "recommendations": 28,
+          "replyCount": 0,
+          "timestamp": 1797111972,
+          "timesPick": false
+        },
+        {
+          "name": "Bernard",
+          "location": "Va.",
+          "body": "Notable that so many of the \"most corrupt\" examples were very recent. Like we flipped the page on Year One of Trump II. Which is why this administration will be so historic -- there is just so much corruption and sleaze, and probably more we don't even know of yet.",
+          "recommendations": 16,
+          "replyCount": 0,
+          "timestamp": 1797111592,
+          "timesPick": false
+        },
+        {
+          "name": "Keta Hodgson",
+          "location": "Santa Rosa, CA",
+          "body": "It seems to have flown under the wire that 2026 was a STEM wave. Physicians, scientists, engineers and others in that field won significant state and federal offices. Not that having a STEM background is always an indication of leading with facts (doctors Bill Cassidy and Rand Paul are two current paragons of idiocy), but the new crop seem to be willing to do so.",
+          "recommendations": 14,
+          "replyCount": 0,
+          "timestamp": 1797110674,
+          "timesPick": false
+        },
+        {
+          "name": "Buddesatva",
+          "location": "Stl",
+          "body": "It was when president Trump directed Jensen Huang to sell technology to the Chinese.",
+          "recommendations": 15,
+          "replyCount": 0,
+          "timestamp": 1797110670,
+          "timesPick": false
+        }
+      ],
+      "title": "Picking the Most Corrupt Moment of 2026 Was Hard. But We Did It.",
+      "byline": "Michelle Cottle, Jamelle Bouie, David French and Emily Holzknecht",
+      "publishedAt": "December 12, 2026",
+      "summary": "Who won 2026? Who lost it? Our year-end list.",
+      "section": "opinion",
+      "thumbnail": "https://static01.nyt.com/images/2026/12/12/opinion/12opinions-roundtable-image/12opinions-roundtable-image-largeHorizontalJumbo-v3.png",
+      "modifiedAt": ""
+    },
+    {
+      "source": {
+        "id": "nytimes",
+        "name": "The New York Times",
+        "domain": "nytimes.com"
+      },
+      "url": "https://www.nytimes.com/2026/12/12/opinion/santacon-christmas-capitalism.html",
+      "totalComments": 408,
+      "comments": [
+        {
+          "name": "Euclid",
+          "location": "CT",
+          "body": "Not really sure why this post got censored, but I’ll try again: \n\nGluttony is the true meaning of Christmas?!? I thought it was a celebration of the birth of Christ. Why does the left always have to debase, and heap scorn on beautiful traditions like Christmas? Why all the cynicism and bile?",
+          "recommendations": 15,
+          "replyCount": 0,
+          "timestamp": 1797117303,
+          "timesPick": false
+        },
+        {
+          "name": "M",
+          "location": "GA",
+          "body": "This debauchery and comercialism is also an insult to St. Nicholas (the real one) who was apparently benevolent and kind.  He is a patron saint of children and sailors, and behaving this way while representing him is very disrespectful.",
+          "recommendations": 10,
+          "replyCount": 0,
+          "timestamp": 1797117296,
+          "timesPick": false
+        },
+        {
+          "name": "Nate",
+          "location": "Mörrum",
+          "body": "The US has presicon so why not santacon?",
+          "recommendations": 3,
+          "replyCount": 0,
+          "timestamp": 1797117284,
+          "timesPick": false
+        },
+        {
+          "name": "SW",
+          "location": "MO",
+          "body": "Please let’s not wish to go back… “For this to happen, we need the old benevolent America to return too.”  Let’s move forward and create a society that is actually benevolent.",
+          "recommendations": 10,
+          "replyCount": 0,
+          "timestamp": 1797117277,
+          "timesPick": false
+        },
+        {
+          "name": "Rolf",
+          "location": "Germany",
+          "body": "Sounds like this special flavour of Xmas celebration was invented by Pete Hegseth and Nanzi Mace.",
+          "recommendations": 4,
+          "replyCount": 0,
+          "timestamp": 1797117276,
+          "timesPick": false
+        },
+        {
+          "name": "SC",
+          "location": "Arizona",
+          "body": "christmas is just another socially condoned excuse for getting drunk, like the super bowl, the USC-UCLA games, the Mets in the playoffs...",
+          "recommendations": 3,
+          "replyCount": 0,
+          "timestamp": 1797117276,
+          "timesPick": false
+        },
+        {
+          "name": "Carl Ian Schwartz",
+          "location": "Paterson, NJ",
+          "body": "\"Bad Santa\" indeed!",
+          "recommendations": 0,
+          "replyCount": 0,
+          "timestamp": 1797117270,
+          "timesPick": false
+        },
+        {
+          "name": "Étienne",
+          "location": "Weehawken, NJ",
+          "body": "\"Stefan Pildes claimed that SantaCon, which drew some 25,000 attendees, was a charitable bar crawl, but instead he spent roughly half of the $2.7 million it raised from 2019-2024 on himself, federal prosecutors claimed. He is accused of siphoning off more than approximately half to an entity he used as a slush fund for extensive renovations to a lakefront residence in New Jersey, luxury vacations, a luxury vehicle, concert tickets and high-end restaurant meals.\n\nPildes, 50, faces wire fraud charges. If convicted, he could spend up to 20 years in prison.\" Not even a federal fraud indictment can end SantaCon.",
+          "recommendations": 3,
+          "replyCount": 0,
+          "timestamp": 1797117269,
+          "timesPick": false
+        }
+      ],
+      "title": "A Drunken Mob of Santas Is the Christmas We Deserve",
+      "byline": "Emily Keegin",
+      "publishedAt": "December 12, 2026",
+      "summary": "At SantaCon, St. Nick sheds his ye olde benevolence and embraces his true self — a creature of vice-riddled deviance and market forces.",
+      "section": "opinion",
+      "thumbnail": "https://static01.nyt.com/images/2026/12/12/multimedia/12keegin-promo-santacon/12keegin-topart-jzhb-largeHorizontalJumbo.jpg",
+      "modifiedAt": ""
+    },
+    {
+      "source": {
+        "id": "nytimes",
+        "name": "The New York Times",
+        "domain": "nytimes.com"
+      },
+      "url": "https://www.nytimes.com/2026/12/12/opinion/israel-netanyahu-election.html",
+      "totalComments": 406,
+      "comments": [
+        {
+          "name": "JustMe",
+          "location": "CA",
+          "body": "Interesting how American commenters lecture Israelis, as though their American ideology trumps the actual lived reality of Israelis.\n\nArab Israelis very much support Eisenkot and have stated publicly that they will back him should Netanyahu succeed in trying to topple him.\n\nThe lecturing of the Arab citizens of Israel is disrespectful to say the least and the attachment to this ideology over their lived experience is prejudicial.",
+          "recommendations": 26,
+          "replyCount": 0,
+          "timestamp": 1797110739,
+          "timesPick": false
+        },
+        {
+          "name": "Wild Thing",
+          "location": "In the Wilderness",
+          "body": "We in the US know now that we have little control over what Israel does to Palestinians.\n\nMy hope is that in the 2028 presidential election that the Democrats will nominate a person male or female who will not pledge unconditional support of Israel.",
+          "recommendations": 17,
+          "replyCount": 0,
+          "timestamp": 1797110729,
+          "timesPick": false
+        },
+        {
+          "name": "William",
+          "location": "Boston",
+          "body": "Sadly Netanyahu manipulated Trump to start a war in Iran for no reason but blood lust!",
+          "recommendations": 29,
+          "replyCount": 0,
+          "timestamp": 1797103417,
+          "timesPick": false
+        },
+        {
+          "name": "John Brown Physician",
+          "location": "Massachusetts",
+          "body": "I live in a town in Massachusetts that is 25-30% practicing Jews. We have reform, and orthodox, a yeshiva etc. \nMy older Jewish friends stopped donating money at Temple just before the pandemic, when Netanyahu started attacking the Judiciary. As they told me “Likud is not the Israel they support”. As far as they are concerned any money they donate to Israel goes via non-profits who have sworn to have nothing to do with support for Likud or settlers. Israel, the state, is separate from the ruling party.",
+          "recommendations": 29,
+          "replyCount": 0,
+          "timestamp": 1797103354,
+          "timesPick": false
+        },
+        {
+          "name": "Mike B",
+          "location": "Bend, OR",
+          "body": "I write as a Jewish man.  Israel cannot claim to be a democracy while controlling the West Bank and Gaza, regions not designated as part of Israel's territory, and denying the local residents--Palestinians--sovereignty over those lands.  Or, conversely, incorporating those lands into Israel proper and allowing everyone to vote.  Yes, this is the apartheid question, and it's getting more acute.  The legal basis for Israel's statehood lies with a UN declaration in 1948.  Israel should return to those borders.",
+          "recommendations": 46,
+          "replyCount": 0,
+          "timestamp": 1797103205,
+          "timesPick": false
+        },
+        {
+          "name": "luiz simmons",
+          "location": "rockville md",
+          "body": "A fair indictment of the longest tenure in Israeli politics. But asking who is responsible for Oct 7 may be as fruitful as asking who was responsible for December 7. Anyone remember? The immutable fact lost on the unforgiving critics is that Israel Netanyahu and his successors share a common existential threat which as demonstrated by October 7 is inspired and powered by a remorseless commitment to the genocide of the Jewish People. Was Truman mistaken in his belief that Hiroshima and Nagasaki were monstrously necessary. Was Netanyahu wrong about the need to weed out Hamas from Gaza's civilian venues. History not our ephemeral journalism will and must judge.",
+          "recommendations": 13,
+          "replyCount": 0,
+          "timestamp": 1797102792,
+          "timesPick": false
+        },
+        {
+          "name": "James Auspitz",
+          "location": "Los Angeles, CA",
+          "body": "The writer failed to emphasize the excessive corruption of Mr. Netanyahu and his cronies.  However, he also has made assumptions that are not factual like stating that after about a year of the Gaza war, a ceasefire that was in offer would have released all hostages.  Not true.  There was a ceasefire that did release a small contingent of hostages but the majority remained held in Gaza.  Thus the continuation of the Gaza war was an absolute necessity.The reality of Mr. Netanyahu's career is that he always hesitated to use Israeli power until Gaza Hamas invasion.  The problem is that the Gaza war is not finished.  Hamas is still in power and continues to dominate it's population as well as its' terrorist activities.",
+          "recommendations": 7,
+          "replyCount": 0,
+          "timestamp": 1797101764,
+          "timesPick": false
+        },
+        {
+          "name": "rosser",
+          "location": "Canada",
+          "body": "If opportunities to turn enemies into friends are continually spurned for to advantage oneself politically and territorially, then exactly who is the enemy?",
+          "recommendations": 9,
+          "replyCount": 0,
+          "timestamp": 1797101687,
+          "timesPick": false
+        }
+      ],
+      "title": "Where Does Netanyahu End and Israel Begin?",
+      "byline": "Hen Mazzig",
+      "publishedAt": "December 12, 2026",
+      "summary": "The price we paid for Bibi.",
+      "section": "opinion",
+      "thumbnail": "https://static01.nyt.com/images/2026/12/12/multimedia/13Mazzig-zjcg/13Mazzig-zjcg-largeHorizontalJumbo.jpg",
+      "modifiedAt": ""
+    },
+    {
+      "source": {
+        "id": "nytimes",
+        "name": "The New York Times",
+        "domain": "nytimes.com"
+      },
+      "url": "https://www.nytimes.com/2026/12/12/magazine/christmas-gifts-relatives-ethics.html",
+      "totalComments": 177,
+      "comments": [
+        {
+          "name": "revkelli",
+          "location": "Minneapolis",
+          "body": "Regarding the ring: My grandfather was a small holding cotton farmer in the Jim Crow south. He was reported to treat the people who worked for him equally in terms of pay and respect, Black and white alike. I wear a ring he bought for my grandmother in 1954, the year of his best crop. It reminds me of the love that we share, and also that whatever his treatment of his workers, I am a grandchild of the cotton economy with all its complexity. Our ancestors were not all one thing, and the ring reminds me daily to honor our past and to continue to learn from it.",
+          "recommendations": 0,
+          "replyCount": 0,
+          "timestamp": 1797138253,
+          "timesPick": false
+        },
+        {
+          "name": "Joan",
+          "location": "NYC",
+          "body": "I'm probably the only one who would handle it this way but I would ignore the request and play dumb later.  Just say I didn't understand the plan.  And why would this woman's adult children care about getting involved with other adult children from her new husband's family?  It's weird.",
+          "recommendations": 1,
+          "replyCount": 1,
+          "timestamp": 1797136950,
+          "timesPick": false
+        },
+        {
+          "name": "Kate McDonald",
+          "location": "Seattle",
+          "body": "For years, my husband would buy a family-size Hickory Farm assortment of cheeses, dried fruit, etc. for his siblings.  When the nieces and nephews came of age and established their own households, they would get one too.",
+          "recommendations": 1,
+          "replyCount": 0,
+          "timestamp": 1797136948,
+          "timesPick": false
+        },
+        {
+          "name": "Panchito",
+          "location": "TX",
+          "body": "Most adults that I know only exchange gifts with other adults who are immediate family, or very dear friends. An \"Iwanna\" list for adults you've never even met, from the new wife of your husband's brother, whom you presumably barely know? That's pretty grabby. \n\nI can understand wanting to get along with the new SIL, but that doesn't mean having to bust your budget to please her. If she acts put out when the gifts fail to appear, she's not exactly someone you want to be close to, is she?",
+          "recommendations": 0,
+          "replyCount": 0,
+          "timestamp": 1797135910,
+          "timesPick": false
+        },
+        {
+          "name": "Cheryl",
+          "location": "Yorktown",
+          "body": "It was even hard to fit the request for gifts into any context that makes sense: Who asks newly acquired in-laws to bring gifts for adult children they don't even know? Plus the idea of spending a whole weekend to be followed by a reeaally big holiday bash sounds more like a threat than a pleasant opportunity. Don't get into a gift-giving routine you don't want any part of. Something for the hosts. Full stop.",
+          "recommendations": 5,
+          "replyCount": 0,
+          "timestamp": 1797134233,
+          "timesPick": false
+        },
+        {
+          "name": "The Sun is eclipsed",
+          "location": "By the moon",
+          "body": "Outsider looking in (I don’t celebrate Christmas).  I’ve always felt that Christmas is a holiday for children.  Parents giving their own kids presents.  These days it seems as if everyone is obligated to give gifts to every possible relation.  No one is happy.  Everyone feels stressed about shopping for people they hardly know.  No one knows what to get and everyone suffers through.  I think people would be better off going back to the old days when the only presents that needed to be bought were for your own children and grandchildren.",
+          "recommendations": 7,
+          "replyCount": 1,
+          "timestamp": 1797134043,
+          "timesPick": false
+        },
+        {
+          "name": "PBK",
+          "location": "NYC",
+          "body": "My big extended family has started doing a White Elephant game with books and non-perishable food stuffs. It's a low-stress way to have some festive presents and a fun activity at the same time.",
+          "recommendations": 5,
+          "replyCount": 0,
+          "timestamp": 1797133779,
+          "timesPick": false
+        },
+        {
+          "name": "Your Neighbor",
+          "location": "Next Door",
+          "body": "Say no, tell the other siblings of your decision, and brace yourself for some ugliness.\n\nStand side by side with your spouse, and after some brief period of being portrayed as the greedy so and so, you'll be acknowledged as the smart so and so.",
+          "recommendations": 7,
+          "replyCount": 0,
+          "timestamp": 1797131017,
+          "timesPick": false
+        }
+      ],
+      "title": "Do I Have to Get Christmas Gifts for My New Adult Step-Relatives?",
+      "byline": "Kwame Anthony Appiah",
+      "publishedAt": "December 12, 2026",
+      "summary": "When we made our holiday budget, we did not account for gifts for our new sister-in-law’s children.",
+      "section": "magazine",
+      "thumbnail": "https://static01.nyt.com/images/2026/12/20/magazine/20mag-ethicist/20mag-ethicist-largeHorizontalJumbo.jpg",
+      "modifiedAt": ""
+    },
+    {
+      "source": {
+        "id": "nytimes",
+        "name": "The New York Times",
+        "domain": "nytimes.com"
+      },
+      "url": "https://www.nytimes.com/2026/12/12/opinion/gta-moral-instruction-plato.html",
+      "totalComments": 145,
+      "comments": [
+        {
+          "name": "O",
+          "location": "There",
+          "body": "Yesterday a 12 year old told me how funny it is to assault random people and run them over with cars in GTA VI. It’s a game centered on gratuitous violence. If adults want to play, that’s up the them. But pretending it’s a game of moral instruction is absurd.",
+          "recommendations": 9,
+          "replyCount": 0,
+          "timestamp": 1797120350,
+          "timesPick": false
+        },
+        {
+          "name": "Ponto Moon",
+          "location": "Over Yonder",
+          "body": "Plato? Moral instruction? Give me a break.\n\nWith all the recent fast and furious attention (free advertising) being given to this \"game\" about which I knew nothing, I decided to read this article.\n\nNow I know for sure that I don't want to know anyone who would play this \"game\" or give it any attention other than in service to presenting more evidence of what a sick . . . culture? . . . society? . . . civilization? . . . species? . . . I find surrounding me out here in the real world that Plato wouldn't recognize if it bit him on the ideal backside of his absurd Parable of the Cave.",
+          "recommendations": 5,
+          "replyCount": 0,
+          "timestamp": 1797117171,
+          "timesPick": false
+        },
+        {
+          "name": "Caracol",
+          "location": "San Diego",
+          "body": "With all respect, Plato not only , literally, stole from Socrates but  erased him completely, if you read --carefully- The Apology, Plato makes Socrates  to accept his unjust death penalty  in order to keep Athene Imperialism intact. Interesting,  in order to \"construct\" arguments, we have to have the\"good\" and \"bad \"guys. Perhaps , instead of choosing Plato among the \"good\" guys,  Hobbes  would had been a better option for showing the necessity of having laws which are based not in our\"good\"  human ethics but in our flaws and war-like human nature, the present Trumpian world is a perfect example.",
+          "recommendations": 2,
+          "replyCount": 0,
+          "timestamp": 1797117155,
+          "timesPick": false
+        },
+        {
+          "name": "John Pork",
+          "location": "Stl",
+          "body": "The people in the comments do not seem to comprehend that it’s just a game.",
+          "recommendations": 6,
+          "replyCount": 0,
+          "timestamp": 1797117083,
+          "timesPick": false
+        },
+        {
+          "name": "KH",
+          "location": "Arizona",
+          "body": "Many of my fellow commenters here need to loosen up. NYT readers freaking out over GTA VI is no different from old-school conservatives freaking out over Elvis and rock 'n' roll. It is just a game, folks!",
+          "recommendations": 2,
+          "replyCount": 0,
+          "timestamp": 1797117020,
+          "timesPick": false
+        },
+        {
+          "name": "Chris",
+          "location": "Australia",
+          "body": "You refer to The Sopranos and its ilk (fictional crime being a perennial TV topic) as not having moral instruction. This is like saying Shakespeare tragedies dont have moral instruction. The anti-hero and flawed, bad protagonist are pretty well the norm in modern fictional discourse. So what’s new about GTA6. Not much. Of course it has moral content but its inverted and you get to choose how bad to be.",
+          "recommendations": 1,
+          "replyCount": 0,
+          "timestamp": 1797116989,
+          "timesPick": false
+        },
+        {
+          "name": "Gomez",
+          "location": "California",
+          "body": "I mean, I see the point... but, no. Plato would not have been fond of GTA VI. Plato would have banned it. He would not have allowed media that glorifies criminality into his Republic.",
+          "recommendations": 3,
+          "replyCount": 0,
+          "timestamp": 1797116982,
+          "timesPick": false
+        },
+        {
+          "name": "Andy",
+          "location": "Salt Lake City",
+          "body": "99% of the game is about escaping police chases.\nAfter picking fights all over Athens about people needing to identify their thoughts, he'd play to identify the gambler's rush the whole series is invented around.\nHe store down hemlock every time another got angry with him... and the funny thing is video games feel almost identical to the real version.\nThat is why you should use GTA VI with extreme caution, and keep it away from your kids at all costs.",
+          "recommendations": 1,
+          "replyCount": 0,
+          "timestamp": 1797116981,
+          "timesPick": false
+        }
+      ],
+      "title": "Steal a Car. Buy Some Flowers. Be a Better Person.",
+      "byline": "Calum Marsh",
+      "publishedAt": "December 12, 2026",
+      "summary": "The new installment of the freewheeling Grand Theft Auto franchise offers something welcome and new: moral instruction.",
+      "section": "opinion",
+      "thumbnail": "https://static01.nyt.com/images/2026/12/12/opinion/12marsh/12marsh-largeHorizontalJumbo.jpg",
+      "modifiedAt": ""
+    },
+    {
+      "source": {
+        "id": "nytimes",
+        "name": "The New York Times",
+        "domain": "nytimes.com"
+      },
+      "url": "https://www.nytimes.com/2026/12/12/world/europe/oldest-person-dies-england.html",
+      "totalComments": 108,
+      "comments": [
+        {
+          "name": "William Duckworth",
+          "location": "ATL",
+          "body": "I love the story of the documented world's oldest person, Jeanne Calment, who lived to be 122. She signed a life-estate contract on her apartment at age 90 in 1960 in exchange for right of occupancy and 2500  francs a month. She outlived the property's owner and his family had to continue paying until her death. IIRC, she smoked.",
+          "recommendations": 1,
+          "replyCount": 0,
+          "timestamp": 1797134587,
+          "timesPick": false
+        },
+        {
+          "name": "Kathy",
+          "location": "Oregon",
+          "body": "My mother lived two weeks shy of 96.  She grew her own organic garden where ever we lived and never bought canned or packaged foods.  She was old school and made her own bread and would cook big pots of food for those of us kids that still lived in town. She loved  baking and cooking. \nShe was on virtually no medications.  She finally went home to be with my father and other family members.",
+          "recommendations": 3,
+          "replyCount": 0,
+          "timestamp": 1797131837,
+          "timesPick": false
+        },
+        {
+          "name": "Gabe",
+          "location": "Washington, DC",
+          "body": "She was a living legend w/ great genes. She lived a full and grateful life, and that’s what it’s all about. RIP.",
+          "recommendations": 6,
+          "replyCount": 0,
+          "timestamp": 1797123912,
+          "timesPick": false
+        },
+        {
+          "name": "js",
+          "location": "somewhere",
+          "body": "Strange to think my grandmother was older than her. My grandma was born in 1900 and passed away in 1992.",
+          "recommendations": 3,
+          "replyCount": 0,
+          "timestamp": 1797123630,
+          "timesPick": false
+        },
+        {
+          "name": "Carl Whelan",
+          "location": "Midwest",
+          "body": "“Never arguing with anyone,” she said. “I listen and I do what I like.”\n\nI've been quite lucky to have been married for many decades now to a person exactly like this. These are strong and resilient personalities, regardless of how long their genetic makeups permit them to live.",
+          "recommendations": 7,
+          "replyCount": 0,
+          "timestamp": 1797122667,
+          "timesPick": false
+        },
+        {
+          "name": "Rowena",
+          "location": "New York",
+          "body": "I want to live forever. It's scary that people are dying as young as 117. That's not nearly long enough for me.",
+          "recommendations": 9,
+          "replyCount": 0,
+          "timestamp": 1797116859,
+          "timesPick": false
+        },
+        {
+          "name": "Dennis",
+          "location": "Plymouth, MI",
+          "body": "King Edward VII. This is early episode of \"Upstairs Downstairs\"  territory.",
+          "recommendations": 6,
+          "replyCount": 0,
+          "timestamp": 1797114181,
+          "timesPick": false
+        },
+        {
+          "name": "L Martin",
+          "location": "BC",
+          "body": "Many reading this must, with great hope, be specifically seeking a history of any tobacco or alcohol usage.",
+          "recommendations": 3,
+          "replyCount": 0,
+          "timestamp": 1797114177,
+          "timesPick": false
+        }
+      ],
+      "title": "Ethel Caterham, World’s Oldest Person, Dies at 117",
+      "byline": "Mack Liederman",
+      "publishedAt": "December 12, 2026",
+      "summary": "Ms. Caterham was the first British person to reach 117 years old. She was the last person to have lived under King Edward VII, the eldest son of Queen Victoria.",
+      "section": "world",
+      "thumbnail": "https://static01.nyt.com/images/2026/12/11/multimedia/11xp-caterham-wvch/11xp-caterham-wvch-largeHorizontalJumbo.jpg",
+      "modifiedAt": ""
+    },
+    {
+      "source": {
+        "id": "nytimes",
+        "name": "The New York Times",
+        "domain": "nytimes.com"
+      },
+      "url": "https://www.nytimes.com/2026/12/12/opinion/frank-miller-batman-antihero.html",
+      "totalComments": 103,
+      "comments": [
+        {
+          "name": "John Smith",
+          "location": "Springfield",
+          "body": "So he got mugged and turned it into a billion-dollar series that taught vigilantism to millions of kids? It would have been better had he just moved back to Jersey.",
+          "recommendations": 7,
+          "replyCount": 0,
+          "timestamp": 1797120331,
+          "timesPick": false
+        },
+        {
+          "name": "David",
+          "location": "Asheville",
+          "body": "Of all the things I remember of that graphic novel, back when it came out, devouring it, is the exchange between Reagan and Superman: \"That's a good boy.\"",
+          "recommendations": 1,
+          "replyCount": 0,
+          "timestamp": 1797119147,
+          "timesPick": false
+        },
+        {
+          "name": "Tony from Truro",
+          "location": "Truro",
+          "body": "He would avenge the brutal subway attack in New York City also.",
+          "recommendations": 2,
+          "replyCount": 0,
+          "timestamp": 1797118618,
+          "timesPick": false
+        },
+        {
+          "name": "JR",
+          "location": "CA",
+          "body": "Reminds me of James Ellroy.  Two fellas I would not like to have a beer with.",
+          "recommendations": 4,
+          "replyCount": 0,
+          "timestamp": 1797118610,
+          "timesPick": false
+        },
+        {
+          "name": "Eric",
+          "location": "Massachusetts",
+          "body": "Frank Miller needs to be credited with reintroducing an adult tone to comic books. Prior to the Comics Code Authority, comic books were equally for adults and for children. Max Gaines, the “inventor” of the comic book, got the idea to reprint old Sunday Funnies in a periodical because he, as an adult, liked to reread old comics. Fredric Wertham, Eates Kefauver, and the like then tried to ruin the industry as a means to boost their careers. RIP Frank Miller.",
+          "recommendations": 5,
+          "replyCount": 0,
+          "timestamp": 1797118580,
+          "timesPick": false
+        },
+        {
+          "name": "Mauricio",
+          "location": "PA",
+          "body": "Miller's Wolverine mini-series and Daredevil run shaped my understanding of story and cemented my love of comics as I was leaving childhood and entering middle school. I reread and pondered those stories for years. RIP",
+          "recommendations": 2,
+          "replyCount": 0,
+          "timestamp": 1797117802,
+          "timesPick": false
+        },
+        {
+          "name": "Mel",
+          "location": "Jersey",
+          "body": "I guess it was interesting at first although the Adam West series will always be my favorite Batman.  Problem was EVERY hero had to then be a dark brooding figure so it became tedious where I wished there was just an old school good guy.",
+          "recommendations": 4,
+          "replyCount": 0,
+          "timestamp": 1797117650,
+          "timesPick": false
+        },
+        {
+          "name": "maria m.",
+          "location": "Washington state",
+          "body": "These cater to the juvenile in adults, and give children permission to be vengeful.  \n\nI don't think it's good for society. But the uber capitalists in charge of the media do all they can to ensure that people only  think about is money, material success and satisfying personal appetites.\n\nAt least there's still anime like Barakamon and One Piece.",
+          "recommendations": 2,
+          "replyCount": 1,
+          "timestamp": 1797117514,
+          "timesPick": false
+        }
+      ],
+      "title": "This Man Is the Reason Batman Will Beat You to a Pulp",
+      "byline": "Gabriel Roth",
+      "publishedAt": "December 12, 2026",
+      "summary": "Frank Miller, who died on Dec. 6, changed the course of pop culture by imagining superheroes who weren’t hesitant to beat someone to a pulp.",
+      "section": "opinion",
+      "thumbnail": "https://static01.nyt.com/images/2026/12/12/opinion/11roth/11roth-largeHorizontalJumbo-v2.jpg",
+      "modifiedAt": ""
+    },
+    {
+      "source": {
+        "id": "nytimes",
+        "name": "The New York Times",
+        "domain": "nytimes.com"
+      },
+      "url": "https://www.nytimes.com/2026/12/12/realestate/illegal-apartment-tenant-rights.html",
+      "totalComments": 76,
+      "comments": [
+        {
+          "name": "anonymouse",
+          "location": "underfoot",
+          "body": "California has abundant tenant protections. A friend of mine lived in an illegal space designed to look like a garage from the outside. He got all his rent refunded.",
+          "recommendations": 5,
+          "replyCount": 0,
+          "timestamp": 1797109426,
+          "timesPick": false
+        },
+        {
+          "name": "Michael Dodge Thomas",
+          "location": "Evanston, IL",
+          "body": "A $20,000 MINIMUM relocation fee? \n\nAre the tenants moving to Hawaii? \n\nWhen I was a young man, buying and owning an owner-occupied two- or three-flat was a traditional path to financial stability for working-class families.\n\nThese sorts of disproportionate fees and penalties  - and as a small landlord, I can attest that in many places they are imposed for what amounts to minor documentation errors  (ex: failure to give the tenant the radon, lead paint AND the informational bedbug brochures EVERY time they renew the lease), and are one reason it's become increasingly hazardous to your financial health to be a small landlord. \n\nIf tenant activists and city council members want to bring down the hammer this way, they will; a lot more voters are tenants than landlords. \n\nBut don't complain if the result is that more and more small-scale property managers leave the business and their properties are purchased by behemoth management and investment firms with longer time frames, deeper pockets, and better lawyers than the City.\n\nWith predictable results for the tenants - they end up under management by a 24-year-old MBA halfway across the country, with his feet up on the desk and the lawyers on speed-dial.\n\nCan you say \"takings clause\"?\n\nThey can, and they have a receptive audience at the SCOTUS.",
+          "recommendations": 8,
+          "replyCount": 0,
+          "timestamp": 1797109425,
+          "timesPick": false
+        },
+        {
+          "name": "Nonnme",
+          "location": "CA",
+          "body": "I am sure she has nothing to worry about in Los Angeles County and especially in the Peoples Republic of Santa Monica. It’s almost impossible to enforce any laws restricting tenancy- no matter is actually written in the books. Any halfway decent tenant advocate lawyer - she will almost certainly have access to free or very discounted legal aide - can obstruct the enforcement of almost any laws which might otherwise result in her eviction. The property owner will almost certainly be able to avoid code enforcement and fines. \nThere are yards where motor homes are parked and illegally rented out to tenants . Neighbors complain to their local elected officials but to general deaf ears.",
+          "recommendations": 5,
+          "replyCount": 0,
+          "timestamp": 1797109421,
+          "timesPick": false
+        },
+        {
+          "name": "anonymouse",
+          "location": "underfoot",
+          "body": "If the new owner has any brains, they did their homework to learn that the unit was illegal and being illegally occupied, and knew what the cost would be to get the renter out, and factored that into the price they paid.\n\nSo they got their payoff in a lower price and the seller was punished for renting illegally in getting that lower price. That's all settled. The renter should now pursue all her rights and get paid as much as she can because she's going to be tossed into a tough and expensive rental market.\n\nEveryone knows the rules of the game, or can learn them, and play it intelligently. Nobody needs to be a victim in this scenario.",
+          "recommendations": 6,
+          "replyCount": 0,
+          "timestamp": 1797109420,
+          "timesPick": false
+        },
+        {
+          "name": "Ilene Bilenky",
+          "location": "Ridgway, CO",
+          "body": "Is there any observation of the many non-permitted basements and multiple immigrant/curtained places in MYC? Or is that not relevant?",
+          "recommendations": 0,
+          "replyCount": 0,
+          "timestamp": 1797109420,
+          "timesPick": false
+        },
+        {
+          "name": "Me",
+          "location": "Here",
+          "body": "If the place gets immediately red tagged the tenant will be locked out of the place right away.  Then you have to sue.  \n\nGood luck with that.",
+          "recommendations": 3,
+          "replyCount": 0,
+          "timestamp": 1797101610,
+          "timesPick": false
+        },
+        {
+          "name": "Debe",
+          "location": "Atlantic Beach FL",
+          "body": "Glad to see the comments opened up again.",
+          "recommendations": 8,
+          "replyCount": 0,
+          "timestamp": 1797101607,
+          "timesPick": false
+        },
+        {
+          "name": "Mags",
+          "location": "East cupcake, USA",
+          "body": "Oh good! Comments are back. Thank you!",
+          "recommendations": 3,
+          "replyCount": 0,
+          "timestamp": 1797101606,
+          "timesPick": false
+        }
+      ],
+      "title": "It Turns Out Your Apartment Is Illegal. What Rights Do You Have?",
+      "byline": "Jill Terreri Ramos",
+      "publishedAt": "December 12, 2026",
+      "summary": "A reader in Santa Monica, Calif., worries that her daughter may lose her rental apartment if it wasn’t properly permitted. But there are tenant protections to explore.",
+      "section": "realestate",
+      "thumbnail": "https://static01.nyt.com/images/2026/12/13/realestate/12re-ASK-illegal-apt/12re-ASK-illegal-apt-largeHorizontalJumbo.jpg",
+      "modifiedAt": ""
+    },
+    {
+      "source": {
+        "id": "nytimes",
+        "name": "The New York Times",
+        "domain": "nytimes.com"
+      },
+      "url": "https://www.nytimes.com/2026/12/12/business/tiaa-trusted-contacts.html",
+      "totalComments": 46,
+      "comments": [
+        {
+          "name": "PSG",
+          "location": "🇺🇸",
+          "body": "\"a trained associate manually reviews each form and enters the information from the form into the client’s account.\"\n\nWhy involve a human? That is totally unnecessary and creates the opportunity for errors. \n\nComputers are very, very good at taking information that the client types in and saving it to account databases. \n\nTIAA decided to take the inefficient, error-prone approach, for some reason.",
+          "recommendations": 4,
+          "replyCount": 0,
+          "timestamp": 1797124090,
+          "timesPick": false
+        },
+        {
+          "name": "Mary Ann",
+          "location": "New Jersey",
+          "body": "Think the real moral of this story is check your accounts yearly and be vigilant, just as we all are now with emails, phone calls and everything else! The ease of hacking is one problem, poor staff is another, but let us not forget Bernie Madoff who “made off” with many smart people’s money.",
+          "recommendations": 4,
+          "replyCount": 1,
+          "timestamp": 1797119392,
+          "timesPick": false
+        },
+        {
+          "name": "Tom",
+          "location": "Chicago",
+          "body": "Not only should your check your beneficiaries every year, but also print out your balances and those names as well, just in case it goes 'poof.'",
+          "recommendations": 6,
+          "replyCount": 0,
+          "timestamp": 1797119240,
+          "timesPick": false
+        },
+        {
+          "name": "kchi",
+          "location": "Washington DC",
+          "body": "Good reason not to use TIAA",
+          "recommendations": 0,
+          "replyCount": 1,
+          "timestamp": 1797119168,
+          "timesPick": false
+        },
+        {
+          "name": "hen3ry",
+          "location": "Westchester, NY",
+          "body": "Why, if she named one trusted contact, did TIAA add two others?  Is this a scam or an example of something far more troubling:  AI or a person doing more than what was necessary?  There are so many ways to separate people from their money that it's frightening.  The bank can decide we're engaging in criminal activity when we move too much money too often.  That results in our being blocked from our accounts.  Or we're caught in the idiot telephone menus that don't solve the problems but neither can a real person.  ( I had this experience with activating my ATM card.  It wasn't a valid number according to the system and the person couldn't fix it either.  How nice.)  \n\nThe other thing is when the bank decides we're not using our overdraft protection enough and lowers it.  The solution:  reapply to get the amount raised.  It doesn't occur to the architects of these decisions that overdraft protection is just that:  protection we shouldn't have to use but it's there.\n\nMaybe we need less reliance on technology that depends upon speed and reading ridiculously long codes that must be typed in to get into our accounts, and better thought out protection on the part of the banks.  The same applies to our other accounts.  It's still too easy for them to be hacked with no information from us.  I'll bet that AI could teach every company  a thing or two about how flimsy their \"protection\" is.",
+          "recommendations": 1,
+          "replyCount": 0,
+          "timestamp": 1797118777,
+          "timesPick": false
+        },
+        {
+          "name": "dave",
+          "location": "santa rosa",
+          "body": "This is insane. Pure and simple. I would not have an account with TIAA after reading this.",
+          "recommendations": 4,
+          "replyCount": 2,
+          "timestamp": 1797110359,
+          "timesPick": false
+        },
+        {
+          "name": "AJPeabody",
+          "location": "Lawn Guyland",
+          "body": "Another example of incompetence explaining possible malevolence.",
+          "recommendations": 11,
+          "replyCount": 0,
+          "timestamp": 1797110359,
+          "timesPick": false
+        },
+        {
+          "name": "res66",
+          "location": "nyc",
+          "body": "\"American Express employees faced restricted access to retirement accounts when a service provider, Principal, experienced a security “incident” that could have been A.I.-enabled.\"\nYeah, not just American Express but EVERYONE who is a member of an IATSE union -- about 170,000 people -- who STILL do not have access to their Principal accounts.\nIn this case, Principal is NOT our \"pal\"!",
+          "recommendations": 5,
+          "replyCount": 0,
+          "timestamp": 1797110359,
+          "timesPick": false
+        }
+      ],
+      "title": "Strangers’ Names Showed Up on Her Retirement Account. Cue the Panic.",
+      "byline": "Ron Lieber",
+      "publishedAt": "December 12, 2026",
+      "summary": "TIAA asked a retired professor to name a trusted contact, in case it had concerns about her well-being. Then it added two people she’d never met.",
+      "section": "business",
+      "thumbnail": "https://static01.nyt.com/images/2026/12/12/business/12Biz-How-TIAA/12Biz-How-TIAA-largeHorizontalJumbo.jpg",
+      "modifiedAt": ""
+    },
+    {
+      "source": {
+        "id": "nytimes",
+        "name": "The New York Times",
+        "domain": "nytimes.com"
+      },
+      "url": "https://www.nytimes.com/2026/12/12/world/europe/kathryn-turner-marks-spencer-food-tiktok-uk.html",
+      "totalComments": 45,
+      "comments": [
+        {
+          "name": "Diane FitzGibbon",
+          "location": "Centreville, VA",
+          "body": "I was in England for a week in October, and I was thrilled to be able to get some snacks at M&S while in Paddington Station each time I went through that station. Then it was across the street from my hotel, the Metropole. I love their food store and their clothing store! I'm looking forward to another trip, which will include more M&S stops!",
+          "recommendations": 0,
+          "replyCount": 0,
+          "timestamp": 1797132658,
+          "timesPick": false
+        },
+        {
+          "name": "Cloud",
+          "location": "Cuckoo Land",
+          "body": "I miss their veggie and vegan savory items especially around the holidays.   Trader Joes  seems similar albeit cheaper and not as good.",
+          "recommendations": 0,
+          "replyCount": 0,
+          "timestamp": 1797121454,
+          "timesPick": false
+        },
+        {
+          "name": "Bradley",
+          "location": "Atlanta",
+          "body": "Never used TikTok and never plan to, but one thing's for sure: but no better place to put British food than that platform. No talent meets no talent.",
+          "recommendations": 0,
+          "replyCount": 0,
+          "timestamp": 1797118550,
+          "timesPick": false
+        },
+        {
+          "name": "Joanna",
+          "location": "London",
+          "body": "Marks and Sparks were rather renowned decades ago for its, let's say, sturdy ladies' underwear but they still were market leaders, by far.  Thirty or forty years ago, women were just used to functional undies.  Times changed and M&S were slow to follow trends but these days, their range is as up-to-date as anyone else's.  I am surprised the article does not mention their 'Meal Deals', a choice of one sandwich, one dessert and a soft drink, all for five pounds or so, now a staple desk lunch for thousands and thousands in Britain.",
+          "recommendations": 0,
+          "replyCount": 0,
+          "timestamp": 1797118544,
+          "timesPick": false
+        },
+        {
+          "name": "XPatriot",
+          "location": "New Mexico",
+          "body": "Marks and Spencer upmarket? Yes… ish. But if you’re looking for the crème de la crème of British supermarkets then you need the unbeatable Waitrose!!",
+          "recommendations": 1,
+          "replyCount": 0,
+          "timestamp": 1797118543,
+          "timesPick": false
+        },
+        {
+          "name": "BIY",
+          "location": "MA",
+          "body": "I love Kathryn Turner's videos on IG and was so excited to see the Percy Pigs in Target, I brought them! good work Kathryn.  I so wish we had M&S over here and some Next stores too!",
+          "recommendations": 1,
+          "replyCount": 0,
+          "timestamp": 1797113367,
+          "timesPick": false
+        },
+        {
+          "name": "Amina",
+          "location": "Washington",
+          "body": "I would kill for an M&S food hall in Washington DC!!!",
+          "recommendations": 4,
+          "replyCount": 0,
+          "timestamp": 1797111038,
+          "timesPick": false
+        },
+        {
+          "name": "OffToMarsForGood",
+          "location": "MakeALeftatAldebaran",
+          "body": "I'm on board with having treats, but none of the highlighted treats in this article are appetizing to me. If I thought to try the strawberry and cream sandwich, I would do so in Japan.",
+          "recommendations": 2,
+          "replyCount": 0,
+          "timestamp": 1797111000,
+          "timesPick": false
+        }
+      ],
+      "title": "Is This Marks & Spencer Executive Britain’s TikTok Queen of Food?",
+      "byline": "Karla Adam",
+      "publishedAt": "December 12, 2026",
+      "summary": "A veteran employee of Marks & Spencer, the upmarket grocery chain, has turned indulgent treats into viral sensations. Her rise on social media has coincided with new restrictions on junk food advertising.",
+      "section": "world",
+      "thumbnail": "https://static01.nyt.com/images/2026/12/03/multimedia/00xp-marksandspencer-grabs-promo/00xp-marksandspencer-grabs-promo-largeHorizontalJumbo.jpg",
+      "modifiedAt": ""
+    },
+    {
+      "source": {
+        "id": "nytimes",
+        "name": "The New York Times",
+        "domain": "nytimes.com"
+      },
+      "url": "https://www.nytimes.com/2026/12/12/opinion/katie-kitamura-nyt-175.html",
+      "totalComments": 40,
+      "comments": [
+        {
+          "name": "Gerald",
+          "location": "Portsmouth, NH",
+          "body": "What a gorgeous piece, Katie. It’s True Fiction. In my case, I still thank God that Bill Moyers interviewed the poet Robert Bly for a TV series and handed me what amounted to a script for coaxing my own father out of the armchair with which he mantled himself in retirement, for a journey together. When he died 5 years later, we’d broken through and let the good work happen. With nothing much left unsaid, though, it is still a tender area of my life. Your piece touched it.",
+          "recommendations": 0,
+          "replyCount": 0,
+          "timestamp": 1797120375,
+          "timesPick": false
+        },
+        {
+          "name": "William",
+          "location": "Lincoln, NE",
+          "body": "MAGA has it's own historical connection with drama between fathers and sons.   One of my Scots from Ireland male ancestors immigrated in 1821 at the age of 18.   He married a cousin and the family left Wheeling VA (now WV) for Iowa in 1853.   His eldest son had scouted the area in 1849-50.    His son was so well thought of, that he served on several juries during that time.   That son later married and was elected multiple times as a county commissioner.   The son was a very enthsiastic \"Lincoln\" man.    The immigrant father was a \"copperhead\" in outspoken support of slavery and the Confederacy.    The governor of Iowa sent out the State Militia to quell the dissentions.   The son was embarrassed of his father being stopped by the sheriff, weapon taken, and the father going into hiding to avoid  Union supporters.   The straw that broke the camel's back was the assassination of President Lincoln.   The son sold his neighboring farm and moved his family to his inlaws.    The estrangement continued when the son and daughter in law died young and left behind 8 orphans.   The father lifted not one finger for those grandchildren orphans.   The good news is that all eight orphans lived very honorable lives with the eldest being surrogate parents for a lifetime.   We should not imagine that magical cures are in the offing.",
+          "recommendations": 0,
+          "replyCount": 0,
+          "timestamp": 1797120372,
+          "timesPick": false
+        },
+        {
+          "name": "Emily",
+          "location": "New Salem, Massachusetts",
+          "body": "This is very beautiful. Thank you. We all yearn for David.",
+          "recommendations": 1,
+          "replyCount": 0,
+          "timestamp": 1797113708,
+          "timesPick": false
+        },
+        {
+          "name": "Truth to Power",
+          "location": "Mexico",
+          "body": "My dad, a high ranking American military officer, starting beating me at age 5. The beatings became brutal and bloody by the time I was 8 and stopped when I went off to college at 18.\nAt age 39, he was 65, he started threatening me once again. I got up and said, I never want to see or hear from you again in 1990. He is now 102, and it has been a healing decision to cut that toxic umbilical cord 36 years ago.\nI will always be grateful to my dad for never hurting my mom or my 2 sisters.",
+          "recommendations": 10,
+          "replyCount": 0,
+          "timestamp": 1797108222,
+          "timesPick": false
+        },
+        {
+          "name": "JudgeRoyBean",
+          "location": "Ohio",
+          "body": "I have two sons, 33 and 30.  I'm 73.  I look back on the \"stuff\" I put my parents through and they never kicked me to the curb.  I was 40 when our 1st was born, so I was used to a life of mostly sliding on the ice.  Being a dad was an icy plunge at that point in my life.  In fact, it was no longer \"my life.\"  \nI wasn't the best dad, but I was a great friend to my boys;  my wife's criticism of my parenting was, \"They need a father and you want to be their friend!\"   I had no ambitions for my sons other that they be as happy as this life allows. \nI'm sure that I gave them cause to fall out with me.  But THEY never gave ME cause to fall out with them.  And they never will.",
+          "recommendations": 6,
+          "replyCount": 0,
+          "timestamp": 1797108049,
+          "timesPick": false
+        },
+        {
+          "name": "Karl Young",
+          "location": "Gualala, CA",
+          "body": "Nice piece, but though a fictional account it was a little too close to home for easy reading for me.",
+          "recommendations": 1,
+          "replyCount": 0,
+          "timestamp": 1797107651,
+          "timesPick": false
+        },
+        {
+          "name": "Ramesh",
+          "location": "Texas",
+          "body": "I liked the article on how it read and touched an emotional center. I am amazed the arrogance and self-centeredness with which I conducted myself when I was younger. I learnt late that it is never too late to admit my failings.",
+          "recommendations": 2,
+          "replyCount": 0,
+          "timestamp": 1797107437,
+          "timesPick": false
+        },
+        {
+          "name": "Joe E",
+          "location": "Navy Yard",
+          "body": "I just looked mine up. \"Birth Rate Drops to Record Low\". :)",
+          "recommendations": 3,
+          "replyCount": 0,
+          "timestamp": 1797105816,
+          "timesPick": false
+        }
+      ],
+      "title": "Katie Kitamura: When a Father and Son Fall Out",
+      "byline": "Katie Kitamura",
+      "publishedAt": "December 12, 2026",
+      "summary": "Can a long-ago front page open a path to reunion?",
+      "section": "opinion",
+      "thumbnail": "https://static01.nyt.com/images/2026/12/12/opinion/12kitamura-175/12kitamura-175-largeHorizontalJumbo.jpg",
+      "modifiedAt": ""
+    },
+    {
+      "source": {
+        "id": "nytimes",
+        "name": "The New York Times",
+        "domain": "nytimes.com"
+      },
+      "url": "https://www.nytimes.com/2026/12/12/style/aurel-schmidt-drawings-skims.html",
+      "totalComments": 37,
+      "comments": [
+        {
+          "name": "matsonjones",
+          "location": "NYC",
+          "body": "I remember when she burst on the seat around 2009 or so. She was included in the 2010 Whitney Biennial. I think she simply expected that once she burst on the scene, the trajectory and velocity were only upwards. It’s a classic case of so many young artists – they want to be comets, but comets burn brightly across the sky and then die out, never to be seen again.  Real artists want to be stars – they don’t burn as bright initially, but they stay in the sky and twinkle forever.",
+          "recommendations": 4,
+          "replyCount": 0,
+          "timestamp": 1797125373,
+          "timesPick": false
+        },
+        {
+          "name": "SGK",
+          "location": "Austin Area",
+          "body": "I didn't read the article -- because I was fascinated by the bombastic, wacky, and wonderfully creative art work itself! Kudos, NYTimes for covering!",
+          "recommendations": 4,
+          "replyCount": 0,
+          "timestamp": 1797125171,
+          "timesPick": false
+        },
+        {
+          "name": "Lorrie",
+          "location": "Anderson, CA",
+          "body": "Most enjoyable and delightful art that can be compared to other art forms that are often indediscernable.",
+          "recommendations": 1,
+          "replyCount": 0,
+          "timestamp": 1797124356,
+          "timesPick": false
+        },
+        {
+          "name": "Adam NYC.",
+          "location": "NYC",
+          "body": "\"... with the technical finesse of Albrecht Dürer.\"\n\nHave you seen the technical finesse of Albrecht Dürer?\n\nThis is not the technical finesse of Albrecht Dürer.\n\nWhen we speak of Dürer's technical finesse we find ourselves in the same camp as da Vinci's anatomical precision, Hans Holbein the Younger's precision of expressing contour, Buonarroti's perfection of muscle tension, and Ingres' exquisite line control. \n\nWhile the subject o this article definitely has a sense of humor, she does not have senses equal equal to or comparable to Dürer or those equal to him. \n\nMe thinks the non-stop need for overstatement has caught up with the Times' arts editors.",
+          "recommendations": 58,
+          "replyCount": 0,
+          "timestamp": 1797122230,
+          "timesPick": false
+        },
+        {
+          "name": "Vincent S Panella",
+          "location": "NJ",
+          "body": "After the nuclear Armageddon, all that will be left: roaches, Cher, Snoop Dogg, and leopard print.",
+          "recommendations": 7,
+          "replyCount": 0,
+          "timestamp": 1797122209,
+          "timesPick": false
+        },
+        {
+          "name": "Walter Neff",
+          "location": "Boston",
+          "body": "“the technical finesse of Albrecht Dürer”?\nSurely you jest!\nMore like the mindless doodles of a middle schooler.",
+          "recommendations": 31,
+          "replyCount": 0,
+          "timestamp": 1797122208,
+          "timesPick": false
+        },
+        {
+          "name": "Voltaire2025",
+          "location": "Phila",
+          "body": "Relax everybody. Just take in the vibe. Nothing to get hung about. The drawings offer a lot to look at and are chock full of whimsy! Ms. Schmidt also gets 10 points for being Canadian!",
+          "recommendations": 12,
+          "replyCount": 1,
+          "timestamp": 1797122202,
+          "timesPick": false
+        },
+        {
+          "name": "Mark",
+          "location": "Mn",
+          "body": "Nobody really believes \"you can't talk about sex and drugs when they're all around us.\" So why say it? It's sounds so contrived and pretentious.",
+          "recommendations": 11,
+          "replyCount": 0,
+          "timestamp": 1797122196,
+          "timesPick": false
+        }
+      ],
+      "title": "She Loves Mess",
+      "byline": "Jacob Gallagher",
+      "publishedAt": "December 12, 2026",
+      "summary": "Aurel Schmidt captures the detritus of our consumerist lives in her cute but sinister pencil drawings.",
+      "section": "style",
+      "thumbnail": "https://static01.nyt.com/images/2026/12/12/multimedia/12AUREL-SCHMIDT-01-cbvt/12AUREL-SCHMIDT-01-cbvt-largeHorizontalJumbo.jpg",
+      "modifiedAt": ""
+    },
+    {
+      "source": {
+        "id": "nytimes",
+        "name": "The New York Times",
+        "domain": "nytimes.com"
+      },
+      "url": "https://www.nytimes.com/2026/12/12/arts/movies-tv-art-music-theater-2026.html",
+      "totalComments": 35,
+      "comments": [
+        {
+          "name": "Shelley",
+          "location": "NYC",
+          "body": "I’m still shocked birthright wasn’t on the theater top ten and disappointed it wasn’t included here, especially thinking about the extraordinarily poignant final gesture (I’ve learned, no spoilers!).",
+          "recommendations": 0,
+          "replyCount": 0,
+          "timestamp": 1797124070,
+          "timesPick": false
+        },
+        {
+          "name": "James",
+          "location": "Manhattan",
+          "body": "The lack of appreciation for Martin MsDonagh's \"Wild Horse Nine\" as well as John Malkovich's brilliant performance in that movie strikes me as a blind spot in the NYT's \"best list\" that indicates, to me at least, a real failing. You reviewer of that movie was initially met with an avalanche of criticism. I can't believe that I am the only person who is constantly disappointed by the paper's cultural criticism. And I wonder: Am I alone in this?",
+          "recommendations": 0,
+          "replyCount": 0,
+          "timestamp": 1797118108,
+          "timesPick": false
+        },
+        {
+          "name": "Scott Hillis",
+          "location": "Seattle",
+          "body": "+100 for Hoon Lee's performance in \"East of Eden.\" So many reviews focused on Florence Pugh's depiction of Cathy, but Lee emerged as the true beating heart of the series, a quiet but unyielding moral compass countering Cathy's nihilistic chaos.",
+          "recommendations": 1,
+          "replyCount": 0,
+          "timestamp": 1797105800,
+          "timesPick": false
+        },
+        {
+          "name": "Outtatown",
+          "location": "USA",
+          "body": "Who can possibly overlook Andrew Scott's riveting performance in \"Elsinore\"? He shed his own powerful personality and charisma, then re-birthed himself as Ian Charleson--and as Hamlet. Skillful and deeply moving. Unforgettable.",
+          "recommendations": 2,
+          "replyCount": 0,
+          "timestamp": 1797102725,
+          "timesPick": false
+        },
+        {
+          "name": "Left Coast",
+          "location": "California",
+          "body": "Well now I really have envy of those living in NYC. Imagine seeing Stevie Wonder at MSG and John Early and Laurie Metcalf on Broadway! The Arts are the pulse of life. Let us all engage in music, film, books, and theatre that excite us.",
+          "recommendations": 1,
+          "replyCount": 0,
+          "timestamp": 1797101068,
+          "timesPick": false
+        },
+        {
+          "name": "And",
+          "location": "NYC",
+          "body": "Harry Styles at MSG. I saw him seven times. Every single time was slightly different but always full on entertainment. The moment he stepped onto the stage the energy in the arena was electric, a sense that everyone and everything was in its right place and right where they belonged. It felt like nothing bad could touch you inside that arena when he was on the stage performing and talking to people in the audience. It wasn’t just a musical performance but a coming together of community. Harry did that. He created that. Kudos to him.",
+          "recommendations": 1,
+          "replyCount": 0,
+          "timestamp": 1797100508,
+          "timesPick": false
+        },
+        {
+          "name": "Teddy D.",
+          "location": "Minneapolis",
+          "body": "I realize it is cool for a NYT critic to be contrarian, but I guarantee that the one thing that stuck will all of them was \"You Can See Everything\".",
+          "recommendations": 3,
+          "replyCount": 0,
+          "timestamp": 1797100042,
+          "timesPick": false
+        },
+        {
+          "name": "Nicole",
+          "location": "California",
+          "body": "While I recognize that this is the New York Times, I read through this and couldn’t help but think, “where are the mentions of all the remarkable things that happened in California?”\n\nSome highlights:\n* the Golden State Valkyrie’s won the WNBA championship and only their second season. They made history as the fastest North American major professional sports expansion team since 196 to win a championship.\n* The SF- based Anthropic went public in one of the most extraordinary stock market debuts in history. The event reinforce the Bay Area as the global  epicenter of AI.\n* Elim Chan was appointed the first female music director in San Francisco Symphony’s 115 year history. She is breaking a significant gender barrier among America’s leading orchestras. What about the major milestone events in LA this year?\n* LACMA unveiled its transformative new building. The building stretches across Wilshire Boulevard and represents a major architectural and cultural milestone.\n* The world‘s largest wildlife crossing opened on December 2. It connects wildlife habitats fragmented by decades of urban development. It represents a landmark achievement in American conservation.\n* The world‘s first AI art museum opened June 20. Dataland, created by digital artist Refik Anatol, opened in downtown LA’s Frank Gary-designed LA complex.\n\nJust some suggestions of what is happening in this phenomenal state!",
+          "recommendations": 0,
+          "replyCount": 1,
+          "timestamp": 1797100042,
+          "timesPick": false
+        }
+      ],
+      "title": "49 Things That Stuck With Us in 2026",
+      "byline": "The New York Times",
+      "publishedAt": "December 12, 2026",
+      "summary": "Madonna rapping. Shoegaze in a parking lot. Episode 3 of “Lanterns.” These are a few of the performances, shows and other moments Culture staffers couldn’t stop thinking about.",
+      "section": "arts",
+      "thumbnail": "https://static01.nyt.com/images/2026/12/13/arts/13cul-best-staffers-top-SUB/13cul-best-staffers-top-SUB-largeHorizontalJumbo.jpg",
+      "modifiedAt": ""
+    },
+    {
+      "source": {
+        "id": "nytimes",
+        "name": "The New York Times",
+        "domain": "nytimes.com"
+      },
+      "url": "https://www.nytimes.com/2026/12/12/books/review/frank-capra-sam-wasson.html",
+      "totalComments": 19,
+      "comments": [
+        {
+          "name": "Richard Jewett",
+          "location": "Washington, D.C.",
+          "body": "If we have nothing to aspire to, we are simply forever mired in our own dull, circumscribed, plodding existence, never striving to rise above.  Thank god Capra pointed the way to excellence!",
+          "recommendations": 1,
+          "replyCount": 0,
+          "timestamp": 1797122784,
+          "timesPick": false
+        },
+        {
+          "name": "Walter Neff",
+          "location": "Boston",
+          "body": "Capra’s simplistic boiler plate,  formulaic, cornpone films make Norman Rockwell seem like a hard nosed cynical painter of society’s underbelly by comparison. Difficult to believe movie audiences were ever so simple minded and gullible to sit through the “Capra corn”.",
+          "recommendations": 1,
+          "replyCount": 0,
+          "timestamp": 1797120221,
+          "timesPick": false
+        },
+        {
+          "name": "Jeff",
+          "location": "Across from coffee shop",
+          "body": "When Capra published his autobiography, I was a film student at NYU.  I gulped it down.  But there were odd things in the book.  I remember him saying something about one of his guiding principles in an early section of the book and then describing a decision he made later that was a direct violation of those principles.  I wrote to him c/o the publisher, saying I was a big fan of IT'S A WONDERFUL LIFE and his other work, but that I was disturbed by this ethical inconsistency.  He sent me a short letter.  \"Dear Jeff: Any friend of IT'S A WONDERFUL LIFE is a friend of mine.  I hope you'll take your inspiration from my films and not my life.\"  After reading Joseph McBride's terrific biography, I understood that letter better.",
+          "recommendations": 2,
+          "replyCount": 0,
+          "timestamp": 1797120077,
+          "timesPick": false
+        },
+        {
+          "name": "E. Rosewater",
+          "location": "Rosewater, IN",
+          "body": "There are some fine things in Sam Wasson's book on Frank Capra -- a little sidebar on how Capra, Harold Ross and others helped back ex-vaudevillian Dave Chasen's famous restaurant is priceless, and Wasson clearly was privy to an enormous amount of research. \n\nBut the best book to date on Frank Capra is still Joseph McBride's \"Frank Capra: The Catastrophe of Success.\"",
+          "recommendations": 2,
+          "replyCount": 0,
+          "timestamp": 1797118148,
+          "timesPick": false
+        },
+        {
+          "name": "LawrenceHatab",
+          "location": "Las Vegas",
+          "body": "Yeah, Capra can be schmaltzy, but given our recent \"It's a Miserable Life\" politics, it's refreshing. And \"Wonderful Life\" has some profound moments, like when he notices gleefully his  bloody lip (\"Bert, my mouth is bleeding!\"): Even a punch in the mouth is beautiful marked against non-existence. It would have been enough to enjoy seeing his wife and kids. Nice touch including a painful event: Everything, good and bad, is wrapped together in the value of life. Nietzsche would be proud.",
+          "recommendations": 9,
+          "replyCount": 0,
+          "timestamp": 1797102842,
+          "timesPick": false
+        },
+        {
+          "name": "Joel Fritz",
+          "location": "East Bay",
+          "body": "I've been a Capra fan since I was a kid.  I grew up on '30s movies because TV showed so many of them in non-network time in the '50s.  \"Wonderful Life\" was an exception for me.  \"Piece of cheese\" is what I thought the first time I saw it.  I haven't changed my opinion.  I know I'm not in the majority.",
+          "recommendations": 3,
+          "replyCount": 0,
+          "timestamp": 1797101290,
+          "timesPick": false
+        },
+        {
+          "name": "Asterisk 2",
+          "location": "Apex NC",
+          "body": "Oh honestly this is one of the finest biographies we have had for some time, particularly in film; remember the days of Callow on Welles or sturdy bios of Spencer Tracy, Barbara Stanwyck, John Ford ... I do not understand what happened to that sort of book; we lack diverse opinion on cultural touchstones threatened by false irrelevancy; but this, this was good; the \"fan\" element indeed died down in the rendering of Capra's post high watermark career that really did come off fair-minded. Thank you for putting a spotlight on this. I did not know how \"It's a Wonderful Life\" came close to winning picture over \"The Best Years of Our Lives,\" both absolute favorites, distinct somewhat dark work, some of which heralds the imminent arrival of someone like Cassavetes, who could use some love aside from fans in the Criterion closet.",
+          "recommendations": 0,
+          "replyCount": 0,
+          "timestamp": 1797100253,
+          "timesPick": false
+        },
+        {
+          "name": "Sam",
+          "location": "LA",
+          "body": "Capra named names. He got away with it. Kazan didn't!",
+          "recommendations": 5,
+          "replyCount": 0,
+          "timestamp": 1797098578,
+          "timesPick": false
+        }
+      ],
+      "title": "It’s a Wonderful Life, Sometimes: The Fairy-Tale World of Frank Capra",
+      "byline": "Caryn James",
+      "publishedAt": "December 12, 2026",
+      "summary": "Sam Wasson may overdo the adulation, but his biography is so fair-minded and detailed that it allows plenty of room for disagreement.",
+      "section": "books",
+      "thumbnail": "https://static01.nyt.com/images/2026/12/27/multimedia/00TBR-Wasson-Review-fbct/00TBR-Wasson-Review-fbct-largeHorizontalJumbo.jpg",
+      "modifiedAt": ""
+    }
+  ]
+}
