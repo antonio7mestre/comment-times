@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-14T04:13:15.639Z",
+  "generatedAt": "2026-12-14T04:41:40.028Z",
   "days": [
     "2026-12-12",
     "2026-12-13"
@@ -11,9 +11,9 @@
     "todayOnly": false,
     "commentLimit": 8,
     "commentsToStore": 8,
-    "windowEnd": "2026-12-14T04:12:16.565Z",
+    "windowEnd": "2026-12-14T04:40:41.549Z",
     "windowHours": 24,
-    "windowStart": "2026-12-13T04:12:16.565Z"
+    "windowStart": "2026-12-13T04:40:41.549Z"
   },
   "sources": [
     {
@@ -100,7 +100,7 @@
           "name": "Peace",
           "location": "BOSTON MA",
           "body": "For her entire life, she's been drinking Republican Kool-Aid and refusing detox.",
-          "recommendations": 8,
+          "recommendations": 9,
           "replyCount": 0,
           "timestamp": 1797197840,
           "timesPick": false
@@ -109,7 +109,7 @@
           "name": "Rich",
           "location": "Amherst Ma",
           "body": "Why wasn’t the Governor asked about the alleged corruption of the Trump administration and family members?",
-          "recommendations": 7,
+          "recommendations": 8,
           "replyCount": 0,
           "timestamp": 1797197835,
           "timesPick": false
@@ -118,7 +118,7 @@
           "name": "Tamm Ardant",
           "location": "Palm Springs, Ca",
           "body": "A soft-hitting interview. Where were the questions about Trump's grift and his felonies? That said, this person is setting herself up for a presidential run. Yikes!",
-          "recommendations": 8,
+          "recommendations": 10,
           "replyCount": 0,
           "timestamp": 1797197835,
           "timesPick": false
@@ -136,7 +136,7 @@
           "name": "Steve M",
           "location": "Spokane Washington",
           "body": "She's right MAGA isn't dead. It's just stunted. It's central precepts (racism, sexism, greed, selfishness...our lower passions) are just subdued for now. Think of the Blue Wave as a successful cancer treatment that will require many future doses of therapy, but can never be fully eradicated. William Faulkner said it well, something like \"the past is never dead, it's just past.\"",
-          "recommendations": 8,
+          "recommendations": 9,
           "replyCount": 0,
           "timestamp": 1797191057,
           "timesPick": false
@@ -163,7 +163,7 @@
           "name": "Hana",
           "location": "Desu",
           "body": "Wow, David. It took you long enough. I'm an atheist and I became aware of the problem after about three of these shows. Why did it take you 20 years?",
-          "recommendations": 21,
+          "recommendations": 22,
           "replyCount": 0,
           "timestamp": 1797195395,
           "timesPick": false
@@ -172,7 +172,7 @@
           "name": "Mask of Comedy/Tragedy",
           "location": "Northeast",
           "body": "I agree that we need to stop idolizing the anti-hero. We need to do better. And a good starting point for that is to understand that life presents us with constant choices along the way. We must strive to do the right thing, even when it is not easy. \nAt the same time, we should be savvy enough to understand that evil does not always present itself  with horns and a red cape. The person who appears to be upstanding, a good husband and father, part of the community, etc., may also be a real-life villain. And a person who is mostly good can also make a very bad choice. \nChoices. Every day we are given the opportunity to make good choices, to spread virtue rather than evil, to act as a good example to others.  This process of being a good human being needs to be understood and emphasized. Goodness does not just reside inert in a person.  Heroism can only ever be the result of good choices.",
-          "recommendations": 27,
+          "recommendations": 28,
           "replyCount": 0,
           "timestamp": 1797195394,
           "timesPick": false
@@ -181,7 +181,7 @@
           "name": "Anita",
           "location": "Glendale, California",
           "body": "I grew up in northern New Jersey about a mile from the Soprano's strip club, \"Bada Bing\" [really called Satin Dolls]. I hated  The Sopranos. It just provided fodder for New Jersey mafia jokes, revived tired ethnic stereotypes, and like David French conveys in this piece, presented extreme violence, selfishness, and anti-social behavior as \"entertainment\". Can't complex characters have a true and deep moral core? If not, why not? What is wrong with us?",
-          "recommendations": 26,
+          "recommendations": 28,
           "replyCount": 0,
           "timestamp": 1797195393,
           "timesPick": false
@@ -208,7 +208,7 @@
           "name": "CozyKing",
           "location": "NC",
           "body": "I think the author has a drastic misunderstanding of what the term ‘anti-hero’ means.",
-          "recommendations": 16,
+          "recommendations": 17,
           "replyCount": 0,
           "timestamp": 1797195391,
           "timesPick": false
@@ -226,7 +226,7 @@
           "name": "Stephen",
           "location": "Cape Cod",
           "body": "Great. Let's see if the anti-Christ of Elon Musk will be punished. I am already sickened in hearing President Obama - in his recent interview - react to a reference to Musk by noting that yes covert need be reformed but not taken down to its bolts. To miss an opportunity to call regular and repeated lies about federal workers and institutions - by Musk - and to miss the opportunity to remind people of the illegal actions of DOGE, President Obama has aided and abetted the whitewashing of Musk. When people with massive power do not state the facts and whitewash, we as a country are in dire trouble.",
-          "recommendations": 15,
+          "recommendations": 16,
           "replyCount": 0,
           "timestamp": 1797195391,
           "timesPick": false
@@ -247,7 +247,7 @@
         "domain": "nytimes.com"
       },
       "url": "https://www.nytimes.com/2026/12/13/arts/design/guggenheim-finances-endowment-abu-dhabi.html",
-      "totalComments": 502,
+      "totalComments": 503,
       "comments": [
         {
           "name": "Joseph R",
@@ -262,7 +262,7 @@
           "name": "Erstwhile NYer",
           "location": "CA",
           "body": "Mr. Hill’s claim that the original Guggenheim Museum’s foundation has made “meaningful progress” in stabilizing financially when it is laying off nearly half of its NY staff and reneging on local capital commitments to house the remaining crew (apparently predominantly for work on the Abu Dahbi project) reveals the fallacy in his bluster. \n\nMoreover, the idea of a US museum like The Guggenheim committing unprecedented resources to a behemoth structure and collections they don’t even own in the UAE is bizarre to me, given the museum’s declining fiscal health. Raising $90 million in revenue from licensing fees set to expire soon against expenditures of $1 billion over the past 20 years to develop the site is BAD accounting that even the dimmest of wits should be able to recognize. So is four consecutive years of ending the fiscal year in the red and allowing the endowment to dwindle to a fraction of what is required to meet annual operating costs. This sounds like a Donald Trump special. Is Hill one of Donald’s buddies? \n\nCultural institutions have a history of failing when they set their sights too ambitiously and start to invade their endowment corpus to keep the dream alive. That’s how we lost the NY City Opera. This is a get-poor-quick scheme that puts the foundation’s dwindling endowment — and the future of one of New York’s most precious cultural resources— in an untenable position. Replace the Chairman and recruit a board that understands principles of governance.",
-          "recommendations": 1,
+          "recommendations": 2,
           "replyCount": 0,
           "timestamp": 1797221237,
           "timesPick": false
@@ -271,7 +271,7 @@
           "name": "Call me crazy",
           "location": "NYC",
           "body": "J. Tomilson Hill's net worth is estimated to be $3.09 billion. Like the rest of us, I'm sure he's worried that his nest egg may not cover all his medical bills before he dies, and I'm sure he's worried that he won't be able to leave an adequate legacy to help his children make it through life once he's gone, but surely, surely he could cough up a little portion of that $3.09 to help a struggling arts organization. Yes?  Or surely Mark Walter could, from his estimated $18.3 billion. Or Mitchell Morgan with his $6.7 billion. Francesca Lavazza has only $1.2 billion, so it might be a stretch (I do love her coffee!), but maybe she could find a million or so. Si?  And from there on, it's mostly only in the hundreds of millions, and we know how tight things are today, what with inflation and all. But surely, surely, they all know a few other people who could chip in.  Don't they?  It's tough being on a board of a major cultural institution, and of course it's much, much easier to go through the endowment, but couldn't they all find just a little bit here and there to ease the institution's pain? Not that I'm asking them to imperil their own futures! As it is for the rest of us, paying for the rest of life must keep them up at night. I sympathize completely!",
-          "recommendations": 6,
+          "recommendations": 8,
           "replyCount": 0,
           "timestamp": 1797218368,
           "timesPick": false
@@ -298,7 +298,7 @@
           "name": "Will G",
           "location": "Denver",
           "body": "I went this summer and the Carol Bove exhibit was maybe the worst I have ever seen. Just awful. Cool building but they should probably focus on curating better art.",
-          "recommendations": 2,
+          "recommendations": 3,
           "replyCount": 0,
           "timestamp": 1797217461,
           "timesPick": false
@@ -307,7 +307,7 @@
           "name": "James",
           "location": "NYC",
           "body": "From what I can research very quickly online, the Guggenheim ranks about 28th in the list of US art museum endowments.\n\nA major NYC cultural institution, a storied NYC cultural institution, an institution with a UNESCO Heritage designation ranks 28th in the list of US art museum endowments.\n\nToo bad this part of the story was overlooked here.",
-          "recommendations": 3,
+          "recommendations": 4,
           "replyCount": 0,
           "timestamp": 1797217461,
           "timesPick": false
@@ -337,8 +337,17 @@
         "domain": "nytimes.com"
       },
       "url": "https://www.nytimes.com/2026/12/13/world/europe/ukraine-russia-professor-molchanov-ship-naftogaz-svalbard.html",
-      "totalComments": 436,
+      "totalComments": 437,
       "comments": [
+        {
+          "name": "Pepe",
+          "location": "California",
+          "body": "Extraordinary story! Thank you",
+          "recommendations": 0,
+          "replyCount": 0,
+          "timestamp": 1797222151,
+          "timesPick": false
+        },
         {
           "name": "Constance",
           "location": "Northern California",
@@ -352,7 +361,7 @@
           "name": "Robert",
           "location": "Montana",
           "body": "What an excellent use of reporters’ time! Kudos to the editor who approved you three going after this story. I’ve spent time every single day of this war trying to learn more about its current status which, of course, has been made more horrific for the Ukrainians by Trump’s infatuation with all things Putin, the only time in my eight decades that an American president has been in the Russian back pocket. So, yes, of COURSE we Americans should be thrilled to learn of these lawyers’ fight for payback for Putin’s cruelties. The energy and the passion they put into this small victory is yet another indication of how Ukraine has held out against all odds. The bravest, most determined people in the world we live in now. Thanks to the NYT for covering the Ukraine story from the very first day forward. You are always my first stop every morning to learn how it’s going. Bravo.",
-          "recommendations": 2,
+          "recommendations": 9,
           "replyCount": 0,
           "timestamp": 1797219511,
           "timesPick": false
@@ -361,7 +370,7 @@
           "name": "Lisa",
           "location": "New Zealand",
           "body": "The motto of the NZ Law Society is \"Be Just and Fear Not\". Hats off to these fearless lawyers seeking justice for Ukraine. Hats off to to the reporters, too, for this riveting report.",
-          "recommendations": 1,
+          "recommendations": 5,
           "replyCount": 0,
           "timestamp": 1797219150,
           "timesPick": false
@@ -370,7 +379,7 @@
           "name": "Warren Peace",
           "location": "Columbus, OH",
           "body": "With the vivid scenes and tension and characters of a fictional thriller, I was disappointed with the lack of a climactic ending, as in Slow Horses or Legends.  But that was a misdiagnosis.  This powerful piece is much closer to the fiction of Kafka.",
-          "recommendations": 0,
+          "recommendations": 2,
           "replyCount": 0,
           "timestamp": 1797218299,
           "timesPick": false
@@ -379,7 +388,7 @@
           "name": "JCEE",
           "location": "Spring Mills",
           "body": "I hope a really good film director or producer  bought the film rights to this story, or even better, someone is writing the script at this very moment. \n\nI can see it in my mind’s eye.",
-          "recommendations": 3,
+          "recommendations": 5,
           "replyCount": 0,
           "timestamp": 1797214826,
           "timesPick": false
@@ -388,7 +397,7 @@
           "name": "DH",
           "location": "NYC",
           "body": "Bravo NYT. So often this newspaper reports on matters that would otherwise go unnoticed.",
-          "recommendations": 5,
+          "recommendations": 8,
           "replyCount": 0,
           "timestamp": 1797213365,
           "timesPick": false
@@ -397,16 +406,7 @@
           "name": "Moonshine and Chargers",
           "location": "West USA",
           "body": "This story about the Russian ship is thinking out of the box. Here’s another out of the box: Why don’t Schumer Jefferies and a bunch of Senators & Congressmen go to Kiev spread out over the city over the holiday break & make themselves human shields? Putin wouldn’t risk killing American statesmen. Putin would call off the drone & missile strikes. The citizens of Ukraine would be safe for a time. And it would show absolute resolve on the part of our new Congress to be in the side of Ukraine after Trump’s abandonment. Never mind. Schumer would never do something so brave and unorthodox.",
-          "recommendations": 3,
-          "replyCount": 0,
-          "timestamp": 1797213364,
-          "timesPick": false
-        },
-        {
-          "name": "Manfred",
-          "location": "Vienna, VA",
-          "body": "Please update the story. Apparently quite a few things have happened since.",
-          "recommendations": 7,
+          "recommendations": 4,
           "replyCount": 0,
           "timestamp": 1797213364,
           "timesPick": false
@@ -433,7 +433,7 @@
           "name": "Maridee",
           "location": "USA",
           "body": "Thrift shops for the win! :)",
-          "recommendations": 26,
+          "recommendations": 30,
           "replyCount": 0,
           "timestamp": 1797189147,
           "timesPick": false
@@ -442,7 +442,7 @@
           "name": "Jean",
           "location": "Midwest",
           "body": "This is so true and so frustrating. I feel shamed when nothing fits-despite getting the same size, or a size up, or measuring. Frustrated with changing body and utter impossibility of getting things that fit and look good. About to drive four hours away to get to stores where they hopefully have multiple sizes and styles I like. There are no stores for clothes in my town anymore. Oh, there are: Walmart, Target, and one very high end boutique. \n  It sucks and it’s because Amazon then the shutdown hollowed out real stores. \n  Good luck everyone!",
-          "recommendations": 11,
+          "recommendations": 13,
           "replyCount": 0,
           "timestamp": 1797189145,
           "timesPick": false
@@ -451,7 +451,7 @@
           "name": "VSX",
           "location": "NJ",
           "body": "So dear writer, you do have a problem! Ordering 4 or 5 varieties of a thing when you only plan to keep one? Seriously, e-commerce as a channel is for a specific type of shopping behavior and shopper- one who knows what he wants. For a shopper, who is trying to find meaning of life through clothes use physical retail.",
-          "recommendations": 32,
+          "recommendations": 34,
           "replyCount": 0,
           "timestamp": 1797189142,
           "timesPick": false
@@ -460,7 +460,7 @@
           "name": "Steve",
           "location": "Seattle",
           "body": "You know what my solution is?  I just don’t shop until I absolutely need to.  I buy the most generic clothes possible - no one really cares how well a black t shirt fits as long as it’s large enough - and I never shop online.  I buy clothes at Ross, I even used to love buying clothes at Target until they turned evil.  These stores would come back and be more prevalent if you all simply did the same.  Stop buying couture - it’s an obscene waste of money.  Shop like you’re a basic b, and be free.",
-          "recommendations": 32,
+          "recommendations": 35,
           "replyCount": 0,
           "timestamp": 1797189142,
           "timesPick": false
@@ -478,7 +478,7 @@
           "name": "Larry b",
           "location": "mn",
           "body": "Please keep in mind that many clothes returned go into the waste stream. Just go to stores to find the perfect fit.",
-          "recommendations": 36,
+          "recommendations": 40,
           "replyCount": 0,
           "timestamp": 1797189141,
           "timesPick": false
@@ -496,7 +496,7 @@
           "name": "JPL",
           "location": "Northampton MA",
           "body": "Any sense of the ecological impact of all this online ordering and returning?",
-          "recommendations": 29,
+          "recommendations": 31,
           "replyCount": 0,
           "timestamp": 1797189140,
           "timesPick": false
@@ -523,7 +523,7 @@
           "name": "mhnicholas",
           "location": "Pennsylvania",
           "body": "At some point, don't families stop exchanging gifts and just enjoy getting together with each other? It's been years since my brother and I exchanged Christmas and birthday gifts, since my husband and his brothers exchanged gifts, and since we stopped giving to our nephews and niece, all now adults in their twenties and early thirties. With them, I think we stopped when they turned eighteen. For this year, you could get these adult children a special Christmas ornament, but then have a family discussion about gift-giving from this point forward.",
-          "recommendations": 1,
+          "recommendations": 2,
           "replyCount": 0,
           "timestamp": 1797216083,
           "timesPick": false
@@ -541,7 +541,7 @@
           "name": "Texan",
           "location": "US",
           "body": "No wonder there is such angst about gifts around this time of year. In my world, no one over the age of about 20 expects any gift except for perhaps from a spouse. A gift given then becomes a surprise and delight. This is relatively common where I am from. I get glimpses that my husband's East Coast and more upper class mother was raised differently, but she has chilled out and embraced the more relaxed vibe. \n\nWhy are we buying things for adults we don't really know? Let's stop. \n\nI personally would write them a nice card, put in a photo of my family, and deliver that. Done.",
-          "recommendations": 5,
+          "recommendations": 6,
           "replyCount": 0,
           "timestamp": 1797205178,
           "timesPick": false
@@ -559,7 +559,7 @@
           "name": "hello world!",
           "location": "pluto",
           "body": "The only possibility I see for an unmarried brother-in-law would be your husband’s brother.\n\nI don’t know how your marriage works, but in my marriage, we each manage our family’s relationship to our own siblings(‘ families).\n\nYou’re welcome to do that too, and just stay out of it (don’t respond, don’t formulate your family’s response, don’t write to the ethicist seeking advice, none of that) and let your husband deal with it.\n\nNot sure what your gender is, but if you’re a wife, you don’t have to do it just because you’re a “girl”.\n\nAnd more importantly, actively choosing to NOT do it, and letting the job fall to a man, might be a step towards helping other “girls” not have to be burdened with the gendered expectation of managing a man’s social life.",
-          "recommendations": 6,
+          "recommendations": 7,
           "replyCount": 0,
           "timestamp": 1797204844,
           "timesPick": false
@@ -607,8 +607,17 @@
         "domain": "nytimes.com"
       },
       "url": "https://www.nytimes.com/2026/12/12/business/tiaa-trusted-contacts.html",
-      "totalComments": 337,
+      "totalComments": 339,
       "comments": [
+        {
+          "name": "MrSoxAndShoes",
+          "location": "Seattle, WA",
+          "body": "I still don’t believe TIAA is being truthful here. The associate was working on two accounts that happened to have the same last name? I’m thinking TIAA is incorporating third-party information (e.g. Spokeo) into their process and that’s how the strangers were added.",
+          "recommendations": 1,
+          "replyCount": 0,
+          "timestamp": 1797222498,
+          "timesPick": false
+        },
         {
           "name": "Deborah",
           "location": "Bellingham wa",
@@ -667,18 +676,9 @@
           "name": "Robin Spring",
           "location": "Oklahoma",
           "body": "Not everyone knows who or what \"TIAA\" is. You should start by explaining that it is \"Teachers Insurance and Annuity Association of America.\"",
-          "recommendations": 20,
+          "recommendations": 23,
           "replyCount": 0,
           "timestamp": 1797208935,
-          "timesPick": false
-        },
-        {
-          "name": "Just Sayin'",
-          "location": "pdx",
-          "body": "My husband and another man have the same name, at the same bank branch. The other man's deposit went to our account. When I saw I went to the bank. Two tellers said I was wrong so I stood in the lobby and in a clear voice I said This bank branch has made a deposit error and won't correct it. An officer came quickly over and in 5 min the error was corrected. \nGet a receipt when you deposit.",
-          "recommendations": 24,
-          "replyCount": 0,
-          "timestamp": 1797205344,
           "timesPick": false
         }
       ],
@@ -696,6 +696,96 @@
         "name": "The New York Times",
         "domain": "nytimes.com"
       },
+      "url": "https://www.nytimes.com/2026/12/13/business/china-us-rare-earths.html",
+      "totalComments": 337,
+      "comments": [
+        {
+          "name": "Jeff",
+          "location": "Chicago",
+          "body": "Nvidia chips make their way to China around flimsy obstacles, but China successfully prevents critical chip materials from reaching Nvidia.  As Tom Friedman frequently notes, the Chinese are serious people.",
+          "recommendations": 0,
+          "replyCount": 0,
+          "timestamp": 1797223159,
+          "timesPick": false
+        },
+        {
+          "name": "S Venkatesh",
+          "location": "Chennai, India",
+          "body": "Trump with grandiose declarations of Liberation Day has humiliated & scourged all long-held US allies while kowtowing to China, Russia & North Korea. US China's President Xi, at the same time, has calmly whipped the United States while immensely strengthening its Global prominence & allies. US Media has failed to make the Americ",
+          "recommendations": 0,
+          "replyCount": 0,
+          "timestamp": 1797223132,
+          "timesPick": false
+        },
+        {
+          "name": "William",
+          "location": "Boston",
+          "body": "Trump should resign  and allow Vance the final two years until the democratic government and president takes over. \nTrump is so far out of his league on rare earth, Ukraine and denuclearization.",
+          "recommendations": 0,
+          "replyCount": 0,
+          "timestamp": 1797223130,
+          "timesPick": false
+        },
+        {
+          "name": "BC",
+          "location": "Australia",
+          "body": "I don't get it. So Nvidia needs rare earth's to make chips. Then why would China need to smuggle Nvidia's chips at all? China could openly make it a condition for supplying rare earths that  certain Nvidia chips be supplied to China at certain cost.",
+          "recommendations": 0,
+          "replyCount": 0,
+          "timestamp": 1797223129,
+          "timesPick": false
+        },
+        {
+          "name": "Mark",
+          "location": "Dubai",
+          "body": "China is our enemy.\n\nWe need a crash program to replace all strategic products from China.  If that requires relaxing environmental controls at times, so be it. They can be retrofitted later.",
+          "recommendations": 0,
+          "replyCount": 0,
+          "timestamp": 1797223128,
+          "timesPick": false
+        },
+        {
+          "name": "Magisterludi",
+          "location": "Berkeley, CA",
+          "body": "So why are rare earth mineral stocks down? Over past three months they've collectively dropped. Fact - look into it.",
+          "recommendations": 0,
+          "replyCount": 0,
+          "timestamp": 1797223127,
+          "timesPick": false
+        },
+        {
+          "name": "Torr",
+          "location": "Washington",
+          "body": "The failure of free market capitalism and small government policies...",
+          "recommendations": 0,
+          "replyCount": 0,
+          "timestamp": 1797223127,
+          "timesPick": false
+        },
+        {
+          "name": "Steve LaPorte",
+          "location": "Seattle",
+          "body": "Unbelievable that Canada allowed a Chinese state-controlled company to take over Canada's dysprosium refinery.  Where was the Trump administration?  Oh, that's right - Canada barely talks to the Trump administration now because Trump threatened to make Canada the 51st U.S. state.  The stupidity on both sides (Canada's and especially the Trump administration's) is colossal, given that the stakes (disabling the economy of the developed free world) are so high.",
+          "recommendations": 0,
+          "replyCount": 0,
+          "timestamp": 1797223124,
+          "timesPick": false
+        }
+      ],
+      "title": "Rare Earth Shortages Raise the Stakes for Trump’s Meeting With Xi",
+      "byline": "Keith Bradsher",
+      "publishedAt": "December 13, 2026",
+      "summary": "Prices for some metals have soared to more than 100 times their price in China, and supply disruptions could threaten production of Nvidia’s advanced chips.",
+      "section": "business",
+      "thumbnail": "https://static01.nyt.com/images/2026/12/14/multimedia/14Biz-China-RareEarths-01-zkph/14Biz-China-RareEarths-01-zkph-largeHorizontalJumbo.jpg",
+      "modifiedAt": ""
+    },
+    {
+      "source": {
+        "id": "nytimes",
+        "name": "The New York Times",
+        "domain": "nytimes.com"
+      },
       "url": "https://www.nytimes.com/2026/12/13/opinion/maternity-clothes-pregnancy-fashion.html",
       "totalComments": 336,
       "comments": [
@@ -703,7 +793,7 @@
           "name": "Carol",
           "location": "Hoboken",
           "body": "This summer, I saw many very pregnant women wearing skin tight legging shorts and crop tops with their underbellies exposed. Also one-piece skin tight cat suits, sometimes in flesh tones. These epxosed private parts (the underbelly to the pubic area) feels as though we are almost forced into what feels almost like voyeurism",
-          "recommendations": 68,
+          "recommendations": 71,
           "replyCount": 0,
           "timestamp": 1797195969,
           "timesPick": false
@@ -712,7 +802,7 @@
           "name": "E in Colo",
           "location": "Colorado",
           "body": "Try being a trial lawyer and wearing suits plus hose until maternity leave begins (i.e., full term).  The one positive: the jury is sympathetic.  Also, may I suggest an edit? It’s your sistren, not brethren who share in this maternity experience.",
-          "recommendations": 38,
+          "recommendations": 40,
           "replyCount": 0,
           "timestamp": 1797195968,
           "timesPick": false
@@ -739,7 +829,7 @@
           "name": "MAW",
           "location": "New York",
           "body": "#1: COMFORT. \n#2: I don't CARE about bearing witness your \"fabulous\" belly.\n#3: None of this matters to most of the people in the world, including me.",
-          "recommendations": 71,
+          "recommendations": 73,
           "replyCount": 0,
           "timestamp": 1797195966,
           "timesPick": false
@@ -748,7 +838,7 @@
           "name": "Claudecat",
           "location": "Berkeley, CA",
           "body": "1) Thanks, Ms. Finnegan, for the rare acknowledgement of the body-horror aspect of pregnancy. \n\n2) Katie Miller’s idea that having babies is “peak feminism” only makes any sense (what little sense it does) if you believe women have a choice to get pregnant or not. Funny that her side wants to take away contraception as well as abortion.",
-          "recommendations": 42,
+          "recommendations": 43,
           "replyCount": 0,
           "timestamp": 1797195962,
           "timesPick": false
@@ -786,96 +876,6 @@
         "name": "The New York Times",
         "domain": "nytimes.com"
       },
-      "url": "https://www.nytimes.com/2026/12/13/business/china-us-rare-earths.html",
-      "totalComments": 304,
-      "comments": [
-        {
-          "name": "UC Graduate",
-          "location": "Los Angeles",
-          "body": "China should hold out for zero tariffs and zero restrictions on all technologies, including semiconductors. We’ll see who blinks first.",
-          "recommendations": 0,
-          "replyCount": 0,
-          "timestamp": 1797221452,
-          "timesPick": false
-        },
-        {
-          "name": "Jeff Smith",
-          "location": "New York",
-          "body": "This is what happens when you make big changes with out thinking of long term planning. It would have been much better to cooperate and learn to work together instead of using a chainsaw attitude of destruction. Hopefully one person has learned a lesson that we all will be paying for. Maybe we can go back to moving our car seat with a lever. It really wasn't that difficult.",
-          "recommendations": 0,
-          "replyCount": 0,
-          "timestamp": 1797221352,
-          "timesPick": false
-        },
-        {
-          "name": "Snwcp",
-          "location": "IL",
-          "body": "If heavy rare earths are indeed that rare and limited, then so too, must be their future. Before the great brain drain in the U.S. by Trump and Musk, there may have been the will to explore options to heavy rare earths with investment in our scientific community. Hoping the new Congress can take on their Constitutionally granted powers of appropriations to rebuild our science research communities.",
-          "recommendations": 0,
-          "replyCount": 0,
-          "timestamp": 1797221052,
-          "timesPick": false
-        },
-        {
-          "name": "Stein",
-          "location": "Brooklyn",
-          "body": "I guess Trump doesn’t hold “all the cards”, as he’d like to think.  \n\nThis business of holding other countries hostage and assuming like Vance is currently announcing to world leaders that globalism must end, is only going to continue to create bottlenecks to global progress.   Personally, I prefer the goal of globalism and collaboration cross boarders.   \n\nCall me naive, but I still believe John Lennon was on to something as articulated in the song, Imagine.",
-          "recommendations": 0,
-          "replyCount": 0,
-          "timestamp": 1797220969,
-          "timesPick": false
-        },
-        {
-          "name": "Jorge",
-          "location": "California",
-          "body": "America needs to decouple from China in all these critical dependencies, and move full speed ahead in domestic mining and refining of rate earths needed for semiconductor manufacturing, weapons systems and an advanced green economy.\n\nNo more dependencies on China for our most important industrial needs. \n\nOffshoring our mining, energy production, lithium, steel and aluminum, and our dirtiest industries has come at too high a cost, even if it allows Gavin Newsom to brag about hoe clean California's economy has become under his stewardship.",
-          "recommendations": 2,
-          "replyCount": 0,
-          "timestamp": 1797220909,
-          "timesPick": false
-        },
-        {
-          "name": "Al",
-          "location": "NJ",
-          "body": "This is a problem that has been apparent for at least a decade.  Why has not our government authorized and encouraged the prodution of these strategic essentials in the US or friendly nations? Why have not the well- heeled industrial users of these products developed sources other than China and if necessary used their lobbying might to get any needed government help? China, which has many of its own problems, is making fools of us, just as the Russians did with the Europeans with cheap gas.",
-          "recommendations": 3,
-          "replyCount": 0,
-          "timestamp": 1797220331,
-          "timesPick": false
-        },
-        {
-          "name": "GaryV",
-          "location": "Oakland, CA",
-          "body": "If some of these rare earth materials are available in other parts of the world, are we saying we cannot develop refineries? How is this possible?",
-          "recommendations": 0,
-          "replyCount": 0,
-          "timestamp": 1797220268,
-          "timesPick": false
-        },
-        {
-          "name": "Pablo",
-          "location": "Texas",
-          "body": "What has the Trump administration done to create/invest in the manufacturing of rare earth minerals since it became obvious the US needed to do so after Trump's tariff fiasco? It was obvious at this point that America needed to produce its own supplies, either within the country or with a very strong and stable ally that we hopefully haven't kicked around.",
-          "recommendations": 2,
-          "replyCount": 0,
-          "timestamp": 1797220233,
-          "timesPick": false
-        }
-      ],
-      "title": "Rare Earth Shortages Raise the Stakes for Trump’s Meeting With Xi",
-      "byline": "Keith Bradsher",
-      "publishedAt": "December 13, 2026",
-      "summary": "Prices for some metals have soared to more than 100 times their price in China, and supply disruptions could threaten production of Nvidia’s advanced chips.",
-      "section": "business",
-      "thumbnail": "https://static01.nyt.com/images/2026/12/14/multimedia/14Biz-China-RareEarths-01-zkph/14Biz-China-RareEarths-01-zkph-largeHorizontalJumbo.jpg",
-      "modifiedAt": ""
-    },
-    {
-      "source": {
-        "id": "nytimes",
-        "name": "The New York Times",
-        "domain": "nytimes.com"
-      },
       "url": "https://www.nytimes.com/2026/12/13/opinion/efficiency-saving-time-christmas.html",
       "totalComments": 225,
       "comments": [
@@ -883,7 +883,7 @@
           "name": "Farhan",
           "location": "Islamabad",
           "body": "Wonderful article Esau. You ought to read Jacques Ellul to understand this curse of efficiency plaguing our modern world. I will just quote Bano Qudsia (a Pakistani thinker) on same point of bringing efficiency where she praised that installation of hot water geyser made it easy to take bath but broke the connection created once some one warmed water and put that in a bucket in the bathroom for you. It's efficient now but you have broken one connection between two humans. We are meant to live for each other, not to become puppets of machines and efficiency",
-          "recommendations": 8,
+          "recommendations": 9,
           "replyCount": 0,
           "timestamp": 1797212591,
           "timesPick": false
@@ -973,7 +973,7 @@
           "name": "Mike",
           "location": "Western NC",
           "body": "When she was born, the keel of the Titanic had only been laid down a few months earlier, and the biplane was still the predominant means of air travel.  By the time she died, there was only one ocean liner still in active service, and airplanes that could carry hundreds of people at speeds unimaginable in 1909 were common. And those are just two of the technological changes that occurred over the course of her life.\n\nHow much history she witnessed, both the large and the small.",
-          "recommendations": 1,
+          "recommendations": 3,
           "replyCount": 0,
           "timestamp": 1797217488,
           "timesPick": false
@@ -1018,7 +1018,7 @@
           "name": "Justine Justice",
           "location": "CA",
           "body": "“Never argue with anyone,” she says.\n\nSeigneur, fais de moi un instrument de ta paix. \n\nRest in peace, Ethel … but you were already doing that it seems.",
-          "recommendations": 5,
+          "recommendations": 6,
           "replyCount": 0,
           "timestamp": 1797191652,
           "timesPick": false
@@ -1027,7 +1027,7 @@
           "name": "RUKiddingme",
           "location": "San Francisco",
           "body": "We should all be so lucky to go out in our sleep. Thanks for sharing Ethel's life with us. Much to glean and learn from. Think of all the road rage deaths that would not occur if people followed her advice to not argue. A 50 year old San Francisco educator at Lowell High School, and mother of two, just lost their life prematurely to a confrontation with an armed off duty Customs and Border Patrol agent on Friday night at a highly public intersection with a well known flower stand at the corner. No argument justifies this end.",
-          "recommendations": 15,
+          "recommendations": 16,
           "replyCount": 0,
           "timestamp": 1797185234,
           "timesPick": false
@@ -1072,7 +1072,7 @@
           "name": "Paul",
           "location": "Ohio",
           "body": "I enjoyed that show as a 12 year old. I was also impressed the actor married Farah Fawcett.",
-          "recommendations": 0,
+          "recommendations": 1,
           "replyCount": 0,
           "timestamp": 1797220022,
           "timesPick": false
@@ -1081,7 +1081,7 @@
           "name": "BP",
           "location": "Florida",
           "body": "As a kid, I never missed an episode and I had the action figure. RIP, Lee.",
-          "recommendations": 5,
+          "recommendations": 7,
           "replyCount": 0,
           "timestamp": 1797218863,
           "timesPick": false
@@ -1099,7 +1099,7 @@
           "name": "Mo",
           "location": "Maine",
           "body": "Who will be The Billion Dollar AI Man for this generation?\n\nHopefully he will stop the bad AI men from blowing up the world.",
-          "recommendations": 2,
+          "recommendations": 4,
           "replyCount": 0,
           "timestamp": 1797218705,
           "timesPick": false
@@ -1126,7 +1126,7 @@
           "name": "Margaret",
           "location": "N.H.",
           "body": "My very first celebrity crush…how I adored the Six Million Dollar Man as a little girl in the early seventies.  RIP, Lee Majors.",
-          "recommendations": 6,
+          "recommendations": 7,
           "replyCount": 0,
           "timestamp": 1797216950,
           "timesPick": false
@@ -1153,7 +1153,7 @@
           "name": "Sivaram Pochiraju",
           "location": "Hyderabad",
           "body": "Yesterday was a bit tough day in our senior citizens club. Five people unnecessarily quarrelled orally for no reason. However better sense prevailed after some time. Having gone through rough patch reading stories this week is a relief.\n\nLong Day : It's so sweet of the writer to let the boys sleep on both shoulders. As he rightly mentioned, it's a common sight in trains and buses.\n\nA blind date resulted in four continuous dates and lasted finally 44 long years. This was the date she didn't want but destiny led her all the way.\n\nIdentifying the tune brought back old memories. It happened twice when we were in America. The musicians identified as Indians and played popular Hindi film ( Bollywood) tunes. We thanked them profusely. \n\nIt's natural to enjoy the food we love without bothering about others.",
-          "recommendations": 5,
+          "recommendations": 7,
           "replyCount": 0,
           "timestamp": 1797213479,
           "timesPick": false
@@ -1237,13 +1237,13 @@
         "domain": "nytimes.com"
       },
       "url": "https://www.nytimes.com/2026/12/13/us/raman-mayor-los-angeles.html",
-      "totalComments": 117,
+      "totalComments": 119,
       "comments": [
         {
           "name": "JO",
           "location": "LA",
           "body": "Democrats face thorny challenges, whereas Republicans face “mandates” for change.",
-          "recommendations": 1,
+          "recommendations": 6,
           "replyCount": 0,
           "timestamp": 1797220556,
           "timesPick": false
@@ -1252,7 +1252,7 @@
           "name": "Jmw",
           "location": "LA",
           "body": "Maybe one day the police will arrest (homelsss) people in Downtown for open drug taking/dealing. Either drug taking is illegal or it is not. There is no solution to tyhe homelsss crisis unless a drug strategy is implemented. No one wants to mention this. I believe this mayor was in charge of the homeless issue before her election.",
-          "recommendations": 2,
+          "recommendations": 7,
           "replyCount": 0,
           "timestamp": 1797220554,
           "timesPick": false
@@ -1261,7 +1261,7 @@
           "name": "Mike B",
           "location": "San Francisco",
           "body": "Doesn't really matter what age, what generation, what color or nationality..  All that matters are results.\n   -- Hopefully she can be successful.",
-          "recommendations": 0,
+          "recommendations": 5,
           "replyCount": 0,
           "timestamp": 1797220554,
           "timesPick": false
@@ -1270,8 +1270,8 @@
           "name": "peter",
           "location": "san diego",
           "body": "maybe she can make socialism work, it has never worked anywhere.... but this time is different, right",
-          "recommendations": 3,
-          "replyCount": 0,
+          "recommendations": 5,
+          "replyCount": 2,
           "timestamp": 1797220554,
           "timesPick": false
         },
@@ -1279,7 +1279,7 @@
           "name": "Ivermarkt",
           "location": "Pasadena",
           "body": "The entire swearing in was catered by food trucks, a real nod to LA business owners.",
-          "recommendations": 3,
+          "recommendations": 6,
           "replyCount": 0,
           "timestamp": 1797220553,
           "timesPick": false
@@ -1288,7 +1288,7 @@
           "name": "Hugh",
           "location": "LA",
           "body": "Bass is a tired political hack. Being a leader of “Los Angeles’s liberal establishment” is hardly a badge of honor. That same liberal establishment gave LA a city council seeded with crooks like Curren Price,  Mark Ridley-Thomas, and Mitch Englander. The city council hates Raman because she is not part of their old boy and girl network, and may upset the gravy train associated with letting city contracts\n\nRaman may fail, but she deserves a chance. She will get that chance thanks to the same sort of younger voters who turned out all over the nation in November.",
-          "recommendations": 1,
+          "recommendations": 4,
           "replyCount": 0,
           "timestamp": 1797220553,
           "timesPick": false
@@ -1297,7 +1297,7 @@
           "name": "B.K.",
           "location": "Texas",
           "body": "Seems LA faces big problems that require pragmatic solutions. Seems unlikely \"I don't think a kid is gonna be safer if an encampment is 10 feet away or 500 feet away from a school\" is going to improve daily life for the average LA residents.",
-          "recommendations": 3,
+          "recommendations": 5,
           "replyCount": 0,
           "timestamp": 1797219972,
           "timesPick": false
@@ -1306,7 +1306,7 @@
           "name": "Livonian",
           "location": "Los Angeles",
           "body": "I voted for Bass, but I’m hoping for amazing success for Raman.  \n\nHere in LA, and California, we actually do very well in spite of the efforts of our government.  \n\nI will consider it a huge win if Raman ends her tenure having just maintained the status quo on housing and homelessness, without spending an additional $100 million dollars to do so.",
-          "recommendations": 3,
+          "recommendations": 4,
           "replyCount": 1,
           "timestamp": 1797219480,
           "timesPick": false
@@ -1417,13 +1417,13 @@
         "domain": "nytimes.com"
       },
       "url": "https://www.nytimes.com/2026/12/13/us/thomas-guides-mapmaker-dna.html",
-      "totalComments": 90,
+      "totalComments": 93,
       "comments": [
         {
           "name": "ADR",
           "location": "Ventura",
           "body": "This is a wonderful story.  Just like maps, finding your way, you can always find your family and history.  Before maps, the stars would guide people to far away lands.  These are old ways to find someone’s place and direction, but so necessary to never forget.",
-          "recommendations": 2,
+          "recommendations": 5,
           "replyCount": 0,
           "timestamp": 1797220201,
           "timesPick": false
@@ -1432,7 +1432,7 @@
           "name": "Citizen Vox",
           "location": "San Francisco",
           "body": "I may stay have a Thomas map as well as other maps from the old days. \n\nWhile smart phone apps are great for directions, they have extremely narrow vision and even at that, they cannot be depended on to provide names along the route. For larger views and compulsive naming of places, we need to have maps. I'm not throwing my maps out; they were gone from the local bookstore that used to have a large selection of maps.",
-          "recommendations": 2,
+          "recommendations": 5,
           "replyCount": 0,
           "timestamp": 1797217537,
           "timesPick": false
@@ -1441,7 +1441,7 @@
           "name": "Frank DuBois",
           "location": "Lothian, Maryland",
           "body": "Great article.  So many mysteries that need solving and the people with answers are gone now.  Love this story!",
-          "recommendations": 17,
+          "recommendations": 20,
           "replyCount": 0,
           "timestamp": 1797214361,
           "timesPick": false
@@ -1450,7 +1450,7 @@
           "name": "Niall",
           "location": "3rd Stone from the Sun",
           "body": "I have to confess some nostalgia for the days you had to navigate L.A. with a Thomas Guide on the passenger seat, one page at a time.  A tool that gave you the knowledge to eventually use the force and get around the urban and suburban sprawl just by looking out the window.  Such a different world.",
-          "recommendations": 17,
+          "recommendations": 21,
           "replyCount": 0,
           "timestamp": 1797214057,
           "timesPick": false
@@ -1459,7 +1459,7 @@
           "name": "Carl Linneaus",
           "location": "San Dimas",
           "body": "There is a Thomas Brothers guide on the dashboard of a car in the new Cliff Booth Quentin Tarantino movie.  An essential item in 1970s Los Angeles.  I spotted it immediately",
-          "recommendations": 22,
+          "recommendations": 24,
           "replyCount": 0,
           "timestamp": 1797213232,
           "timesPick": false
@@ -1468,7 +1468,7 @@
           "name": "Susan F",
           "location": "Western Mass",
           "body": "Thomas Guides--not just for LA. When we moved to Portland, Oregon in the pre-Mapquest '90s, we didn't leave home for five years without it, a crucial tool for finding our way estate and garage sales.",
-          "recommendations": 10,
+          "recommendations": 12,
           "replyCount": 0,
           "timestamp": 1797213208,
           "timesPick": false
@@ -1477,8 +1477,8 @@
           "name": "Arthur Wellesley",
           "location": "Washington D.C.",
           "body": "Glad the historical mystery was resolved. But am I the only person who is disturbed by the fact that the police evidently have access to the DNA of anyone who aubmitted a sample to the database on Ancestry.com?   Who else has access? Insurance companies? Potential employers? The general public?\n\nGo back and watch GATTACA again.",
-          "recommendations": 20,
-          "replyCount": 0,
+          "recommendations": 21,
+          "replyCount": 1,
           "timestamp": 1797212815,
           "timesPick": false
         },
@@ -1486,7 +1486,7 @@
           "name": "razor323",
           "location": "California",
           "body": "Nice story.  I almost forgot about those Thomas Guides--and indeed I think I bought mine for LA and Orange Counties (when I lived down there) at Fedco, Costco's predecessor.   And today, Costco is nothing but a temple of vulgar American consumerism and materiality.  I appreciate the cheap prices but the avarice of the consumer is at times quite revolting!!!",
-          "recommendations": 3,
+          "recommendations": 5,
           "replyCount": 0,
           "timestamp": 1797212814,
           "timesPick": false
@@ -1866,6 +1866,96 @@
         "name": "The New York Times",
         "domain": "nytimes.com"
       },
+      "url": "https://www.nytimes.com/2026/12/13/insider/svalbard-worlds-last-seeds.html",
+      "totalComments": 46,
+      "comments": [
+        {
+          "name": "billp59",
+          "location": "Austin",
+          "body": "Svalbard is totally fascinating, especially to take a full cruise around the island. In addition to the Russian mining spot, there is an interesting research station. Go to see the ice formations plus the polar bears at a distance.",
+          "recommendations": 0,
+          "replyCount": 0,
+          "timestamp": 1797222553,
+          "timesPick": false
+        },
+        {
+          "name": "BlueBunny",
+          "location": "Michigan",
+          "body": "I strongly recommend the book “Seeds on Ice: Svalbard and the Global Seed Vault” by Cary Fowler. Try to get your hands on the actual book, as the photos are stunning. A five star read for me.",
+          "recommendations": 1,
+          "replyCount": 0,
+          "timestamp": 1797221988,
+          "timesPick": false
+        },
+        {
+          "name": "Shakespeare & Hathaway",
+          "location": "Podunk, USA",
+          "body": "Mr. Gettleman, thank you for letting me hold your hand across the miles so I too can enjoy this amazing journey.",
+          "recommendations": 1,
+          "replyCount": 0,
+          "timestamp": 1797221877,
+          "timesPick": false
+        },
+        {
+          "name": "Betsy Haanes",
+          "location": "California",
+          "body": "Svalbard is my favorite place on earth. I have been there countless times over the years. It is, unfortunately, melting. The arrival of large cruise ships has forced the Norwegian government to impose strict regulations to protect wildlife. I am thankful for that protection, but really sad that it was necessary.  Svalbard was a key tactical location during wwII, and now it is coming again into scrutiny.  If there was a way for us to protect it, I would be so supportive. I do not have plans on returning soon given the issues with tourists.",
+          "recommendations": 2,
+          "replyCount": 0,
+          "timestamp": 1797221034,
+          "timesPick": false
+        },
+        {
+          "name": "Linda Miwa",
+          "location": "Virginia",
+          "body": "As a reader, I am grateful for journalists who go to all manner of places to report not just “news”  but what other places, people, cultures, are like, because I will never get to most of these places.",
+          "recommendations": 1,
+          "replyCount": 0,
+          "timestamp": 1797219635,
+          "timesPick": false
+        },
+        {
+          "name": "Netterfugue",
+          "location": "NYC",
+          "body": "The headline implies that we are running out of seeds which is not the case. The seed cache exits in case of an extinction level event. Your local ace hardware still has plenty of seeds.",
+          "recommendations": 0,
+          "replyCount": 0,
+          "timestamp": 1797218507,
+          "timesPick": false
+        },
+        {
+          "name": "Kathleen Dubois",
+          "location": "St Louis",
+          "body": "Anyone who has read Philip Pullman’s The Golden Compass loves Svalbard.",
+          "recommendations": 1,
+          "replyCount": 0,
+          "timestamp": 1797218507,
+          "timesPick": false
+        },
+        {
+          "name": "Son Of Liberty",
+          "location": "nyc",
+          "body": "The Svalbard Global Seed Vault is the world's backup for crop diversity, and it holds duplicates of more than 1.4 million seed samples from 134 institutions, so that lost or destroyed collections can be restored. That diversity is the raw material breeders use to adapt crops to climate change, pests and disease, and the vault's own account stresses that a small group of staple crops feeds most of humanity.\n\nFortunately for the planet, the vault sits beyond the reach of our president, because here in America his record on food security is one of damage. His administration's shutting down USAID cut food aid, and the World Food Programme dropped about a million people in just Myanmar from assistance. A Lancet study projects more than 14 million additional deaths by 2030 if the cuts continue, and Boston University modelling attributes about 600,000 deaths to the cuts so far, a toll that Republicans intend to celebrate with triumphal arch our president wants built.\n\nOur president and his administration has cut hunger relief and research capacity in ways that raise the risk to food supplies, while the Svalbard vault, which Norway owns and the Crop Trust helps run, has remained unaffected.",
+          "recommendations": 2,
+          "replyCount": 0,
+          "timestamp": 1797218504,
+          "timesPick": false
+        }
+      ],
+      "title": "Me, Svalbard and the World’s Last Seeds",
+      "byline": "Jeffrey Gettleman",
+      "publishedAt": "December 13, 2026",
+      "summary": "As one reporter sees it, we send ourselves to difficult but important places as a proxy for those who can’t get there themselves.",
+      "section": "insider",
+      "thumbnail": "https://static01.nyt.com/images/2026/12/13/multimedia/13gettleman-times-insider-bqfl/13gettleman-times-insider-bqfl-largeHorizontalJumbo.jpg",
+      "modifiedAt": ""
+    },
+    {
+      "source": {
+        "id": "nytimes",
+        "name": "The New York Times",
+        "domain": "nytimes.com"
+      },
       "url": "https://www.nytimes.com/2026/12/12/arts/movies-tv-art-music-theater-2026.html",
       "totalComments": 44,
       "comments": [
@@ -1947,96 +2037,6 @@
         "name": "The New York Times",
         "domain": "nytimes.com"
       },
-      "url": "https://www.nytimes.com/2026/12/13/insider/svalbard-worlds-last-seeds.html",
-      "totalComments": 43,
-      "comments": [
-        {
-          "name": "Betsy Haanes",
-          "location": "California",
-          "body": "Svalbard is my favorite place on earth. I have been there countless times over the years. It is, unfortunately, melting. The arrival of large cruise ships has forced the Norwegian government to impose strict regulations to protect wildlife. I am thankful for that protection, but really sad that it was necessary.  Svalbard was a key tactical location during wwII, and now it is coming again into scrutiny.  If there was a way for us to protect it, I would be so supportive. I do not have plans on returning soon given the issues with tourists.",
-          "recommendations": 0,
-          "replyCount": 0,
-          "timestamp": 1797221034,
-          "timesPick": false
-        },
-        {
-          "name": "Linda Miwa",
-          "location": "Virginia",
-          "body": "As a reader, I am grateful for journalists who go to all manner of places to report not just “news”  but what other places, people, cultures, are like, because I will never get to most of these places.",
-          "recommendations": 0,
-          "replyCount": 0,
-          "timestamp": 1797219635,
-          "timesPick": false
-        },
-        {
-          "name": "Netterfugue",
-          "location": "NYC",
-          "body": "The headline implies that we are running out of seeds which is not the case. The seed cache exits in case of an extinction level event. Your local ace hardware still has plenty of seeds.",
-          "recommendations": 0,
-          "replyCount": 0,
-          "timestamp": 1797218507,
-          "timesPick": false
-        },
-        {
-          "name": "Kathleen Dubois",
-          "location": "St Louis",
-          "body": "Anyone who has read Philip Pullman’s The Golden Compass loves Svalbard.",
-          "recommendations": 0,
-          "replyCount": 0,
-          "timestamp": 1797218507,
-          "timesPick": false
-        },
-        {
-          "name": "Son Of Liberty",
-          "location": "nyc",
-          "body": "The Svalbard Global Seed Vault is the world's backup for crop diversity, and it holds duplicates of more than 1.4 million seed samples from 134 institutions, so that lost or destroyed collections can be restored. That diversity is the raw material breeders use to adapt crops to climate change, pests and disease, and the vault's own account stresses that a small group of staple crops feeds most of humanity.\n\nFortunately for the planet, the vault sits beyond the reach of our president, because here in America his record on food security is one of damage. His administration's shutting down USAID cut food aid, and the World Food Programme dropped about a million people in just Myanmar from assistance. A Lancet study projects more than 14 million additional deaths by 2030 if the cuts continue, and Boston University modelling attributes about 600,000 deaths to the cuts so far, a toll that Republicans intend to celebrate with triumphal arch our president wants built.\n\nOur president and his administration has cut hunger relief and research capacity in ways that raise the risk to food supplies, while the Svalbard vault, which Norway owns and the Crop Trust helps run, has remained unaffected.",
-          "recommendations": 1,
-          "replyCount": 0,
-          "timestamp": 1797218504,
-          "timesPick": false
-        },
-        {
-          "name": "Catherine",
-          "location": "Memphis, TN",
-          "body": "We appreciate your going to this places because I, for one, cannot. I doubt it's wheelchair friendly...lol! I'd be a literal sitting duck for a hungry polar bear! Cheers!",
-          "recommendations": 0,
-          "replyCount": 0,
-          "timestamp": 1797218502,
-          "timesPick": false
-        },
-        {
-          "name": "lrose",
-          "location": "new york",
-          "body": "When I covered global environment for the New York Times, I got to go into the Seed Vault shortly after its founding. Amazing project. Read more about it here: https://www.nytimes.com/2008/02/28/world/europe/28iht-seed.4.10552588.html",
-          "recommendations": 1,
-          "replyCount": 0,
-          "timestamp": 1797218501,
-          "timesPick": false
-        },
-        {
-          "name": "David",
-          "location": "Austin, Texas",
-          "body": "Yikes! Please don’t repeat! The Seed Vault is outside the area anyone is supposed to go in Svalbard without an armed escort or gun. Those pesky polar bears often hide. When I was there a hiker had recently been killed just outside town by a bear hidden in a snow drift…",
-          "recommendations": 0,
-          "replyCount": 0,
-          "timestamp": 1797218500,
-          "timesPick": false
-        }
-      ],
-      "title": "Me, Svalbard and the World’s Last Seeds",
-      "byline": "Jeffrey Gettleman",
-      "publishedAt": "December 13, 2026",
-      "summary": "As one reporter sees it, we send ourselves to difficult but important places as a proxy for those who can’t get there themselves.",
-      "section": "insider",
-      "thumbnail": "https://static01.nyt.com/images/2026/12/13/multimedia/13gettleman-times-insider-bqfl/13gettleman-times-insider-bqfl-largeHorizontalJumbo.jpg",
-      "modifiedAt": ""
-    },
-    {
-      "source": {
-        "id": "nytimes",
-        "name": "The New York Times",
-        "domain": "nytimes.com"
-      },
       "url": "https://www.nytimes.com/2026/12/12/opinion/katie-kitamura-nyt-175.html",
       "totalComments": 41,
       "comments": [
@@ -2107,7 +2107,7 @@
           "name": "Buff Orpington",
           "location": "Clucksville",
           "body": "Vaughn Meader was a very big deal pre- Nov.22/63.\nI can still hear his JFK tagline “uh…..let me say this about that…”\nKind of a one trick pony who faded out of sight after the infamous day.",
-          "recommendations": 3,
+          "recommendations": 4,
           "replyCount": 0,
           "timestamp": 1797208418,
           "timesPick": false
@@ -2251,7 +2251,7 @@
           "name": "daniel",
           "location": "Australia",
           "body": "In the brief time that Eisenkot has been the new PM of Israel, at least 18 Palestinians—including children—have been killed in Gaza by the IDF. \n\nIn total, there have been 1,773 Palestinians killed in Gaza since the supposed \"ceasefire\" took effect on October 11, 2025, bringing the total death toll to at least 75,000 Gazans since the war began. \n\nWhilst the killing and deprivation of aid continue in Gaza, there will never be even the faintest chance of a \"reset.\" The world has noticed what Israel is doing, and most are rightly horrified.",
-          "recommendations": 3,
+          "recommendations": 4,
           "replyCount": 0,
           "timestamp": 1797206147,
           "timesPick": false
