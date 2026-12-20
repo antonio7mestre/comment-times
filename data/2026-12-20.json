@@ -1,0 +1,2611 @@
+{
+  "generatedAt": "2026-12-20T17:39:12.642Z",
+  "days": [
+    "2026-12-19",
+    "2026-12-20"
+  ],
+  "mode": {
+    "deep": true,
+    "past24Hours": true,
+    "scanAllCandidates": true,
+    "todayOnly": false,
+    "commentLimit": 8,
+    "commentsToStore": 8,
+    "windowEnd": "2026-12-20T17:38:17.385Z",
+    "windowHours": 24,
+    "windowStart": "2026-12-19T17:38:17.385Z"
+  },
+  "sources": [
+    {
+      "id": "nytimes",
+      "name": "The New York Times",
+      "domain": "nytimes.com"
+    },
+    {
+      "id": "wsj",
+      "name": "The Wall Street Journal",
+      "domain": "wsj.com"
+    },
+    {
+      "id": "wapo",
+      "name": "The Washington Post",
+      "domain": "washingtonpost.com"
+    }
+  ],
+  "articles": [
+    {
+      "source": {
+        "id": "wsj",
+        "name": "The Wall Street Journal",
+        "domain": "wsj.com"
+      },
+      "url": "https://www.wsj.com/world/europe/putin-loves-trumps-latest-peace-gambit-8b63caa4",
+      "title": "Putin Loves Trump’s Latest Peace Gambit—and Europe Is Spooked",
+      "byline": "Joe Parkinson, Laurence Norman and Drew Hinshaw",
+      "summary": "U.S. peace envoys floated to the Kremlin a plan to rethink the continent’s security. Allies asked: Is America still on our side?",
+      "section": "World",
+      "thumbnail": "https://images.wsj.net/im-72069876/social",
+      "modifiedAt": "2026-12-20T02:00:00.000Z",
+      "publishedAt": "2026-12-20T02:00:00.000Z",
+      "totalComments": 2786,
+      "comments": [
+        {
+          "name": "John Badenhop",
+          "location": "",
+          "body": "where is the Secretary of State in all this?",
+          "recommendations": 0,
+          "replyCount": 0,
+          "timestamp": 1797788288,
+          "timesPick": false
+        },
+        {
+          "name": "Ajay Will",
+          "location": "",
+          "body": "Good lord, the warmongers are swarming in these comments.  I wonder how many are willing to go serve on the line in Ukraine?",
+          "recommendations": 0,
+          "replyCount": 0,
+          "timestamp": 1797788237,
+          "timesPick": false
+        },
+        {
+          "name": "chris bullard",
+          "location": "",
+          "body": "America wake up. The West is being dismantled, Trump, Kushner and Witkoff are holding the sledgehammer.\n\nHere's the pattern. \n\nPutin demands NATO pull back from half of Europe. Instead of laughing him out of the room, Kushner offers to \"reconsider\" Europe's security. Putin says yes. The allies who actually bled beside America in Iraq and Afghanistan get blindsided.\n\nIt gets worse. \n\nTrump hosts Putin's virtual speech at the G20, where Putin claimed Russia didn't invade Ukraine. Trump says he believes Putin wants peace. Zelensky, the victim, isn't even in the room. \n\nTrump is the only leader there sympathetic to Putin.\n\nEurope has stopped trusting us. \n\nSpy agencies are holding intelligence back. Europe's generals feel orphaned. Merz handed Kushner a chunk of the Berlin Wall, which is about as subtle as a brick through a window.\n\nEvery dictator is watching. Putin sees that pressure works. Xi sees that flattery works. If America won't stand behind its allies, then Russia, China and Iran will test how far they can go. \n\nWars grow out of exactly that kind of miscalculation. Nobody voted for that risk, yet here we are.\n\nHaving an open traitor in the White House while Putin pushes us toward WW III is a recipe for total disaster. For the sake of national security and world peace, Trump has to be removed from office.\n\nRepublicans had a binary choice between a functioning government, not perfect, but functioning or corruption and chaos, they chose the abyss, corruption and chaos\n\nProven by current events",
+          "recommendations": 0,
+          "replyCount": 0,
+          "timestamp": 1797788235,
+          "timesPick": false
+        },
+        {
+          "name": "Frank B",
+          "location": "",
+          "body": "This is the party of Ronald Reagan?",
+          "recommendations": 0,
+          "replyCount": 0,
+          "timestamp": 1797788213,
+          "timesPick": false
+        },
+        {
+          "name": "Jack Duncan",
+          "location": "",
+          "body": "Russia has a GDP smaller than France alone.  Russia is attacking civilian targets and has Zelenskyy hiding in subway tunnels.  \n\nWe need to bomb Russia's infrastructure into the Stone Age as winter sets in and finish this.",
+          "recommendations": 1,
+          "replyCount": 0,
+          "timestamp": 1797788139,
+          "timesPick": false
+        },
+        {
+          "name": "John Henderson",
+          "location": "",
+          "body": "Kushner and Witkoff should be questioned by the Congress in January. I am sick of the Trump administration selling out the interests and national security of America so they can enrich themselves.",
+          "recommendations": 5,
+          "replyCount": 0,
+          "timestamp": 1797788122,
+          "timesPick": false
+        },
+        {
+          "name": "Christopher Osborne",
+          "location": "",
+          "body": "I guess this illustrates what happens when serious diplomats are eschewed in favor of family and real estate friends. But wow what a critical time to find out, when serious diplomats are so desperately needed.",
+          "recommendations": 2,
+          "replyCount": 0,
+          "timestamp": 1797788105,
+          "timesPick": false
+        },
+        {
+          "name": "David Walker",
+          "location": "",
+          "body": "President Trump compelled voters to put a record amount of democrats into office - not because many of the voters support socialism and virtue signaling, they think the President is unstable.  The republic voted for a Congress that will step-up to challenge crazy",
+          "recommendations": 2,
+          "replyCount": 0,
+          "timestamp": 1797788059,
+          "timesPick": false
+        }
+      ]
+    },
+    {
+      "source": {
+        "id": "nytimes",
+        "name": "The New York Times",
+        "domain": "nytimes.com"
+      },
+      "url": "https://www.nytimes.com/2026/12/19/us/politics/supreme-court-memo-dobbs-leak-doj.html",
+      "totalComments": 1994,
+      "comments": [
+        {
+          "name": "TD",
+          "location": "SF",
+          "body": "isn’t the SC a public institution? - everything should have the potential to be public - you guys work for us - the American people - i know that’s hard to fathom in your isolated ivory tower of patronizing nebulous rhetoric of ‘constitutional law’",
+          "recommendations": 221,
+          "replyCount": 0,
+          "timestamp": 1797714459,
+          "timesPick": false
+        },
+        {
+          "name": "Thomas",
+          "location": "San Diego",
+          "body": "Sad to think we have let such unqualified people stay in power without term limits .\n\nHonesty , Open mindedness , and willingness does not apply to some dinosaurs of the Court .",
+          "recommendations": 168,
+          "replyCount": 0,
+          "timestamp": 1797714459,
+          "timesPick": false
+        },
+        {
+          "name": "Greg Lamm",
+          "location": "Seattle",
+          "body": "This is a monster of the court's making, at least the conservatives who have been working at breakneck speed to expand executive power at every opportunity. Maybe its time for Thomas, Alito, Kavanaugh and the other MAGA cheerleaders to cool their jets and realize this might not be the time in history to further protect and embolden such a dangerous president.",
+          "recommendations": 214,
+          "replyCount": 0,
+          "timestamp": 1797714457,
+          "timesPick": false
+        },
+        {
+          "name": "Bobs",
+          "location": "Colorado springs",
+          "body": "These people all work for us.   We pay their salaries.   None of this should be secret .",
+          "recommendations": 193,
+          "replyCount": 0,
+          "timestamp": 1797714456,
+          "timesPick": false
+        },
+        {
+          "name": "Michael",
+          "location": "New Jersey",
+          "body": "The Court, like the nation as a whole, has no legitimacy.  You cozy up to scum you become tainted.  Same goes for every MAGA infused aspect of life, including all my neighbors who suddenly no longer rock their MAGA signs.  None of us will forget.",
+          "recommendations": 222,
+          "replyCount": 0,
+          "timestamp": 1797714434,
+          "timesPick": false
+        },
+        {
+          "name": "Perfect",
+          "location": "Blue Buildings",
+          "body": "Wouldn’t it be amusing if one of the conservative judges leaked it?",
+          "recommendations": 159,
+          "replyCount": 0,
+          "timestamp": 1797714426,
+          "timesPick": false
+        },
+        {
+          "name": "Maelstrom",
+          "location": "California",
+          "body": "Why were Senators convinced by Clarence Thomas' petulant display of fake outrage and not the rational testimony of Anita Hill?\n1. Idiotic attempts to not appear racist\n2. Sexism\n3. A hellish combination of both resulting in the most corrupted and least qualified nominee being appointed to a lifetime of judicial dysfunction.",
+          "recommendations": 196,
+          "replyCount": 0,
+          "timestamp": 1797714423,
+          "timesPick": false
+        },
+        {
+          "name": "Jim Stevens",
+          "location": "Wilmington NC",
+          "body": "We all knew MAGA means Making Attorneys Get Attorneys, but SCOTUS too?",
+          "recommendations": 85,
+          "replyCount": 0,
+          "timestamp": 1797714408,
+          "timesPick": false
+        }
+      ],
+      "title": "Secret Supreme Court Memo Shows Battle With Justice Dept. Over Dobbs Leak Inquiry",
+      "byline": "Michael S. Schmidt and Jodi Kantor",
+      "publishedAt": "December 19, 2026",
+      "summary": "Concern at the court is so great that it pushed prosecutors to limit questions — and hired its own outside lawyer.",
+      "section": "us",
+      "thumbnail": "https://static01.nyt.com/images/2026/12/17/us/00dc-scotus-justice-promo/00dc-scotus-justice-promo-largeHorizontalJumbo.jpg",
+      "modifiedAt": ""
+    },
+    {
+      "source": {
+        "id": "wsj",
+        "name": "The Wall Street Journal",
+        "domain": "wsj.com"
+      },
+      "url": "https://www.wsj.com/politics/policy/jd-vance-booed-at-conservative-gathering-marked-by-signs-of-maga-frustration-27921de5",
+      "title": "JD Vance Booed at Conservative Gathering Marked by Signs of MAGA Frustration",
+      "byline": "Aaron Zitner and Natalie Andrews",
+      "summary": "His keynote speech at the annual Turning Point conference was repeatedly interrupted by attendees",
+      "section": "Politics",
+      "thumbnail": "https://images.wsj.net/im-43422659/social",
+      "modifiedAt": "2026-12-20T00:52:00.000Z",
+      "publishedAt": "2026-12-19T20:43:00.000Z",
+      "totalComments": 1511,
+      "comments": [
+        {
+          "name": "Shanti SLN",
+          "location": "",
+          "body": "MAGA festival to make money from these young people for Erica.\n\nLittle bit of booing adds spice to the event.",
+          "recommendations": 0,
+          "replyCount": 0,
+          "timestamp": 1797788286,
+          "timesPick": false
+        },
+        {
+          "name": "Matthew M",
+          "location": "",
+          "body": "What happened to promises made, promises kept?",
+          "recommendations": 0,
+          "replyCount": 0,
+          "timestamp": 1797787971,
+          "timesPick": false
+        },
+        {
+          "name": "Sam Saleh",
+          "location": "",
+          "body": "Not sure what JD expected, he and Trump went all in on doing the complete opposite of what they promised",
+          "recommendations": 1,
+          "replyCount": 0,
+          "timestamp": 1797787158,
+          "timesPick": false
+        },
+        {
+          "name": "Gene Brotherton",
+          "location": "",
+          "body": "John McEntee seems to have some baggage.  \n\nFrom wikipedia:He began as a body man and personal aide to the president but was dismissed by White House Chief of Staff John F. Kelly in March 2018 after failing a security clearance background check, which had found that he was under investigation by the Department of Homeland Security for issues related to gambling.",
+          "recommendations": 0,
+          "replyCount": 1,
+          "timestamp": 1797787060,
+          "timesPick": false
+        },
+        {
+          "name": "Bosco Brown",
+          "location": "",
+          "body": "Vance is bad news, but I don't see that McEntee is any better: a social media pretty boy, who fetched Trump's Big Macs and Diet Cokes for awhile?",
+          "recommendations": 1,
+          "replyCount": 1,
+          "timestamp": 1797785809,
+          "timesPick": false
+        },
+        {
+          "name": "Douglas Herz",
+          "location": "",
+          "body": "Young men are getting \"attacked\" from all sides of our society today, and it's no wonder they are frustrated. Let's not blame everything on Trump.",
+          "recommendations": 0,
+          "replyCount": 0,
+          "timestamp": 1797785480,
+          "timesPick": false
+        },
+        {
+          "name": "Fred White",
+          "location": "",
+          "body": "MAGA is dead meat. Their Dear Leader is the most hated figure in the history of American politics, and he has nowhere to go but down. As he does his best to kill the Republican Party the way he kills everything he touches, it's not hard to imagine the Republican Senate finally turning on him and joining the Dems to give him the Barry Goldwater Nixon treatment after the Dems take over. \n\nAnd there is not now and never will be another carnival barker with a combover like Trump. Without the con man and his comedy routine rallies, MAGA is finished.  And it's a good thing, too, especially as the South is moving on from the racism that fueled so much of Trump and MAGA's success.",
+          "recommendations": 1,
+          "replyCount": 1,
+          "timestamp": 1797785323,
+          "timesPick": false
+        },
+        {
+          "name": "Sergey Solyanik",
+          "location": "",
+          "body": "Far-right personality Nick Fuentes had encouraged his followers to infiltrate the event and boo Vice President JD Vance.\n\nWhy would one fascist boo another fascist? Is this kinda like Trotsky vs Stalin thing? They hate each other because they are so close?",
+          "recommendations": 0,
+          "replyCount": 0,
+          "timestamp": 1797785103,
+          "timesPick": false
+        }
+      ]
+    },
+    {
+      "source": {
+        "id": "nytimes",
+        "name": "The New York Times",
+        "domain": "nytimes.com"
+      },
+      "url": "https://www.nytimes.com/2026/12/19/opinion/trump-epstein-files-house-democrats.html",
+      "totalComments": 1192,
+      "comments": [
+        {
+          "name": "Mother of two",
+          "location": "Seattle",
+          "body": "….his harem of chip-seeking honey pots….that phrase goes down as my favorite line of yours this year. \n\nThank you for all the laughs your column brought me in 2026!",
+          "recommendations": 783,
+          "replyCount": 0,
+          "timestamp": 1797707846,
+          "timesPick": false
+        },
+        {
+          "name": "Ruth Kim",
+          "location": "Santa Cruz cA",
+          "body": "Spot on parallel.",
+          "recommendations": 194,
+          "replyCount": 0,
+          "timestamp": 1797707837,
+          "timesPick": false
+        },
+        {
+          "name": "Sue F.",
+          "location": "San Diego",
+          "body": "Brilliant analogy. May “Scrooge” as a  verb live on. Safire would be proud, Maureen.",
+          "recommendations": 266,
+          "replyCount": 0,
+          "timestamp": 1797707834,
+          "timesPick": false
+        },
+        {
+          "name": "MRP",
+          "location": "NYC",
+          "body": "I think Lutnick meant to say, “snuggling,”",
+          "recommendations": 226,
+          "replyCount": 0,
+          "timestamp": 1797707713,
+          "timesPick": false
+        },
+        {
+          "name": "David",
+          "location": "Seattle",
+          "body": "Scrooge is going to pardon every Republican wrongdoer, including himself, in the administration.  That's as far as an epiphany will take him.  Yes, he will beat the dickens out of democracy.",
+          "recommendations": 267,
+          "replyCount": 0,
+          "timestamp": 1797707678,
+          "timesPick": false
+        },
+        {
+          "name": "Anne W",
+          "location": "Tinton Falls, NJ",
+          "body": "Brilliant writing so satisfying. I am saving this “trump is Scrooged” to re-read again and again. Like the fictional Scrooge, trump is the worst of the worst with no meaningful life.",
+          "recommendations": 266,
+          "replyCount": 0,
+          "timestamp": 1797707522,
+          "timesPick": false
+        },
+        {
+          "name": "Steve G",
+          "location": "Los Angeles, CA",
+          "body": "Cuba!!!  Apparently the lame duck Republican Congress couldn't bring an end to the suffering being inflicted on Cuba through the use of the US blockade, which is an act of war of aggression.  I hope the perpetrators of that suffering find themselves in the dock of the Nuremberg Trial.  That would be Marco Rubio, Pete Hegseth and General Dan Caine.",
+          "recommendations": 422,
+          "replyCount": 0,
+          "timestamp": 1797707446,
+          "timesPick": false
+        },
+        {
+          "name": "virtuoso001",
+          "location": "Chicago",
+          "body": "Let no one forget, in spite of Senator Kennedy‘s pithy quotes, that congressional Republicans brought this on themselves and in reality are about as courageous as a wet paper towel.",
+          "recommendations": 769,
+          "replyCount": 0,
+          "timestamp": 1797707401,
+          "timesPick": false
+        }
+      ],
+      "title": "Trump Is Scrooged",
+      "byline": "Maureen Dowd",
+      "publishedAt": "December 19, 2026",
+      "summary": "The president doesn’t have a ghost of a chance with Democrats coming into power.",
+      "section": "opinion",
+      "thumbnail": "https://static01.nyt.com/images/2026/12/21/multimedia/19dowd-cbqp/19dowd-cbqp-largeHorizontalJumbo.jpg",
+      "modifiedAt": ""
+    },
+    {
+      "source": {
+        "id": "nytimes",
+        "name": "The New York Times",
+        "domain": "nytimes.com"
+      },
+      "url": "https://www.nytimes.com/2026/12/19/well/mind/alzheimers-cognitive-decline-screening.html",
+      "totalComments": 650,
+      "comments": [
+        {
+          "name": "Sue Nim",
+          "location": "Reno, NV",
+          "body": "Here’s a thought, have medicare actually pay physicians to do the cognitive testing and offer it to patients rather than forcing physicians to add it to an already crowded wellness visit.  With treatments being relatively poor, including the very expensive infusion of antiamyloid drugs, there is real concern for harm over benefit here.  My grandfather had amyloid deposits in his 89 year old brain found incidentally on autopsy after a full and independent life.  I am so glad he died prior to mandatory testing.  Being given a devastating diagnosis that was not really affecting his life would not have benefited him in anyway.",
+          "recommendations": 0,
+          "replyCount": 0,
+          "timestamp": 1797787598,
+          "timesPick": false
+        },
+        {
+          "name": "Malcolm",
+          "location": "SC",
+          "body": "This is a classic “you first “ equation.  I’ll be 79 next month.  I’ve been retired for a decade and lead an active and busy life, limited only by my physical infirmities.\n\nLast week I delivered a load of antique furniture to my home after driving it for 1000 miles in a rented truck.  The snow and ice in the mountains were a challenge but I adapted quickly with no danger to myself and other road-users.  I bought my first personal computer in 1984 and feel no less nimble in adapting to new technology now as I did then.\n\nI accept that my life-expectancy is 10 - 15 years.  Possibly less.  However I intend to enjoy life by taking on new challenges every time an opportunity presents itself.\n\nI give fair warning that anyone approaching me with a mandatory cognitive test is risking mayhem, or worse.",
+          "recommendations": 0,
+          "replyCount": 0,
+          "timestamp": 1797787374,
+          "timesPick": false
+        },
+        {
+          "name": "Pete",
+          "location": "CALIFORNIA",
+          "body": "I'm offered the mini-Cog test at every wellness visit and I just decline it as a distraction.  I don't have confidence it is accurate (sensitivity and specificity when given in primary care  settings is not particularly good and comprehensive reviews note there is not good science yet). More than that, if there isn't anything that comes next that relates to care or outcomes, why bother being labeled?  When it changes, my cognitive faculties will help me reassess.",
+          "recommendations": 2,
+          "replyCount": 0,
+          "timestamp": 1797786146,
+          "timesPick": false
+        },
+        {
+          "name": "Keith",
+          "location": "A Phoenix",
+          "body": "Patients are routinely screened for hypertension (by a blood pressure check) and diabetes (using A1C blood test and/or a blood sugar test). For that matter, older men get PSA screenings for prostate cancer; women get breast exams and PAP smears for other types of cancers. Screenings can always be refused, but most people have no trouble with theses screenings, indeed expect them. \nThe point is these are voluntary screenings, not diagnoses. A screening for cognitive functioning is no different. If a potential problem is identified, a patient would be referred for further screening, exactly as they would be for any other screening tests. Early diagnoses in all these examples can lead to better health outcomes.",
+          "recommendations": 0,
+          "replyCount": 0,
+          "timestamp": 1797785287,
+          "timesPick": false
+        },
+        {
+          "name": "Mach48",
+          "location": "St Cloud, MN",
+          "body": "What is cognitive ability? When in everyday life have you counted back by sevens? Why do we now have to be able to do that? And do we remember words as we once did? Well, which words? I am about to turn 79 and noticed that although I sometimes forget nouns, I never forget adjectives or verbs, or the proper object of a preposition, unlike half the country. Maybe we should do a nation wide test for grammar instead. The cognitive ability of young people worries me a lot more than my aging brain.",
+          "recommendations": 4,
+          "replyCount": 0,
+          "timestamp": 1797785270,
+          "timesPick": false
+        },
+        {
+          "name": "judy",
+          "location": "Judyland",
+          "body": "Per the article:  11% of those over 65 have Alzheimers.   Something like 20% of those over 65 have \"mild cognitive impairment.\"    Those don't seem like compelling statistics to attract the attention / laws of Congress.  \n\nHere are better statistics:  100% of us are dealing with the higher prices caused by Trump's war of distraction with Iran.   100% of our school children are at risk of a weakening education structure since the Dept. of Education has been so compromised.   100% of the environment-be-damned laws put forests and wildlife at risk.    \n\nJust to name 3.    Focus on fixing those problems, Congress.  Focus on those.",
+          "recommendations": 2,
+          "replyCount": 0,
+          "timestamp": 1797784824,
+          "timesPick": false
+        },
+        {
+          "name": "Bob",
+          "location": "Wisconsin",
+          "body": "The dynamics of being part of a couple is also important. My partner was identified as having MCI and had a positive blood test for AD biomarkers. She remains a daunting conversationalist and independent. I am confident we are doing right now, but I am very uncertain about noticing what is and is not important if or when she progresses. As much as she and  others rely on me for her, I am reluctant to look behind the curtain to understand my own cognition. I think I  am ok, or will I be the last to know? Kids want us to move. We are touring alternative living arrangements, but not ready for the consequential disorientation brought on by so much change. Life is good until it is not.",
+          "recommendations": 0,
+          "replyCount": 0,
+          "timestamp": 1797784387,
+          "timesPick": false
+        },
+        {
+          "name": "Not Surprised",
+          "location": "CA",
+          "body": "Another intrusive act by the insurance companies and the government is not what we need.  I say no.  If so, lets start with trump and half of congress.",
+          "recommendations": 2,
+          "replyCount": 0,
+          "timestamp": 1797784333,
+          "timesPick": false
+        }
+      ],
+      "title": "Should All Older People Be Screened for Cognitive Decline?",
+      "byline": "Paula Span",
+      "publishedAt": "December 19, 2026",
+      "summary": "With many cases of dementia and mild cognitive impairment going undiagnosed, some advocates are arguing for near-universal screening.",
+      "section": "well",
+      "thumbnail": "https://static01.nyt.com/images/2026/12/22/well/19Well-NOA-AlzScreening/19Well-NOA-AlzScreening-largeHorizontalJumbo-v4.jpg",
+      "modifiedAt": ""
+    },
+    {
+      "source": {
+        "id": "nytimes",
+        "name": "The New York Times",
+        "domain": "nytimes.com"
+      },
+      "url": "https://www.nytimes.com/2026/12/19/opinion/jesus-christmas-faith.html",
+      "totalComments": 629,
+      "comments": [
+        {
+          "name": "RFP",
+          "location": "USA",
+          "body": "“Faith is the substance of things hoped for, the evidence of things not seen.” — Hebrews 11:1",
+          "recommendations": 48,
+          "replyCount": 0,
+          "timestamp": 1797714617,
+          "timesPick": false
+        },
+        {
+          "name": "Carol",
+          "location": "WestPac",
+          "body": "Have any of these people claiming the Christian God is kindly and loving ever read the Bible, with their god killing every person and land animal on the planet?  How do they reconcile a loving Jesus with the angry guy who kills a tree because it didn’t have ripe fruit for him to eat?  There are so many stories of horrific cruelty in the Bible that are impossible to reconcile with kindly, loving god or Jesus—if Jesus ever really existed, which is doubtful historically.  Sadly, it also teaches suppression of women, and supports slavery.",
+          "recommendations": 162,
+          "replyCount": 0,
+          "timestamp": 1797714602,
+          "timesPick": false
+        },
+        {
+          "name": "Vijay Kumar",
+          "location": "Nashville",
+          "body": "Stephen F. Roberts:\n“I contend that we are both atheists. I just believe in one fewer god than you do. When you understand why you dismiss all the other possible gods, you will understand why I dismiss yours.”",
+          "recommendations": 195,
+          "replyCount": 0,
+          "timestamp": 1797714601,
+          "timesPick": false
+        },
+        {
+          "name": "Bob Williams",
+          "location": "Alabama",
+          "body": "OK, maybe anti-abortionists are not misogynists, but the effect is the same. Whether you love them or hate them, you cannot stop an abortion without controlling another's person's body.",
+          "recommendations": 99,
+          "replyCount": 0,
+          "timestamp": 1797714600,
+          "timesPick": false
+        },
+        {
+          "name": "Carol",
+          "location": "WestPac",
+          "body": "How is a woman who is pregnant, cannot support a child, or who is late-term with a wanted fetus that is severely deformed and endangering her health supposed to respect Christians who think fetuses are babies?  They offer her no support and care nothing for her as an individual, yet French wants her to respect their irrational beliefs and doesn’t care about her life, or perhaps thinks that forcing her to undergo a continued unwanted pregnancy is somehow good for her.  It’s disturbing that a columnist who claims a supernatural connection to his deity is so judgemental toward women he doesn’t understand.",
+          "recommendations": 154,
+          "replyCount": 0,
+          "timestamp": 1797714593,
+          "timesPick": false
+        },
+        {
+          "name": "Raph",
+          "location": "Vermont",
+          "body": "There is simply no getting away from the fact that religion, all of it, is an us vs. them proposition. Sure, some of you may \"love us all\"... but only in the context of the hope that we will eventually buy into your system.",
+          "recommendations": 91,
+          "replyCount": 0,
+          "timestamp": 1797714584,
+          "timesPick": false
+        },
+        {
+          "name": "Bill Carson",
+          "location": "Delaware",
+          "body": "I see no reason why a delusional man cannot also have valuable moments of clarity. It's the message that's important, not the messenger.",
+          "recommendations": 28,
+          "replyCount": 0,
+          "timestamp": 1797714583,
+          "timesPick": false
+        },
+        {
+          "name": "Andy",
+          "location": "Hershey",
+          "body": "French says: “I am very wary of saying that any Christian who advocates budget cuts, including cuts to programs for the poor, is violating Matthew 25. Not every government program is effective.”\n\nI’m sorry that is ridiculous.  Children being hungry isn’t policy debate if you actually follow Matthew 25",
+          "recommendations": 95,
+          "replyCount": 0,
+          "timestamp": 1797714574,
+          "timesPick": false
+        }
+      ],
+      "title": "‘It Would Be Irrational to Disbelieve’",
+      "byline": "Nicholas Kristof",
+      "publishedAt": "December 19, 2026",
+      "summary": "A conversation with my fellow columnist David French about his Christian faith.",
+      "section": "opinion",
+      "thumbnail": "https://static01.nyt.com/images/2026/12/20/multimedia/19kristof-zgbw/19kristof-zgbw-largeHorizontalJumbo.jpg",
+      "modifiedAt": ""
+    },
+    {
+      "source": {
+        "id": "nytimes",
+        "name": "The New York Times",
+        "domain": "nytimes.com"
+      },
+      "url": "https://www.nytimes.com/2026/12/19/us/politics/randy-villegas-central-valley-california.html",
+      "totalComments": 589,
+      "comments": [
+        {
+          "name": "JustTired",
+          "location": "Michigan",
+          "body": "\"It can’t be that other people have to pay for my health care and I don’t have to work.”\n\nWhy the hell not? Ms. Abernathy, it sounds to me like I'd find many of your views morally abhorrent (you work as a Republican and you think capitalism is a good thing, so we're about as far apart as lava and ice). But I would happily help fund your health care/everyone's health care through my taxes. It's called being a decent human who believes we're each responsible for the collective good.",
+          "recommendations": 140,
+          "replyCount": 0,
+          "timestamp": 1797745840,
+          "timesPick": false
+        },
+        {
+          "name": "CynthiaS",
+          "location": "Marengo IL.",
+          "body": "50% of his district is on Medicaid and is most likely here illegally. I would like to ask the new Congressman three questions. 1. Does the working-class American owe the illegal immigrant more medical coverage than they themselves get from their employer's insurance program?  2. Should the working-class American have to pay for the cost of illegal immigration? 3. Does he believe in open borders? Also, there are distinct differences between an illegal immigrant and a legal immigrant. It's time the NYT stopped purposefully misusing these terms. Thank you.",
+          "recommendations": 16,
+          "replyCount": 0,
+          "timestamp": 1797745839,
+          "timesPick": false
+        },
+        {
+          "name": "The Liberated",
+          "location": "All Over the West and East",
+          "body": "Susan Collins lost in Maine. Do you think Republicans in Democratic leaning district had a snow balls chance in the last election ? He would've won matter what. Let's not read too much into it as if it was about anything other Trump.",
+          "recommendations": 4,
+          "replyCount": 0,
+          "timestamp": 1797745838,
+          "timesPick": false
+        },
+        {
+          "name": "Seymour",
+          "location": "Atlanta",
+          "body": "The comments from Republican strategist and Kern County official Cathy Abernathy are amazingly insulting both of working people and the state of California's education system if everyone under 40 is supposedly too uneducated to vote, in her view. And this despite the fact that her main job for 37 years was chief of staff to Republicans representatives who by her own logic must have failed to advance the education of their constituents. Hilariously, her degree is in communications. I think her communications get a well-deserved F.",
+          "recommendations": 89,
+          "replyCount": 0,
+          "timestamp": 1797745838,
+          "timesPick": false
+        },
+        {
+          "name": "Anonymous",
+          "location": "USA",
+          "body": "The headline is misleading since a lot of Democratic candidates had pretty the same message as Mr. Randy Villegas. For example, the Senator-Elect from Michigan, Mr. Abdul El Sayed message was virtually identical to  Villegas. \nAbdul message was simple and poignant: Money out of politics, Money in your pocket and Medicare for all.",
+          "recommendations": 35,
+          "replyCount": 0,
+          "timestamp": 1797745830,
+          "timesPick": false
+        },
+        {
+          "name": "Keith",
+          "location": "Merced",
+          "body": "Mr. Villegas can help people realize the economic and quality of life potential with national health insurance. The majority of people where Mr. Villegas and I live rely on MediCal, our name for Medicaid, for health insurance (65% of adults and 85% of young children in Merced County). MediCal, for all it's good intentions, is a welfare program that forces people to remain pauper, generational ones for MediCal. Small businesses pay their employees poverty wages, so they can qualify. Large employers do the same and juggle work hours below 30 hours, so they aren't required to provide health insurance. No one will ever be forced into generational poverty when we create national health insurance and lift the economies quality of life for millions of Americans. The Republican strategist who believes national health insurance will only make people lazy exposes her contempt for Americans who want a decent shot at life and are willing to work for it. Her condescending attitude is the reason my hard working neighbors to the south hitched their wagon to Mr. Villegas.",
+          "recommendations": 183,
+          "replyCount": 0,
+          "timestamp": 1797729794,
+          "timesPick": false
+        },
+        {
+          "name": "Doug",
+          "location": "Seattle",
+          "body": "I'd rather pay for Ms. Abernathy's health care than for arches stuffed with snipers, \"world class\" golf courses, bunker ballrooms, tax cuts for the wealthiest, and wars in the Mideast.",
+          "recommendations": 290,
+          "replyCount": 0,
+          "timestamp": 1797729791,
+          "timesPick": false
+        },
+        {
+          "name": "Kidgeezer",
+          "location": "Seattle",
+          "body": "How can this be. In the run up to the election and in the six weeks following we have been assured by centrists that this just isn't possible and not what people want. Let them eat crumbs.",
+          "recommendations": 75,
+          "replyCount": 0,
+          "timestamp": 1797729790,
+          "timesPick": false
+        }
+      ],
+      "title": "This Democrat Won by Doing the Opposite of What His Party Advised",
+      "byline": "Jennifer Medina",
+      "publishedAt": "December 19, 2026",
+      "summary": "Randy Villegas ran for Congress in a California district long held by a Republican and won by 36 points. He has some theories about what worked.",
+      "section": "us",
+      "thumbnail": "https://static01.nyt.com/images/2026/12/19/multimedia/19pol-villegas-vftc/19pol-villegas-vftc-largeHorizontalJumbo.jpg",
+      "modifiedAt": ""
+    },
+    {
+      "source": {
+        "id": "nytimes",
+        "name": "The New York Times",
+        "domain": "nytimes.com"
+      },
+      "url": "https://www.nytimes.com/2026/12/18/business/air-traffic-controllers-artificial-intelligence.html",
+      "totalComments": 587,
+      "comments": [
+        {
+          "name": "RJ Walker",
+          "location": "Hudson County, ,NJ",
+          "body": "The press keeps trying to turn this into a scary \"AI takes over the skies\" story, when it looks a lot more like a classic Washington influence story. Air Space Intelligence isn't running a science-fiction neural net they're running commercial airline dispatch and route-optimization software that dates back to 2017, rushed into a live nationwide air traffic control role it wasn't designed or fully tested for. \n\nMeanwhile, coverage of the political money behind this has fixated on a tiny $2,500 PAC check sent to Transportation Secretary Sean Duffy's son-in-law in March. That's a distraction. Sitting right behind Air Space Intelligence's cap table is Andreessen Horowitz (a16z), which—along with co-founders Marc Andreessen and Ben Horowitz poured $12 million into MAGA Inc. (on top of millions in earlier personal checks) and spent $72 million in the 2026 midterms alone, making it the single largest corporate contributor of the cycle. Nine other companies in its portfolio have already seen federal investigations dropped or frozen under this administration, and another investor in ASI's October funding round, Craft Ventures, belongs to the White House's AI and crypto czar.\n\nNobody buys an $876 million fast-tracked federal rollout with a $2,500 check. 2017 dispatch middleware dropped onto national airspace in months because the right VC donors are plugged directly into the White House & calling it \"AI\" just makes for a better headline than plain old politically connected graft.",
+          "recommendations": 1,
+          "replyCount": 0,
+          "timestamp": 1797745933,
+          "timesPick": false
+        },
+        {
+          "name": "Wonderweenie",
+          "location": "Phoenix",
+          "body": "AI has flaws and air traffic control should not be thrust into the hands of AI. I did an internet search for a friend who died in 2012. Gemini the AI was correct in saying she died but they were totally wrong in the location. AI said she died in MA and I know for a fact she died in OR. I saw the death certificate.",
+          "recommendations": 2,
+          "replyCount": 0,
+          "timestamp": 1797729988,
+          "timesPick": false
+        },
+        {
+          "name": "Rick",
+          "location": "Texas",
+          "body": "This is what happens when you have people who know a little bit about AI and have absolutely no common sense.",
+          "recommendations": 6,
+          "replyCount": 0,
+          "timestamp": 1797729988,
+          "timesPick": false
+        },
+        {
+          "name": "Craig",
+          "location": "Southern California",
+          "body": "Yet one more use for AI that NOBODY is asking for.",
+          "recommendations": 5,
+          "replyCount": 0,
+          "timestamp": 1797729987,
+          "timesPick": false
+        },
+        {
+          "name": "Ethan Campbell",
+          "location": "Brooklyn, NY",
+          "body": "What a stupendously bad idea.",
+          "recommendations": 7,
+          "replyCount": 0,
+          "timestamp": 1797729943,
+          "timesPick": false
+        },
+        {
+          "name": "Art",
+          "location": "Oakland",
+          "body": "As a pilot AND a user of this technology:\n\nHELL NO! Lives will be lost if they do that.\n\nWhat CAN and SHOULD be done is to use AI as an additional TOOL, to aid situational awareness, keep active lists the controllers can control, and so forth.\n\nControllers can catch the not-actually-intelligent errors of the system and keep context-creep and hallucinations at bay while empowering controllers to do more and more accurately.",
+          "recommendations": 5,
+          "replyCount": 0,
+          "timestamp": 1797729942,
+          "timesPick": false
+        },
+        {
+          "name": "Dan Woodard MD",
+          "location": "Florida",
+          "body": "We should be more precise when we use the term \"AI\". Most air traffic control tasks are rule-based and can be handled by traditional algorithmic computer programs, this has some advantages since the results are very consistent. AI would play a role in some areas like voice recognition, but automated ATC systems would, I assume, communicate with aircraft by datalink whenever possible, which is much more more accurate than voice. AI itself can be vital in developing software, particularly in voice recognition, and in taxiing to the gate where recognition of ground vehicles and pavement margins is essential.",
+          "recommendations": 1,
+          "replyCount": 0,
+          "timestamp": 1797727921,
+          "timesPick": false
+        },
+        {
+          "name": "Tatami53",
+          "location": "Tokyo, Japan",
+          "body": "So, this is where we are at? Human beings are now a last resource when it comes to making decisions. Let’s turn it over to AI. What could go wrong?\n\nI will never fly again.",
+          "recommendations": 7,
+          "replyCount": 0,
+          "timestamp": 1797724969,
+          "timesPick": false
+        }
+      ],
+      "title": "F.A.A. Officials Privately Push for A.I. to Take Over Some Air Traffic Duties",
+      "byline": "Kate Kelly, Karoun Demirjian and Nicholas Nehamas",
+      "publishedAt": "December 18, 2026",
+      "summary": "In a recent meeting with air traffic leaders, a senior F.A.A. official described an initiative to use human controllers only by “exception” in the oversight of high-altitude aircraft.",
+      "section": "business",
+      "thumbnail": "https://static01.nyt.com/images/2026/12/18/multimedia/18dc-faa-ai-lgpq/18dc-faa-ai-lgpq-largeHorizontalJumbo.jpg",
+      "modifiedAt": ""
+    },
+    {
+      "source": {
+        "id": "nytimes",
+        "name": "The New York Times",
+        "domain": "nytimes.com"
+      },
+      "url": "https://www.nytimes.com/2026/12/19/magazine/vegetarian-meat-family-ethics.html",
+      "totalComments": 585,
+      "comments": [
+        {
+          "name": "SW",
+          "location": "NYC",
+          "body": "Being a pollo-pescatarian may be a personal preference or an ethical principle that the writer chooses to live by, but I don’t necessarily see it as a sufficiently coherent ethical position to justify imposing it on his in-laws when they visit his home. If the smell of meat genuinely bothers him, he could ask his partner and her family to cook less meat. However, cookouts are also social and family gatherings. If he truly sees his partner as someone with whom he shares a home, rather than someone who simply lives in his house, it seems unfair to restrict her from organizing social gatherings where she and her family can enjoy the food they like.",
+          "recommendations": 1,
+          "replyCount": 0,
+          "timestamp": 1797785653,
+          "timesPick": false
+        },
+        {
+          "name": "DJEHO",
+          "location": "Holualoa, HI",
+          "body": "I eschew animals as food but eat fish and make no excuses for my diet. I simply say “I don’t eat meat” and leave it at that. I don’t justify my diet to anyone. \n\nAnd in my house no one ever cooks meat, it is forbidden. I can’t say meat has never been eaten in my house, but it has been vanishingly rare, if it ever happened. \n\nI don’t make excuses, don’t justify myself and I set the rules in my house. The key is to be low key and gracious. Confrontations over diet don’t help anyone, host or guest.",
+          "recommendations": 2,
+          "replyCount": 0,
+          "timestamp": 1797785376,
+          "timesPick": false
+        },
+        {
+          "name": "Trying",
+          "location": "Cascades",
+          "body": "IMO it’s important to be clear that LW is not a vegetarian. \n\nIt’s frustrating when actual vegetarians get grouped with folks like this LW as many restaurants and workplaces actually do try to accommodate - or have meals with a vegan or vegetarian designation - and calling someone who eats chicken and fish a vegetarian is not helpful as it isn’t correct. \n\n I don’t judge anyone for what they eat but, as a vegetarian, I do want to be able to order vegetarian food from restaurants and not end up with a chicken or fish dish because of people like this. \n\nThanks!",
+          "recommendations": 3,
+          "replyCount": 0,
+          "timestamp": 1797785017,
+          "timesPick": false
+        },
+        {
+          "name": "Liz S",
+          "location": "Boston",
+          "body": "I disagree with most of Kwame’s assertions here. Did LW ask for an analysis of his diet? No. Why would it matter to the family either? \nI think it’s well within LW’s rights to dictate what people who do not live in his house cook in his house. It’s extremely odd to me that his in laws come over to use his kitchen and grill to begin with. It feels very disrespectful to me.",
+          "recommendations": 5,
+          "replyCount": 1,
+          "timestamp": 1797784320,
+          "timesPick": false
+        },
+        {
+          "name": "judy",
+          "location": "philadelphia, pa",
+          "body": "I believe that an important point has been missed.  It appears that the writer has a partner who lives in the home he owns?  It appears that he believes that since he owns the home he can make this decision when his partner is unwilling to endorse it.  It appears that it is his partner's family that wants to change.  I think that the point is what is the partner's role in making a decision?  Is that person a partner or a lodger?",
+          "recommendations": 3,
+          "replyCount": 1,
+          "timestamp": 1797783776,
+          "timesPick": false
+        },
+        {
+          "name": "E",
+          "location": "M",
+          "body": "As a long-time vegan, I think this ask gives us the bad rep that we have,  as being these controlling and picky humans when what it is really about it consuming less animals and animal products- including fish. It’s about doing less harm.  Perhaps being kind and making delicious foods that you like to share would help.  I have gotten my in-laws to enjoy many vegan meals by saying I will handle food at my house.  My partner uses a pan for his food.  And we have cats and they of course are not vegetarians.  It’s part of life.  Let’s focus on not making this about us and refocusing on the entire point of vegetarianism and veganism.  It’s about less animal cruelty, less environmental damage from animal farming and overall better sustainability for our future.  I think we all can agree on something in there- we all live here together.",
+          "recommendations": 4,
+          "replyCount": 2,
+          "timestamp": 1797783726,
+          "timesPick": false
+        },
+        {
+          "name": "Pete",
+          "location": "San Diego",
+          "body": "So much discussion about \"forcing\" one's choices on others. Conspicuously absent are the animals, who have no say in the matter. If we're talking about coercion, let's acknowledge that farmed animals whose tissues you buy in the supermarket suffer grievously. \n\nVeganism is the most morally consistent stance, and also the easiest to explain and defend. Cut through the compromise and ambiguity. The time is always right to do what's right.",
+          "recommendations": 9,
+          "replyCount": 0,
+          "timestamp": 1797783316,
+          "timesPick": false
+        },
+        {
+          "name": "Mary P.",
+          "location": "Green Bay, WI",
+          "body": "Like the writer, I do not eat my fellow mammals, but do eat poultry and fish.  Like the writer, I often find the smell of cooking mammal parts to be unpleasant.  The writer did not need a lecture about whether their own dietary choices are reasonable!  To me, the question is why the writer’s in-laws are holding their cookouts at the writer’s home at all.  Unless the mother-in-law lives with the writer, the in-laws should hold their cookouts elsewhere, or just cook poultry or fish.",
+          "recommendations": 7,
+          "replyCount": 1,
+          "timestamp": 1797782488,
+          "timesPick": false
+        }
+      ],
+      "title": "I Don’t Eat Meat. Can I Ask My Family Not to Cook It in My Home?",
+      "byline": "Kwame Anthony Appiah",
+      "publishedAt": "December 19, 2026",
+      "summary": "I’m uncomfortable having meat feasts prepared in my kitchen.",
+      "section": "magazine",
+      "thumbnail": "https://static01.nyt.com/images/2027/01/03/magazine/03mag-ethicist/03mag-ethicist-largeHorizontalJumbo.jpg",
+      "modifiedAt": ""
+    },
+    {
+      "source": {
+        "id": "nytimes",
+        "name": "The New York Times",
+        "domain": "nytimes.com"
+      },
+      "url": "https://www.nytimes.com/2026/12/19/arts/television/darcy-jack-lowden-pride-and-prejudice.html",
+      "totalComments": 472,
+      "comments": [
+        {
+          "name": "Michael",
+          "location": "Republic of California",
+          "body": "\"Comparisons are the thief of joy.\"",
+          "recommendations": 0,
+          "replyCount": 0,
+          "timestamp": 1797788294,
+          "timesPick": false
+        },
+        {
+          "name": "E Plurbis Unum",
+          "location": "Centerville",
+          "body": "I won’t critique the new version, which I have not seen.\n\nBut I think the ability to find performers for whom the",
+          "recommendations": 0,
+          "replyCount": 0,
+          "timestamp": 1797788291,
+          "timesPick": false
+        },
+        {
+          "name": "Kalindi",
+          "location": "Alexandria VA",
+          "body": "For me, it was a serious Elizabeth miscasting problem. Not Darcy. Enough said.",
+          "recommendations": 0,
+          "replyCount": 0,
+          "timestamp": 1797788290,
+          "timesPick": false
+        },
+        {
+          "name": "Lacey",
+          "location": "Oregon",
+          "body": "Having not read the book and only vaguely remembering previous P&P movies I’ve watched on tv, I loved this version! I thought Corrin played Elizabeth charmingly as an intelligent, beautiful, and opinionated young lady and while I was initially disappointed in Lowden’s Darcy (because perhaps I was expecting River), I warmed up to him by the end, which is exactly what happens when you first meet a rather shy person. It takes some time to get to know them and they’re often off-putting at first. It makes sense that the characters don’t start off with any chemistry, but by the last two episodes, the show subtly portrayed their growing love and passion for each other quite well. I found Olivia Coleman quite annoying and silly in her role, which is appropriate, but more realistic as a person than other versions of the mom character.",
+          "recommendations": 0,
+          "replyCount": 0,
+          "timestamp": 1797788282,
+          "timesPick": false
+        },
+        {
+          "name": "Srdjan",
+          "location": "Frankfurt",
+          "body": "Hard to decide who is worse miscast, Darcy or Elizabeth...",
+          "recommendations": 0,
+          "replyCount": 0,
+          "timestamp": 1797788280,
+          "timesPick": false
+        },
+        {
+          "name": "madlar",
+          "location": "New York City",
+          "body": "Why no mention of Laurence Olivier’s Darcy in the 1940 film “Pride and Prejudice”?  Perhaps Ms. Phillips is unaware of it. The Hollywood film may be a watered down version of the novel, but Olivier  is Austen’s Darcy.",
+          "recommendations": 0,
+          "replyCount": 0,
+          "timestamp": 1797788278,
+          "timesPick": false
+        },
+        {
+          "name": "Sparkle",
+          "location": "Berkeley, CA",
+          "body": "What is wrong with you? Jack Lowden is great as Darcy. He has reserve, as he should.",
+          "recommendations": 0,
+          "replyCount": 0,
+          "timestamp": 1797788276,
+          "timesPick": false
+        },
+        {
+          "name": "Andrea R",
+          "location": "Princeton Jct NJ",
+          "body": "How could you not mention Lawrence Olivier as the original Darcy I fell in love with in my youth.  Recently no one can replace Colin Firth in that role.  I find the latest Darcy and the entire adaptation of the novel so far very disappointing.  The only performances I am ok with so far is the father and Bingham.",
+          "recommendations": 0,
+          "replyCount": 0,
+          "timestamp": 1797788260,
+          "timesPick": false
+        }
+      ],
+      "title": "The New ‘Pride and Prejudice’ Has a Darcy Problem",
+      "byline": "Maya Phillips",
+      "publishedAt": "December 19, 2026",
+      "summary": "The problem with Jack Lowden’s take on Jane Austen’s classic leading man is that there is no take at all.",
+      "section": "arts",
+      "thumbnail": "https://static01.nyt.com/images/2026/12/19/multimedia/19cul-lowden-darcy-mjqt/19cul-lowden-darcy-mjqt-largeHorizontalJumbo-v2.jpg",
+      "modifiedAt": ""
+    },
+    {
+      "source": {
+        "id": "nytimes",
+        "name": "The New York Times",
+        "domain": "nytimes.com"
+      },
+      "url": "https://www.nytimes.com/2026/12/19/opinion/sheldon-whitehouse-senate-judiciary.html",
+      "totalComments": 375,
+      "comments": [
+        {
+          "name": "RB",
+          "location": "Hagerstown MD",
+          "body": "Get rid of Section 230!",
+          "recommendations": 6,
+          "replyCount": 0,
+          "timestamp": 1797710130,
+          "timesPick": false
+        },
+        {
+          "name": "Ben R",
+          "location": "Connecticut",
+          "body": "Sen. Whitehouse gets it. Thank God.",
+          "recommendations": 52,
+          "replyCount": 0,
+          "timestamp": 1797710128,
+          "timesPick": false
+        },
+        {
+          "name": "Florida guy",
+          "location": "USA",
+          "body": "Block them all.   \nEvery one.",
+          "recommendations": 35,
+          "replyCount": 0,
+          "timestamp": 1797710126,
+          "timesPick": false
+        },
+        {
+          "name": "lisaca99",
+          "location": "Texas",
+          "body": "Aileen Cannon. Go get her",
+          "recommendations": 48,
+          "replyCount": 0,
+          "timestamp": 1797710116,
+          "timesPick": false
+        },
+        {
+          "name": "Peter",
+          "location": "Princeton",
+          "body": "Go Sheldon!",
+          "recommendations": 31,
+          "replyCount": 0,
+          "timestamp": 1797710114,
+          "timesPick": false
+        },
+        {
+          "name": "Jeff",
+          "location": "OBX",
+          "body": "Does it get any better than Whitehouse standing up to the White House?",
+          "recommendations": 67,
+          "replyCount": 0,
+          "timestamp": 1797710097,
+          "timesPick": false
+        },
+        {
+          "name": "Jackie Gellers",
+          "location": "San Diego",
+          "body": "Let’s hope he can stop any more Emil Boves",
+          "recommendations": 37,
+          "replyCount": 0,
+          "timestamp": 1797710091,
+          "timesPick": false
+        },
+        {
+          "name": "Mark",
+          "location": "Atlanta",
+          "body": "Sic' em Senator Whitehouse!!",
+          "recommendations": 21,
+          "replyCount": 0,
+          "timestamp": 1797710060,
+          "timesPick": false
+        }
+      ],
+      "title": "The Man Standing Between Trump and His Judges",
+      "byline": "Jeffrey Toobin",
+      "publishedAt": "December 19, 2026",
+      "summary": "The Senate has the last word on judges. Sheldon Whitehouse appears to be itching to exercise his authority.",
+      "section": "opinion",
+      "thumbnail": "https://static01.nyt.com/images/2026/12/18/opinion/18toobin/18toobin-largeHorizontalJumbo.jpg",
+      "modifiedAt": ""
+    },
+    {
+      "source": {
+        "id": "nytimes",
+        "name": "The New York Times",
+        "domain": "nytimes.com"
+      },
+      "url": "https://www.nytimes.com/2026/12/19/world/europe/serbia-factory-explosion-russia-spies-us.html",
+      "totalComments": 323,
+      "comments": [
+        {
+          "name": "Truth Hurts",
+          "location": "Miami",
+          "body": "Were these the same intelligence officials who dismissed Hunter Biden’s laptop as Russian disinformation? Or were they the ones selling the Ukraine war as \"the best money we’ve ever spent\"?\nThe CIA’s track record makes blind trust impossible—volumes could fill its history of covert operations and regime changes, not to mention the cover-ups around JFK’s assassination that are only coming to light over 60 years later.",
+          "recommendations": 39,
+          "replyCount": 0,
+          "timestamp": 1797747156,
+          "timesPick": false
+        },
+        {
+          "name": "ACK",
+          "location": "Planet Earth",
+          "body": "Oh yes. We are supposed to believe it was orchestrated and carried out by Russian spies, not the Russian government and it’s dear leader, Vladimir Putin.",
+          "recommendations": 56,
+          "replyCount": 0,
+          "timestamp": 1797742826,
+          "timesPick": false
+        },
+        {
+          "name": "Jon Orloff",
+          "location": "Rockaway Beach, Or",
+          "body": "Serbia is not a member of NATO, so it’s on its own.",
+          "recommendations": 13,
+          "replyCount": 0,
+          "timestamp": 1797742823,
+          "timesPick": false
+        },
+        {
+          "name": "Ariel",
+          "location": "Tel Aviv",
+          "body": "You take chances when you \"Play\" Both sides! Russians & Serbians have been Good friends for a Long Time,since the days of Marshall Tito.",
+          "recommendations": 14,
+          "replyCount": 0,
+          "timestamp": 1797742822,
+          "timesPick": false
+        },
+        {
+          "name": "Pam R",
+          "location": "Sarasota",
+          "body": "And welcome to Donald Trumps Cuban missile crisis except I fear Trump is no JFK.",
+          "recommendations": 41,
+          "replyCount": 0,
+          "timestamp": 1797742821,
+          "timesPick": false
+        },
+        {
+          "name": "Sadie Sinclair",
+          "location": "Ames, Iowa",
+          "body": "One more step toward world war",
+          "recommendations": 29,
+          "replyCount": 0,
+          "timestamp": 1797742821,
+          "timesPick": false
+        },
+        {
+          "name": "Ric Steinberger",
+          "location": "Incline Village, NV",
+          "body": "Has Trump congratulated Putin yet?",
+          "recommendations": 133,
+          "replyCount": 0,
+          "timestamp": 1797742821,
+          "timesPick": false
+        },
+        {
+          "name": "Lena",
+          "location": "Chicago",
+          "body": "Are they trying to start a world war? After Saudi Arabia and Romania and so on it sure seems that way",
+          "recommendations": 14,
+          "replyCount": 0,
+          "timestamp": 1797742821,
+          "timesPick": false
+        }
+      ],
+      "title": "U.S. Is Said to Blame Russian Spies for Deadly Serbian Factory Explosions",
+      "byline": "Michael Schwirtz, Julian E. Barnes and Adam Entous",
+      "publishedAt": "December 19, 2026",
+      "summary": "The mysterious disaster at one of Europe’s largest TNT producers killed at least 16 people and injured more than 1,700.",
+      "section": "world",
+      "thumbnail": "https://static01.nyt.com/images/2026/12/19/multimedia/19int-serbia-explosions-topart-hmwv/19int-serbia-explosions-topart-hmwv-largeHorizontalJumbo.jpg",
+      "modifiedAt": ""
+    },
+    {
+      "source": {
+        "id": "nytimes",
+        "name": "The New York Times",
+        "domain": "nytimes.com"
+      },
+      "url": "https://www.nytimes.com/2026/12/19/opinion/trump-lame-duck-congress-epstein.html",
+      "totalComments": 209,
+      "comments": [
+        {
+          "name": "Lawrence",
+          "location": "Washington D.C.",
+          "body": "An invasion of Cuba just might get enough Republicans on board to covict after impeachment. If you  are playing for keepsies do Vance at the same time and the Speaker of the House becomes president.",
+          "recommendations": 43,
+          "replyCount": 0,
+          "timestamp": 1797714879,
+          "timesPick": false
+        },
+        {
+          "name": "Step up to reality",
+          "location": "America",
+          "body": "What a colossal waste of time and resources, America: ten plus years of chaos and self inflicted wounds.",
+          "recommendations": 54,
+          "replyCount": 0,
+          "timestamp": 1797714852,
+          "timesPick": false
+        },
+        {
+          "name": "Poppy",
+          "location": "Formerly Seattle",
+          "body": "With each passing day, trump grows more irrelevant. The entire world is thoroughly tired of his antics, and as a lame duck, even his strongest supporters are recognizing that their futures are best served by distancing themselves from this toothless pussycat. None of his sycophants wanted to be the first to break with trump, but no one will want to be last. The walls are collapsing around trump.",
+          "recommendations": 40,
+          "replyCount": 0,
+          "timestamp": 1797714834,
+          "timesPick": false
+        },
+        {
+          "name": "Theresa",
+          "location": "NY",
+          "body": "Get used to it, Ms Rosen, if the Democratic Party wants to have a future it is with the DSA.",
+          "recommendations": 13,
+          "replyCount": 0,
+          "timestamp": 1797714826,
+          "timesPick": false
+        },
+        {
+          "name": "Robert Raffaele",
+          "location": "Northern California",
+          "body": "Still trying to convince the nation that it was the ‘centrist’ and ‘establishment’ dem voters who took back our government.  This is a false narrative.  Had it not been for progressives, who woke up, rallied, excited, energized and demanded the right things, Dem leadership would have settled for half a loaf.  Progressives ( not all D.S.A.)led this victory, they are the new leaders of the party.  Corporate Dems are republican lite.",
+          "recommendations": 39,
+          "replyCount": 0,
+          "timestamp": 1797714772,
+          "timesPick": false
+        },
+        {
+          "name": "Bruce B",
+          "location": "New Mexico",
+          "body": "Trump said, “I’m not a corrupt person.”\n\nThe president must have slept through, or skipped, some (all?) of his Marketing 101 classes at Wharton.  One of the fundamental principles of marketing is that people think in frames, and negating a frame actually activates that very frame.",
+          "recommendations": 21,
+          "replyCount": 0,
+          "timestamp": 1797714741,
+          "timesPick": false
+        },
+        {
+          "name": "Against trump’s America",
+          "location": "PNW",
+          "body": "And god help us, Miller is his “chief of staff”. Do we doubt what that means for an 80 year old president who clearly isn’t aware of what he’s doing? Miller is dictating the goings-on in this country, an unelected right wing ideologue, who along with 4B’s Hegseth, are pulling the country in the opposite direction from where the voters said we wanted to go. If this does not spell conflict and disaster for the country. I don’t know what does.",
+          "recommendations": 36,
+          "replyCount": 0,
+          "timestamp": 1797714722,
+          "timesPick": false
+        },
+        {
+          "name": "Dr. D",
+          "location": "LA",
+          "body": "Christen, go to a big city. I'm not sure you're not living in a conservative bubble.",
+          "recommendations": 7,
+          "replyCount": 0,
+          "timestamp": 1797714696,
+          "timesPick": false
+        }
+      ],
+      "title": "Trump’s Way of Doing Things Is Over",
+      "byline": "Robert Siegel, E.J. Dionne Jr., Christine Rosen and Vishakha Darbha",
+      "publishedAt": "December 19, 2026",
+      "summary": "American politics is at a turning point. Robert Siegel, E.J. Dionne Jr. and Christine Rosen takes stock of the year and looks ahead to what’s next.",
+      "section": "opinion",
+      "thumbnail": "https://static01.nyt.com/images/2026/12/19/opinion/19opinions-roundtable-image/19opinions-roundtable-image-largeHorizontalJumbo-v2.png",
+      "modifiedAt": ""
+    },
+    {
+      "source": {
+        "id": "wsj",
+        "name": "The Wall Street Journal",
+        "domain": "wsj.com"
+      },
+      "url": "https://www.wsj.com/politics/policy/the-mad-dash-to-confirm-judges-before-trumps-window-closes-a767c533",
+      "title": "The Mad Dash to Confirm Judges Before Trump’s Window Closes",
+      "byline": "C. Ryan Barber",
+      "summary": "Incoming Democratic Senate majority has signaled it will confirm few if any nominees during the president’s last two years in office.",
+      "section": "Politics",
+      "thumbnail": "https://images.wsj.net/im-24536046/social",
+      "modifiedAt": "2026-12-20T14:41:00.000Z",
+      "publishedAt": "2026-12-20T02:00:00.000Z",
+      "totalComments": 197,
+      "comments": [
+        {
+          "name": "Bryan Dorsey",
+          "location": "",
+          "body": "Block every single, unqualified Trump DEI nominee. \n\n\"The people have spoke\" right Mitch McConnell?",
+          "recommendations": 0,
+          "replyCount": 0,
+          "timestamp": 1797786439,
+          "timesPick": false
+        },
+        {
+          "name": "Rye Norfolk",
+          "location": "",
+          "body": "Ah noop, this digressoon will catch notice from the comment police. But it elucidates a point of law about which I have long been in agreement...wth you, not the late Justice Scalia.",
+          "recommendations": 0,
+          "replyCount": 0,
+          "timestamp": 1797785989,
+          "timesPick": false
+        },
+        {
+          "name": "John Huether",
+          "location": "",
+          "body": "putting an end the maga judicial appointments is as important as dealing with the corruption and chaos created by this regime.,\n\nand the fact that Alito and Thomas stayed on is a nice gift to the next president",
+          "recommendations": 1,
+          "replyCount": 0,
+          "timestamp": 1797785587,
+          "timesPick": false
+        },
+        {
+          "name": "Rick S",
+          "location": "",
+          "body": "Why does one get the feeling that Schumer cut a deal to retire in 2028 in exchange for not getting canned as leader for the next two years.",
+          "recommendations": 0,
+          "replyCount": 0,
+          "timestamp": 1797784990,
+          "timesPick": false
+        },
+        {
+          "name": "J Kell",
+          "location": "",
+          "body": "Yawn.  The Democrats have their eyes set on the Supreme Court, and it was a gift that Alito and Thomas--narcissists both--decided to stay on.  This gives the next Democratic president a long runway to get the court back into the middle and even center-left, with the potential of 10 years to do it with.",
+          "recommendations": 2,
+          "replyCount": 1,
+          "timestamp": 1797784849,
+          "timesPick": false
+        },
+        {
+          "name": "will crutchfield",
+          "location": "",
+          "body": "It's a pity these cranks and partisan hacks are getting confirmed in a rush, but at least a stop will be put to it in a couple of weeks. There are way too many Federalist Society partisans on the bench today, but a two-year moratorium plus two non-MAGA Presidential terms will suffice for rebalancing, if not for a complete housecleaning.",
+          "recommendations": 2,
+          "replyCount": 0,
+          "timestamp": 1797784404,
+          "timesPick": false
+        },
+        {
+          "name": "A Smith",
+          "location": "",
+          "body": "The democrats are not the problem. The republicans are not the problem. We are the problem because we elect them and then tell them not to cooperate on anything. Shame on us.",
+          "recommendations": 0,
+          "replyCount": 0,
+          "timestamp": 1797784317,
+          "timesPick": false
+        },
+        {
+          "name": "Patrick N",
+          "location": "",
+          "body": "This whole thing needs to be reformed. We are stacking the judiciary with unqualified ideologues because they agree with our political philosophy.",
+          "recommendations": 0,
+          "replyCount": 0,
+          "timestamp": 1797783358,
+          "timesPick": false
+        }
+      ]
+    },
+    {
+      "source": {
+        "id": "nytimes",
+        "name": "The New York Times",
+        "domain": "nytimes.com"
+      },
+      "url": "https://www.nytimes.com/2026/12/19/opinion/bob-woodward-secrets.html",
+      "totalComments": 146,
+      "comments": [
+        {
+          "name": "s. deutsch",
+          "location": "venice, CA",
+          "body": "In listening to a recent interview with Woodward, he said (paraphrasing), that Katherine Graham told him after the Watergate bombshell, that he and Bernstein had done good work but shouldn't get too big for their britches (my wording, but essentially his statement). Unfortunately, in the ensuing decades, his rubber stamped credentials as a Washington insider with all access to the parties, and closed door \"off the record\" drinks and gossip, did just that. His hungry, early reporting morphed over the years, into a frequent need to visit his tailor repeatedly for pants alterations.\n\nHis secret weapon in interviews and visits with subjects, which he has repeatedly pointed out, has been to let the clock run out, allow them to talk for however long, without interjection or an attempt to return to the focus of the interview to begin with. He, unlike the vast majority of journalists, does not have the agony of a deadline, thanks to his status. Which means, he can stroll  down the story's road at his leisure with a relaxed pace, without the anxiety of time.\n\nI do have to thank him for one thing, He said something that I took to heart, \"I never learned anything by talking\". So true, and so little practiced.",
+          "recommendations": 24,
+          "replyCount": 0,
+          "timestamp": 1797707704,
+          "timesPick": false
+        },
+        {
+          "name": "Michael",
+          "location": "Utah",
+          "body": "Regarding a reporter’s reticence to draw conclusions, I wonder when Alice Huang will graduate from “alleged Chinese spy”  to “Chinese spy Alice Huang”? Soon I hope. The “alleged” description is grating and altogether absurd. I assume it is an appellation which preserves the neutrality for her coming indictment.",
+          "recommendations": 14,
+          "replyCount": 0,
+          "timestamp": 1797705935,
+          "timesPick": false
+        },
+        {
+          "name": "Gilbert Rosen",
+          "location": "Queens",
+          "body": "Why not invite Lesley Rene Stahl into the endeavor?",
+          "recommendations": 6,
+          "replyCount": 0,
+          "timestamp": 1797705931,
+          "timesPick": false
+        },
+        {
+          "name": "Sean Morrison",
+          "location": "WI",
+          "body": "The worst thing that can happen to a reporter is for him or her to start thinking they're more important than the story. Bob Woodward fell down that rabbit hole a long time ago. He was ALWAYS going to fall down that rabbit hole. And a lot of people throughout history have played him like a fiddle because of it.\n\nAnd now here's Carlos to rosin the bow. Such is the current reality of the Times.",
+          "recommendations": 10,
+          "replyCount": 1,
+          "timestamp": 1797705914,
+          "timesPick": false
+        },
+        {
+          "name": "John Smith",
+          "location": "Virginia",
+          "body": "Woodward’s ego is too big.",
+          "recommendations": 17,
+          "replyCount": 0,
+          "timestamp": 1797705911,
+          "timesPick": false
+        },
+        {
+          "name": "Steve",
+          "location": "South of NYC",
+          "body": "So Woodward now thinks Ford made a gutsy decision when he pardoned Nixon? I attended a panel on Watergate in 2012; the panel consisted of Woodward and Bernstein. Woodward said he asked Ford many times why he pardoned Nixon. Ford finally replied “I wanted my own presidency.” That strikes me as rather different from a decision about America’s future, and not nearly so gutsy.",
+          "recommendations": 32,
+          "replyCount": 0,
+          "timestamp": 1797705902,
+          "timesPick": false
+        },
+        {
+          "name": "Ron",
+          "location": "Blue Ridge Mountains",
+          "body": "Bouncing ideas off others is vitally important and I wonder who Mr. Woodward relied on for that? Maybe, his wife or a best friend (uh strike that).",
+          "recommendations": 7,
+          "replyCount": 0,
+          "timestamp": 1797705899,
+          "timesPick": false
+        },
+        {
+          "name": "Tom",
+          "location": "El Centro, CA",
+          "body": "I sometimes wonder if the decision not to \"speculate\", as Woodward calls it, is a commercial one designed to boost his readership.",
+          "recommendations": 4,
+          "replyCount": 0,
+          "timestamp": 1797705892,
+          "timesPick": false
+        }
+      ],
+      "title": "Bob Woodward’s Secrets",
+      "byline": "Carlos Lozada",
+      "publishedAt": "December 19, 2026",
+      "summary": "They all dish to Bob Woodward, perhaps because they fear everyone else is dishing to Bob Woodward.",
+      "section": "opinion",
+      "thumbnail": "https://static01.nyt.com/images/2026/12/20/opinion/20lozada/20lozada-largeHorizontalJumbo.jpg",
+      "modifiedAt": ""
+    },
+    {
+      "source": {
+        "id": "nytimes",
+        "name": "The New York Times",
+        "domain": "nytimes.com"
+      },
+      "url": "https://www.nytimes.com/2026/12/19/well/move/sports-injuries-aging-advice.html",
+      "totalComments": 138,
+      "comments": [
+        {
+          "name": "Mac",
+          "location": "Arlington",
+          "body": "I'm 83 years old and hit the gym 5 days a week for weightlifting and cardio. Believe it or not, I knock out 30 pullups as a part of my warmup. I'd like to think I'm invincible but a recent event involving ankle surgery sobered me up big time because I came back way too soon and too hard on the stationary bike.  As a consequence I got a bad case of cellulitis in my ankle that laid me up for a month.  I wish I'd read this excellent article earlier.  I'm coming back after lots of strong antibiotics but I think I've learned my lesson and will be much mindful of my limitations in the future.",
+          "recommendations": 0,
+          "replyCount": 0,
+          "timestamp": 1797786645,
+          "timesPick": false
+        },
+        {
+          "name": "Ernie",
+          "location": "Oakland, Ca",
+          "body": "80 here. Quit racing and riding motorcycles at 73 when I discovered that neither my body nor reflexes were up to it. Still love riding bicycles and lifting weights. \n\nI am well aware that fast and crash prone sports are not for the guys like me.  I've got a bunch of titanium in my neck to testify to that.",
+          "recommendations": 0,
+          "replyCount": 0,
+          "timestamp": 1797786390,
+          "timesPick": false
+        },
+        {
+          "name": "Patsy",
+          "location": "Arizona",
+          "body": "I'm 75 and have just decided to stop riding my horse.   He is a bit spooky and I do not want to fall off and end up in the hospital.  I'm sad about this but I am hoping to continue to feel no pain.   Hiking, swimming, dancing and kayaking up ahead for a workout.   I've always wondered why old people do not listen to their bodies.  It is hard to accept our aging bodies when our brains remain young.",
+          "recommendations": 5,
+          "replyCount": 0,
+          "timestamp": 1797784712,
+          "timesPick": false
+        },
+        {
+          "name": "Jim",
+          "location": "Texas",
+          "body": "If you are like me, someone who could never do anything in moderation, you wind up paying the price for it like I am now. I'm 80, the problem is my brain still thinks I can do things my body cannot do.",
+          "recommendations": 5,
+          "replyCount": 0,
+          "timestamp": 1797784145,
+          "timesPick": false
+        },
+        {
+          "name": "Elgin Phelps",
+          "location": "Cedarville",
+          "body": "I was 58 when I woke up in the ICU after the bike crash.\nNow, I'm 71.\nScheduled a cardiologist visit to deal with extended tachycardia after 20 mile rides.\nThe 100 miles a week are now just sweet memories.\nHaving lost a neighbor and my bassist to their bike rides that ended with heart attacks, I'm taking no chances.",
+          "recommendations": 4,
+          "replyCount": 0,
+          "timestamp": 1797783985,
+          "timesPick": false
+        },
+        {
+          "name": "Anam Cara",
+          "location": "Beyond the Pale",
+          "body": "At 45, I ran thirty miles and blew my right calf out a quarter mile from the finish. I dialed it way down after I consulted with experienced runners and reputable running literature.  Now, I run for fun and do it safely.  Same with lifting weights.  Both are a joy in my life, and I mean to keep it that way.",
+          "recommendations": 3,
+          "replyCount": 0,
+          "timestamp": 1797783286,
+          "timesPick": false
+        },
+        {
+          "name": "Ho Joe",
+          "location": "Boston, MA",
+          "body": "The late Celtic coach and GM Red Auerbach played and occasionally defeated Larry Bird (when Bird was playing) in racquet ball when Red was in his 70’s.\n\nRest days key at any age for muscle recovery and overall body health.",
+          "recommendations": 2,
+          "replyCount": 1,
+          "timestamp": 1797782126,
+          "timesPick": false
+        },
+        {
+          "name": "John S",
+          "location": "Newton, Massachusetts",
+          "body": "This excessive overthinking of age-related limitations can be incredibly detrimental and accelerate decline IMO. You are what you think you are (to a point). I got a late start with kids and have three, ages 8, 12, and 13, all very active. Most of my new dad friends are around 20 years my junior, so in my mind, I’m their equal. We ski most weekends, and I still ski almost as aggressively as I did in my 20s, ripping through bumps with my kids and taking the occasional huge crash. I have every intention of continuing to improve, skiing even more this season (if the snow comes). I also started mountain biking with my son this year. I own and run a small, tech firm that keeps me mentally challenged and very busy. Not only do I have no intention of retiring anytime soon, I'm about to launch a new company, embracing all the insane opportunities AI provides. Whether it's aging or technological change, I'd much rather focus on the possibilities than dwell on the limitations. I don't take supplements, meds or work with personal trainers, but I do eat well, have a positive attitude and lead an active life. I have no desire to act my age or limit myself to what others consider “age-appropriate” activities. I believe doing so would accelerate my physical and mental decline. If you want to stay young, act and think young. Stay curious, keep learning, challenge yourself, and embrace change. The only time I feel “old” is when I look in the mirror.",
+          "recommendations": 1,
+          "replyCount": 0,
+          "timestamp": 1797779128,
+          "timesPick": false
+        }
+      ],
+      "title": "How to Avoid Exercise Injuries if You’re Over 40",
+      "byline": "Erik Vance",
+      "publishedAt": "December 19, 2026",
+      "summary": "We often overestimate how much our bodies can handle. Here’s how to be smart as your expectations outpace your ability.",
+      "section": "well",
+      "thumbnail": "https://static01.nyt.com/images/2026/12/19/well/19WELL-MIDDLE-AGE-INJURY-image/19WELL-MIDDLE-AGE-INJURY-image-largeHorizontalJumbo.jpg",
+      "modifiedAt": ""
+    },
+    {
+      "source": {
+        "id": "nytimes",
+        "name": "The New York Times",
+        "domain": "nytimes.com"
+      },
+      "url": "https://www.nytimes.com/2026/12/19/style/avengers-doomsday-dune-part-three-double-feature.html",
+      "totalComments": 134,
+      "comments": [
+        {
+          "name": "Maureen The Queen",
+          "location": "Brooklyn",
+          "body": "The studio closures and further AI advances that put these narcissists on the UI line cannot happen fast enough.",
+          "recommendations": 0,
+          "replyCount": 0,
+          "timestamp": 1797781408,
+          "timesPick": false
+        },
+        {
+          "name": "James",
+          "location": "Savannah",
+          "body": "The Emma Fraley’s of the world must loathe coming to these promotions in film costume. On the big screen is one thing, taking fan selfies dressed like a hired pirate at a kid’s birthday party is another. \n\nPromotion is humiliation. All part of the contract. Least glamorous part of film stardom.",
+          "recommendations": 1,
+          "replyCount": 0,
+          "timestamp": 1797781407,
+          "timesPick": false
+        },
+        {
+          "name": "Marco Ruggiero",
+          "location": "Los Angeles",
+          "body": "Amazing, the most of the people that flock to the theater to see these movies, they don't even have enough money to pay rent. Many of them have to live with their parents and scrape through to survive. and they complain to everyone generally speaking that they don't have enough money, but they can spend $2030 tickets to go see it good for them",
+          "recommendations": 0,
+          "replyCount": 0,
+          "timestamp": 1797781405,
+          "timesPick": false
+        },
+        {
+          "name": "JJ",
+          "location": "NYC",
+          "body": "It didn't get much theater time, but The Sheep Detectives (Hugh Jackman) is a lot of fun.\n\nStreaming now",
+          "recommendations": 1,
+          "replyCount": 0,
+          "timestamp": 1797771543,
+          "timesPick": false
+        },
+        {
+          "name": "JJ",
+          "location": "NYC",
+          "body": "Relatedly - sadly, NYC keeps losing movie theaters due to landlord and developer greed.\nMost recently, Cinema 123 closed and the AMC Kips Bay is about to close",
+          "recommendations": 1,
+          "replyCount": 0,
+          "timestamp": 1797771368,
+          "timesPick": false
+        },
+        {
+          "name": "S Wood",
+          "location": "Bloomfield NJ",
+          "body": "I've never seen a Dune movie, but the fans look like more fun and look more exciting and much more interesting than the movie.",
+          "recommendations": 0,
+          "replyCount": 0,
+          "timestamp": 1797762681,
+          "timesPick": false
+        },
+        {
+          "name": "Charles",
+          "location": "Berkeley, CA",
+          "body": "Dune 3 was better than Dune Messiah the book on which it is mostly based. But I have to couple that with an admission of great disappointment in Dune Messiah when it came out (I'm old enough to have read them all upon initial paperback release - hardcovers were for the rich). Although it departed the most from the actual books - that opening, wow. I hope Denis gives us another chapter, the plot hooks are there in plain sight for readers of the books. If you are starved for more faithfulness to the books, dig up the two SyFy miniseries, they are a lot of fun, but in terms of big screen impact, Dune 3 rocks.",
+          "recommendations": 1,
+          "replyCount": 0,
+          "timestamp": 1797751180,
+          "timesPick": false
+        },
+        {
+          "name": "Edie Beale",
+          "location": "East Hampton",
+          "body": "And the money made will still be fraction of what Grand Theft Auto VI made in ONE DAY.\n\nWhere is the Gaming section in the Times?",
+          "recommendations": 7,
+          "replyCount": 1,
+          "timestamp": 1797745396,
+          "timesPick": false
+        }
+      ],
+      "title": "Fans Flock to Theaters for an Epic ‘Dunesday’ Movie Weekend",
+      "byline": "Sarah Bahr, Sophia June and Lanna Apisukh",
+      "publishedAt": "December 19, 2026",
+      "summary": "Screenings were selling out for the simultaneous release of two blockbusters, “Avengers: Doomsday” and “Dune: Part Three.”",
+      "section": "style",
+      "thumbnail": "https://static01.nyt.com/images/2026/12/19/multimedia/19ST-DUNESDAY-01-tcmj/19ST-DUNESDAY-01-tcmj-largeHorizontalJumbo.jpg",
+      "modifiedAt": ""
+    },
+    {
+      "source": {
+        "id": "nytimes",
+        "name": "The New York Times",
+        "domain": "nytimes.com"
+      },
+      "url": "https://www.nytimes.com/2026/12/19/opinion/doomscroll-phone-2026-events.html",
+      "totalComments": 132,
+      "comments": [
+        {
+          "name": "Voter",
+          "location": "NYC",
+          "body": "I was reading a piece about AI in the WSJ this morning and one sentence stood out to me -- a CEO in a major tech firm was buying hundreds of cans of food and water to be ready when the grid came down which he said was bound to happen. Apparently he didn't yet have a bunker in New Zealand with a live in chef. That led me to prepper sites -- the ones without all the weaponry -- looking for what I should put into a bug out bag or keep in house if I couldn't get out of NYC which is likely. Spam was on the list. Look, I'm thrilled the Dems swept the mid-terms. But they are kind of like spam, a mystery meat. We have two more years of Trump. He is not a mystery. He will not go out quietly. I know I will continue to scroll a bit at the same time I look for scrumptious dehydrated food with a five year shelf life that turns into a gourmet meal with a little boiling water. If we have boiling water.",
+          "recommendations": 31,
+          "replyCount": 0,
+          "timestamp": 1797715076,
+          "timesPick": false
+        },
+        {
+          "name": "Jim",
+          "location": "Honolulu",
+          "body": "a big reason that people watch cute dog and cat videos.",
+          "recommendations": 35,
+          "replyCount": 0,
+          "timestamp": 1797715074,
+          "timesPick": false
+        },
+        {
+          "name": "R. Self",
+          "location": "Pahala, Hawaii",
+          "body": "For me, I was all in on a Democratic,  big victory,  in the Congressionals, 2026.  I had spent the last 8 or so years writing about Trump,and his Administration in comment sections of newspapers.  I truly believed that Americans would finally recognize and oppose the most corrupt administration and worst Republican Party ever in America. I was down to, I’m leaving the country for good if Republicans were to stay in power.  The election wasn’t about just Democrats vs. Republicans, it was about us.  Are we the people and country I’ve always believed in and cherished.  Will we again be for the little guy,for hope, responsible freedoms for all, fairness, love, care, and a sense of a better future for children and us?  Will we be proud to be Americans again who love our neighbors, help the poor and disadvantaged, solve our collective problems, convince the world that we all must work together for a better world?  There was a lot riding on this past election, and Inam very proud to say, We are Americans, and we will try to be better.",
+          "recommendations": 24,
+          "replyCount": 0,
+          "timestamp": 1797715072,
+          "timesPick": false
+        },
+        {
+          "name": "Dadalaz",
+          "location": "Edwardsville, IL",
+          "body": "It beats the heck out of me what the attraction is of wasting large portions of one's life staring at a tiny screen.  Just put the darn thing down and go find some hope out in the world.",
+          "recommendations": 19,
+          "replyCount": 0,
+          "timestamp": 1797715058,
+          "timesPick": false
+        },
+        {
+          "name": "Katharine Rauch",
+          "location": "Warwick Rhode Island",
+          "body": "It’s just a device.\nThere’s no overarching narrative.\nDecide how to use your device.\nThen don’t expect more than it can do.",
+          "recommendations": 11,
+          "replyCount": 0,
+          "timestamp": 1797715057,
+          "timesPick": false
+        },
+        {
+          "name": "Chris Bunz",
+          "location": "San Jose, CA",
+          "body": "Ho hum!",
+          "recommendations": 3,
+          "replyCount": 0,
+          "timestamp": 1797715055,
+          "timesPick": false
+        },
+        {
+          "name": "RP",
+          "location": "NYC",
+          "body": "No one has to use a smartphone and digital media at all.\n\nSo if you know it is not good for you, just stop.",
+          "recommendations": 8,
+          "replyCount": 0,
+          "timestamp": 1797715054,
+          "timesPick": false
+        },
+        {
+          "name": "Runaway",
+          "location": "Somewhere in the desert",
+          "body": "Close to a million people have died because of Elon musk,  Donald and the people who voted Republican. It is very possible, liberating even, to feel little hope while continuing to follow the news in a responsible manner while never giving up the fight.",
+          "recommendations": 14,
+          "replyCount": 0,
+          "timestamp": 1797715053,
+          "timesPick": false
+        }
+      ],
+      "title": "Doomscroll, Interrupted",
+      "byline": "Molly Jong-Fast and Matthew Johnson",
+      "publishedAt": "December 19, 2026",
+      "summary": "I, like most addicts, believe my phone, and the deluge of information it delivers, is making me more miserable.",
+      "section": "opinion",
+      "thumbnail": "https://static01.nyt.com/images/2026/12/19/opinion/19jongfast-stillshare/19jongfast-stillshare-largeHorizontalJumbo.jpg",
+      "modifiedAt": ""
+    },
+    {
+      "source": {
+        "id": "wsj",
+        "name": "The Wall Street Journal",
+        "domain": "wsj.com"
+      },
+      "url": "https://www.wsj.com/business/media/kevin-feiges-doomsday-plan-to-cure-marvel-fatigue-blow-it-up-and-start-over-5170548d",
+      "title": "Kevin Feige’s ‘Doomsday’ Plan to Cure Marvel Fatigue: Blow It Up and Start Over",
+      "byline": "Ben Fritz",
+      "summary": "The most commercially successful producer in modern Hollywood history wants to revamp the Marvel Cinematic Universe.",
+      "section": "Business",
+      "thumbnail": "https://images.wsj.net/im-35124657/social",
+      "modifiedAt": "2026-12-20T17:35:00.000Z",
+      "publishedAt": "2026-12-20T01:00:00.000Z",
+      "totalComments": 118,
+      "comments": [
+        {
+          "name": "Randall Sherman",
+          "location": "",
+          "body": "I can watch the first 10 minutes of these things, and figure out the storyline and the ending.\n\nWhoever is producing these should take a closer look at the TCM movies to understand how to snare a viewer with plot twists, and personal emotional involvement.\n\nI'd rather watch old Bogey, Tracy, Hepburn flicks than the comic book antics that are overwhelming today's so-called entertainment.  Even Gunsmoke reruns are preferable, although I've seen most of them.",
+          "recommendations": 0,
+          "replyCount": 0,
+          "timestamp": 1797787560,
+          "timesPick": false
+        },
+        {
+          "name": "LARRY ISACSON",
+          "location": "",
+          "body": "This is rot in Hollyweed! Dumbest movies make money and that's all that matters. Comic books are high literature!",
+          "recommendations": 0,
+          "replyCount": 0,
+          "timestamp": 1797784818,
+          "timesPick": false
+        },
+        {
+          "name": "Steven Anderson",
+          "location": "",
+          "body": "And to think our government wants to give Hollywood More tax breaks...",
+          "recommendations": 1,
+          "replyCount": 0,
+          "timestamp": 1797784257,
+          "timesPick": false
+        },
+        {
+          "name": "Dan Kin",
+          "location": "",
+          "body": "In other words, they have no clue what to do since Stan Lee is gone.  This is what happens when you put people in charge of a brand who have no idea what the brand stands for.  I'd bet the producers have never read a Marvel comic book in their lives.   Maybe hire some story writers who actually understand the characters.",
+          "recommendations": 0,
+          "replyCount": 0,
+          "timestamp": 1797783080,
+          "timesPick": false
+        },
+        {
+          "name": "Jack Armstrong",
+          "location": "",
+          "body": "I expect that these action movies will one day soon be made by teenagers and 20 somethings using AI to help write the scripts and to create the lifelike characters and the movie.",
+          "recommendations": 0,
+          "replyCount": 0,
+          "timestamp": 1797782260,
+          "timesPick": false
+        },
+        {
+          "name": "Michael Pohlman",
+          "location": "",
+          "body": "This movie is just a bunch of Tik-Tok videos made by a nine year old & strung together.",
+          "recommendations": 0,
+          "replyCount": 0,
+          "timestamp": 1797781840,
+          "timesPick": false
+        },
+        {
+          "name": "Paul Durr",
+          "location": "",
+          "body": "Enjoyed Captain America: The First Avenger, The Avengers, and Deadpool.  That's about it, for me.  And what a real-life comeback for Robert Downey, Jr.",
+          "recommendations": 0,
+          "replyCount": 0,
+          "timestamp": 1797780972,
+          "timesPick": false
+        },
+        {
+          "name": "Michael Kohler",
+          "location": "",
+          "body": "Seems to have done poorly. Honestly should have brought out LeBron James to beat Doom",
+          "recommendations": 2,
+          "replyCount": 0,
+          "timestamp": 1797777158,
+          "timesPick": false
+        }
+      ]
+    },
+    {
+      "source": {
+        "id": "nytimes",
+        "name": "The New York Times",
+        "domain": "nytimes.com"
+      },
+      "url": "https://www.nytimes.com/2026/12/19/books/review/m-john-harrison-booker-prize-profile.html",
+      "totalComments": 99,
+      "comments": [
+        {
+          "name": "Sylvia Foley",
+          "location": "Brooklyn NY",
+          "body": "This book is a kaleidoscopic masterpiece, and I'm happy as hell that it won the Booker. No, it doesn't tie things up with a nice pink bow. What a relief! It's wonderful to read a book that at once mystifies and yet explains so much about the madness of the world(s) we live in. Thanks and congrats, M. John Harrison.",
+          "recommendations": 1,
+          "replyCount": 0,
+          "timestamp": 1797781998,
+          "timesPick": false
+        },
+        {
+          "name": "Melissa",
+          "location": "Chicago",
+          "body": "I tried reading it but stopped less than half. So not exciting",
+          "recommendations": 0,
+          "replyCount": 0,
+          "timestamp": 1797781996,
+          "timesPick": false
+        },
+        {
+          "name": "R Ess",
+          "location": "Tel Aviv",
+          "body": "I usually love Booker winners. This one would have made as much sense if each chapter were halved and then shuffled. Do not recommend.",
+          "recommendations": 0,
+          "replyCount": 0,
+          "timestamp": 1797781991,
+          "timesPick": false
+        },
+        {
+          "name": "EstebanMadera",
+          "location": "NY, NY",
+          "body": "Started it…stopped. Started again and about halfway I felt the writer was juggling half-formed characters, self-consciously contrived weirdness and pointless plot lines.\nAn original, interesting idea probably better handled by a Neal Stephenson.",
+          "recommendations": 1,
+          "replyCount": 0,
+          "timestamp": 1797781990,
+          "timesPick": false
+        },
+        {
+          "name": "Judy",
+          "location": "Virginia",
+          "body": "We had a Thanksgiving storm flood here a few days after I finished \"the end of everything.\"  As I watched the tide swirling past my bedroom window and into the house, I thought of the artefacts and hoped one might be dropped in the yard when it receded.  Maybe it could have evolved to help clean up the mess!  Living on the coast, I think this novel will be unforgettable!",
+          "recommendations": 1,
+          "replyCount": 0,
+          "timestamp": 1797779982,
+          "timesPick": false
+        },
+        {
+          "name": "Facts Matter",
+          "location": "IRL",
+          "body": "Just finished it (for the first time) and I wonder if it is better described as the end of something.  \n\nAs a person that feels out of place in this life, I did not feel displaced but illuminated by the story.  \n\nIn my life, new things need to be slotted into my reality's scaffold to understand them well enough to accept them as \"true\".  I am currently juggling an enormous number of new things that don't fit and I can relate to characters in teoe that are living rather than existing.",
+          "recommendations": 1,
+          "replyCount": 0,
+          "timestamp": 1797775635,
+          "timesPick": false
+        },
+        {
+          "name": "harvey osterhoudt",
+          "location": "palenville, ny",
+          "body": "Some things you have to go to, not expect them to come to you. They are not entertainment, pre se. We are living in a world that is being built to remove all friction. It will happen. I'm against it.",
+          "recommendations": 1,
+          "replyCount": 0,
+          "timestamp": 1797773790,
+          "timesPick": false
+        },
+        {
+          "name": "Tim Curry",
+          "location": "Red Hook NY",
+          "body": "One of my favorite things about The End of Everything is its sly humour. Delicious. One of the book's greatest strengths is how it destabilizes me as a reader while convincing me to carry on reading. I adored this book. It is not straightforward in any sense and I love it for that.",
+          "recommendations": 4,
+          "replyCount": 0,
+          "timestamp": 1797767115,
+          "timesPick": false
+        }
+      ],
+      "title": "A Booker Prize Winner Confronts His Greatest Fear: Contentment",
+      "byline": "Alex Marshall",
+      "publishedAt": "December 19, 2026",
+      "summary": "For 60 years, M. John Harrison has written mind-bending fiction fueled by his rage. Now he’s been welcomed by the literary establishment.",
+      "section": "books",
+      "thumbnail": "https://static01.nyt.com/images/2026/12/16/multimedia/00tbr-john-harrison-01-tglq/00tbr-john-harrison-01-tglq-largeHorizontalJumbo.jpg",
+      "modifiedAt": ""
+    },
+    {
+      "source": {
+        "id": "nytimes",
+        "name": "The New York Times",
+        "domain": "nytimes.com"
+      },
+      "url": "https://www.nytimes.com/2026/12/19/business/shopping-catalogs-prices-codes.html",
+      "totalComments": 70,
+      "comments": [
+        {
+          "name": "Carl",
+          "location": "Equinunk PA",
+          "body": "I hope that someone with the know-how publicizes and encourages a boycott of businesses that engage in these dishonest and predatory practices.  \nIndividual action helps, but for the message to be heard it needs to be publicized so that these businesses know they are losing sales. \nLately, food trucks in New York often do not list prices on their menu boards.  I always pass those trucks by, but they should know why. \n\nShout it out like in the 1967 film 'Network', when Howard Beale urges viewers to open their windows and shout \"We're mad as hell and we're not gonna take it anymore.\"",
+          "recommendations": 1,
+          "replyCount": 0,
+          "timestamp": 1797780586,
+          "timesPick": false
+        },
+        {
+          "name": "Mary",
+          "location": "CA",
+          "body": "Earth to Catalog Retailers: I'm 81. I use a lot of print.  If something arrives in my email which requires a lot of thought, I often print it out so I can digest it.  I use digitized newspapers like NYT because newspapers cannot be delivered in the hills where I live. I use a cell phone if I'm down the hill to call out in emergencies. The cell phone is Not my device of choice. I do NOT use QR codes.  I ignore QR codes wherever they are.  I CAN buy your stuff.  If I don't see a price, you don't have a chance with me. Carry on.",
+          "recommendations": 2,
+          "replyCount": 0,
+          "timestamp": 1797780585,
+          "timesPick": false
+        },
+        {
+          "name": "Joseph",
+          "location": "Warwickshire, England",
+          "body": "This practice needs to be made illegal.",
+          "recommendations": 1,
+          "replyCount": 0,
+          "timestamp": 1797780584,
+          "timesPick": false
+        },
+        {
+          "name": "PLombard",
+          "location": "Ferndale, MI",
+          "body": "And yet politicians won’t do a damn thing.",
+          "recommendations": 0,
+          "replyCount": 0,
+          "timestamp": 1797780584,
+          "timesPick": false
+        },
+        {
+          "name": "Lulu",
+          "location": "NY",
+          "body": "NEVER scan QR codes—they can implant malware on your device.",
+          "recommendations": 3,
+          "replyCount": 0,
+          "timestamp": 1797780583,
+          "timesPick": false
+        },
+        {
+          "name": "Eireann",
+          "location": "NYC",
+          "body": "How has this not been made illegal??? Do your job, congress!!",
+          "recommendations": 1,
+          "replyCount": 0,
+          "timestamp": 1797780583,
+          "timesPick": false
+        },
+        {
+          "name": "Christy",
+          "location": "San Francisco",
+          "body": "So essentially you are required to shop with a cell phone now?",
+          "recommendations": 1,
+          "replyCount": 0,
+          "timestamp": 1797780583,
+          "timesPick": false
+        },
+        {
+          "name": "Meanwhile, Trump-Epstein",
+          "location": "Blue Virginia",
+          "body": "I ditched everything Amazon years ago. Now, I'm done with Target, too. Obscene scammers.",
+          "recommendations": 3,
+          "replyCount": 0,
+          "timestamp": 1797780583,
+          "timesPick": false
+        }
+      ],
+      "title": "Scan Here for Prices: Holiday Catalogs Keep Shoppers Guessing About Costs",
+      "byline": "Tara Siegel Bernard",
+      "publishedAt": "December 19, 2026",
+      "summary": "Retailers like Amazon and Target are printing QR codes rather than prices, making it difficult for shoppers to know whether they are getting a bargain.",
+      "section": "business",
+      "thumbnail": "https://static01.nyt.com/images/2026/12/19/multimedia/19Biz-Catalog-Prices-01-bpcq/19Biz-Catalog-Prices-01-bpcq-largeHorizontalJumbo.jpg",
+      "modifiedAt": ""
+    },
+    {
+      "source": {
+        "id": "nytimes",
+        "name": "The New York Times",
+        "domain": "nytimes.com"
+      },
+      "url": "https://www.nytimes.com/2026/12/19/magazine/andrew-garfield-interview.html",
+      "totalComments": 61,
+      "comments": [
+        {
+          "name": "Tony",
+          "location": "New York City",
+          "body": "I have a hard time tolerating  the real antics of  Sam Altman when he is deliberately lying to Wall Street the public and usually mute him when he appears on my TV.  However  Mr. Garfield's masterful acting  was able to turn him into an interesting  screen presence who didn't present all of the toxicity that is  present  in Mr. Altman's real life performances.\n\n With such strong performances by  Mr. Garfield  in all of his films, may he continue to have  opportunities to make great movies and  financial backers always recognize his talent .",
+          "recommendations": 0,
+          "replyCount": 0,
+          "timestamp": 1797785370,
+          "timesPick": false
+        },
+        {
+          "name": "petec",
+          "location": "san francisco",
+          "body": "The first time I saw him was as the doomed, dogged newspaper reporter in the gritty Yorkshire 1980s murder series Red Riding. You could almost smell the stale beer and cigarette ash trodden into the pub carpet. And his accent was perfect.",
+          "recommendations": 0,
+          "replyCount": 0,
+          "timestamp": 1797782097,
+          "timesPick": false
+        },
+        {
+          "name": "JtheJ",
+          "location": "Washington State",
+          "body": "Another good role of Garfield's was in The Eyes of Tammy Faye, where he played Jim Bakker.",
+          "recommendations": 0,
+          "replyCount": 0,
+          "timestamp": 1797782015,
+          "timesPick": false
+        },
+        {
+          "name": "Evan",
+          "location": "Berlin",
+          "body": "“ So do you ever worry about — I don’t mean this condescendingly — being slightly dilettante-ish?”\n\nI would call that being very actor-ish. We wish more actors would expend that level of curiosity and effort in developing a character — before moving on to the next role.",
+          "recommendations": 1,
+          "replyCount": 0,
+          "timestamp": 1797767415,
+          "timesPick": false
+        },
+        {
+          "name": "jng",
+          "location": "NY, NY",
+          "body": "How can an article about Andrew Garfield not mention his amazing performance as Prior Walter in the revival of Angels in America?   What a range! Spiderman to Sam Altman to Prior Walter.",
+          "recommendations": 0,
+          "replyCount": 0,
+          "timestamp": 1797748140,
+          "timesPick": false
+        },
+        {
+          "name": "Sharon Solomon",
+          "location": "Boulder, Colorado",
+          "body": "amazing",
+          "recommendations": 2,
+          "replyCount": 0,
+          "timestamp": 1797737629,
+          "timesPick": false
+        },
+        {
+          "name": "Jim",
+          "location": "77077",
+          "body": "He was brilliant in 'Under the Banner of Heaven' - among other things. But that role was really interesting.",
+          "recommendations": 3,
+          "replyCount": 0,
+          "timestamp": 1797736613,
+          "timesPick": false
+        },
+        {
+          "name": "John West",
+          "location": "Los Angeles, CA",
+          "body": "amazing read.  shared this with my mom out loud while I visit home for the holidays. thank you to both andrew and the interviewer!",
+          "recommendations": 2,
+          "replyCount": 0,
+          "timestamp": 1797726333,
+          "timesPick": false
+        }
+      ],
+      "title": "Andrew Garfield Feels It All. Including in This Interview.",
+      "byline": "David Marchese",
+      "publishedAt": "December 19, 2026",
+      "summary": "The actor, who plays Sam Altman in his latest movie, is disgusted, overwhelmed — and flooded with gratitude.",
+      "section": "magazine",
+      "thumbnail": "https://static01.nyt.com/images/2027/01/03/magazine/03mag-interview-garfield-04/03mag-interview-garfield-04-largeHorizontalJumbo.jpg",
+      "modifiedAt": ""
+    },
+    {
+      "source": {
+        "id": "nytimes",
+        "name": "The New York Times",
+        "domain": "nytimes.com"
+      },
+      "url": "https://www.nytimes.com/2026/12/19/climate/trichloroethylene-chemical-ban-products.html",
+      "totalComments": 50,
+      "comments": [
+        {
+          "name": "Jan Bottorff",
+          "location": "Silicon Valley",
+          "body": "I guess we better make gasoline illegal too. \n\nI looked up the MSDS (Material Safety Data Sheet) \nZep TopSolve (https://img1.fastenal.com/infp360pmm/medias/docus/1369/$v2/91216719_sds_eng.pdf). \n\nAmong other things it says: \nGHS Classification\nSkin irritation : Category 2\nEye irritation : Category 2A\nCarcinogenicity : Category 1B\nSpecific target organ toxicity -\nsingle exposure\n: Category 3 (Central nervous system)\n\nComparing that to gasoline in the Chevron MSDS (https://cglapps.chevron.com/sdspds/SDSDetailPage.aspx?docDataId=590118&docFormat=PDF):\nCLASSIFICATION:\n• Flammable liquid: Category 1.\n• Aspiration toxicant: Category 1.\n• Carcinogen: Category 1B.\n• Eye irritation: Category 2A.\n• Germ Cell Mutagen: Category 1B.\n• Reproductive toxicant (developmental): Category 2.\n• Skin irritation: Category 2.\n• Target organ toxicant (central nervous system): Category 3.\n• Target organ toxicant (repeated exposure): Category 1.\n• Acute aquatic toxicant: Category 2.\n\nOh my, both have the same carcinogenicity rating.\n\nConsumers need to clearly understand the concept the world is NOT idiot proof and there are MANY things you can purchase that will harm you, kill you, or give you cancer. If you don't like what the MSDS says, don't buy or use the product, don't make it illegal for people who know how to use it safely.\n\nIf you're serious about wanting ALL these chemicals banned, I assume you drive an electric car, and are in favor of banning the sale of gasoline?",
+          "recommendations": 1,
+          "replyCount": 0,
+          "timestamp": 1797786639,
+          "timesPick": false
+        },
+        {
+          "name": "D",
+          "location": "Coastal",
+          "body": "The administration follows the post-Citizens-United corporate policy of putting profit before lives and country.",
+          "recommendations": 0,
+          "replyCount": 0,
+          "timestamp": 1797786639,
+          "timesPick": false
+        },
+        {
+          "name": "Paul",
+          "location": "Ohio",
+          "body": "Make America Healthy Again.",
+          "recommendations": 1,
+          "replyCount": 0,
+          "timestamp": 1797786638,
+          "timesPick": false
+        },
+        {
+          "name": "Grace",
+          "location": "NC",
+          "body": "I do wonder what it is about Americans that our leaders and enough of our people don't care or don't believe that damaging our environment and poisoning people are bad.",
+          "recommendations": 1,
+          "replyCount": 0,
+          "timestamp": 1797786638,
+          "timesPick": false
+        },
+        {
+          "name": "Nancy B.",
+          "location": "Vermont",
+          "body": "Is there anyone in the United States who does not know someone, or multiple people, who are suffering from Parkinson's? How about the ongoing cancer epidemic? This chemical has been proven, not thought to, cause both deadly diseases. \nDonald Trump and his corrupt EPA appoiontee Lee Zeldin by far prefer currying favor with big business than protecting the American people. \nThank you NYT for calling this out. I only wish those with the power to eliminate these deadly products actually cared enough to do their jobs.",
+          "recommendations": 1,
+          "replyCount": 0,
+          "timestamp": 1797786638,
+          "timesPick": false
+        },
+        {
+          "name": "Querulous",
+          "location": "Seattle",
+          "body": "The availability of chemicals is not so simple. Clearly dangerous products should be limited.in channels where casual consumers may inadvertently be exposed, such as as an ingredient in a cleaning agent, but keeping people with a legitimate need for them and the knowledge of their risks presents a problem. How does the government decide that a chemist should not have access. Chemists are not generally licensed, as are pharmacists or physicians, and licensing every laboratory in which chemicals might be used would impose a serious burden on people who use chemicals responsibly--essentially making every compound known to man subject to the type of controls applied to narcotics.",
+          "recommendations": 2,
+          "replyCount": 0,
+          "timestamp": 1797727795,
+          "timesPick": false
+        },
+        {
+          "name": "JoAnne",
+          "location": "Oregon",
+          "body": "Apparently their lawyers haven’t told the manufacturers and sellers of these dangerous, banned products this, so I will do it now:\nMaking or distributing a banned known carcinogen makes you liable for damages. Knowingly doing so? You guys are toast!",
+          "recommendations": 7,
+          "replyCount": 0,
+          "timestamp": 1797727146,
+          "timesPick": false
+        },
+        {
+          "name": "JB",
+          "location": "Planet Earth",
+          "body": "\"In President Trump’s second term, the government has sharply pulled back enforcement of bedrock environmental laws...\"?\n\nWhy mince words like this?  In Trump's second term -- especially with the anti-environment Zeldin as head of the EPA -- Trump's (mis) administration has considerately opposed, undercut, and voided \"bedrock environmental laws\" and rules.  Trump is anti-environment!",
+          "recommendations": 10,
+          "replyCount": 0,
+          "timestamp": 1797727144,
+          "timesPick": false
+        }
+      ],
+      "title": "The U.S. Banned a Toxic Chemical. It’s Still on the Market.",
+      "byline": "Maxine Joselow",
+      "publishedAt": "December 19, 2026",
+      "summary": "At least 55 companies sold products this year containing trichloroethylene, which is known to cause cancer, to consumers.",
+      "section": "climate",
+      "thumbnail": "https://static01.nyt.com/images/2026/12/15/multimedia/00cli-toxic-products-01-vhmg/00cli-toxic-products-01-vhmg-largeHorizontalJumbo.jpg",
+      "modifiedAt": ""
+    },
+    {
+      "source": {
+        "id": "nytimes",
+        "name": "The New York Times",
+        "domain": "nytimes.com"
+      },
+      "url": "https://www.nytimes.com/2026/12/19/us/dallas-mavericks-arena-deal.html",
+      "totalComments": 43,
+      "comments": [
+        {
+          "name": "smithfree",
+          "location": "Lancaster PA",
+          "body": "So here we go again...although the closed-door aspects of this deal are particularly troubling. Another big city suckered by pro-sports. We lived in Dallas for years, and I would remind Dallas voters of Mayor Laura Miller, who told Jerry Jones when he was looking for a  sweetheart deal for a new Cowboy Stadium, that he was certainly welcome to build it in Dallas, but on his dime. He took his marbles to Arlington, and shook them down for nearly all of their marbles. Just say NO.",
+          "recommendations": 3,
+          "replyCount": 0,
+          "timestamp": 1797745838,
+          "timesPick": false
+        },
+        {
+          "name": "Here We Go",
+          "location": "Dallas",
+          "body": "What’s wrong with the American Airlines Center in downtown that they play in now? Frankly I couldn’t care less what the reason(s) are. A total waste of money for a sports franchise. Building a stadium in north Dallas at the former Valley View mall site just meant to me more gridlock traffic in North Dallas, as if any area in this wretched town needs more traffic. \nI remember taking friends and relatives on tours of a city I used to love. At the top of my list was our then new City Hall Plaza and the modern, passive solar city hall building from The genius of  I. M. Pei. That building shouldn’t be in such disrepair. We have obviously had lousy city management to lead to the buildings current state instead of maintaining it. Absolutely hate the Dallas Cowboys for the same reasons. All the Dallas sports teams are too big for their britches and shouldn’t be forcing the sports bill on the public. The people who attend these events and are rabid fans should be paying as if the price of tickets to such events isn’t enough already. Maybe if the fans paid for all this ‘new’ nonsense then there would be no teams. In my dreams. Go watch a high school team play sports. Far more exciting, rewarding and much less cost to the taxpayers who are already paying in school taxes to build fancy stadiums for their schools. And Mavericks will pay the city $100.00 a month to lease the land? All the city of Dallas property taxpayers and apartment renters would sure like to have a rent like that.",
+          "recommendations": 0,
+          "replyCount": 0,
+          "timestamp": 1797745838,
+          "timesPick": false
+        },
+        {
+          "name": "Richard Schumacher",
+          "location": "The Delighted States of America",
+          "body": "Nine hundred million is a small price to pay for the literally dozens of building maintenance and food service jobs that will be created.\n/s",
+          "recommendations": 0,
+          "replyCount": 0,
+          "timestamp": 1797745837,
+          "timesPick": false
+        },
+        {
+          "name": "Postette",
+          "location": "NYC",
+          "body": "No money for schools, but plenty for this nonsense.",
+          "recommendations": 2,
+          "replyCount": 0,
+          "timestamp": 1797745830,
+          "timesPick": false
+        },
+        {
+          "name": "Hafu",
+          "location": "New Mexico",
+          "body": "The owners always say, think of all the job that are generated.  Selling  popcorn 41 times a year will make an average Dallas taxpayer a very rich man…may he will be able to afford a single nosebleed seat.",
+          "recommendations": 1,
+          "replyCount": 0,
+          "timestamp": 1797745829,
+          "timesPick": false
+        },
+        {
+          "name": "Elizabeth friauf",
+          "location": "Texas",
+          "body": "Libraries, parks, sidewalks, sewer lines will have their budgets cut further. Dallas’ streets already are almost undrivable, they are in such terrible shape. Many parts of the city are shamefully blighted. Apparently code enforcement is nearly nonexistent. In a sad irony, a multi-story realtors’ association building has stood vacant, decaying, with broken windows, unkempt grounds and unspeakable trash blowing around, for years. Dallas needs many things a lot more than it needs another arena.",
+          "recommendations": 1,
+          "replyCount": 0,
+          "timestamp": 1797736859,
+          "timesPick": false
+        },
+        {
+          "name": "akamai",
+          "location": "New York",
+          "body": "Don't forget Governor Hochul's shameful giveaway to the billionaire owners of the Buffalo Bills.\n\nGame attendees drive to these stadiums, and then drive home.  That is, on the few days, there are actually games there.",
+          "recommendations": 0,
+          "replyCount": 0,
+          "timestamp": 1797729792,
+          "timesPick": false
+        },
+        {
+          "name": "DJG",
+          "location": "New York, NY",
+          "body": "Fun fact, the NBA is about to get an $18 BILLION windfall in franchise fees by approving two new teams but are still insisting on billions from the public to cover their only capital expense, these stadiums.  There is no end to the greed of these monsters.  Cancel your cable/streaming packages that pay for sports and never buy tickets to a game.",
+          "recommendations": 0,
+          "replyCount": 0,
+          "timestamp": 1797729790,
+          "timesPick": false
+        }
+      ],
+      "title": "A Surprise Deal for a New Arena in Dallas Leaves Unanswered Questions",
+      "byline": "Jesus Jiménez",
+      "publishedAt": "December 19, 2026",
+      "summary": "The Dallas Mavericks and the city of Dallas reached an unexpected agreement to keep the team in downtown. But economists and some city leaders have raised concerns about the proposal.",
+      "section": "us",
+      "thumbnail": "https://static01.nyt.com/images/2026/12/12/multimedia/12nat-dallas-arena-mhck/12nat-dallas-arena-mhck-largeHorizontalJumbo.jpg",
+      "modifiedAt": ""
+    },
+    {
+      "source": {
+        "id": "nytimes",
+        "name": "The New York Times",
+        "domain": "nytimes.com"
+      },
+      "url": "https://www.nytimes.com/2026/12/19/realestate/can-my-condo-board-invest-the-hoa-fees-we-pay.html",
+      "totalComments": 36,
+      "comments": [
+        {
+          "name": "ccb",
+          "location": "Maryland",
+          "body": "It is amazing how many people buy into an HOA without reading the documents. One of the biggest purchases they will ever make.",
+          "recommendations": 3,
+          "replyCount": 0,
+          "timestamp": 1797778215,
+          "timesPick": false
+        },
+        {
+          "name": "Emala",
+          "location": "Luther MT",
+          "body": "Condo boards need to make sure they have 2 accounts, both properly funded..first is one that takes care of day-to-day operational expenses, like maintenance and property management fees and another account (perhaps several) holding funds for future planned capital expenses, like new roofs or heating systems.   Those held for future capital expenses don't necessarily need to be all in a money market or CD account....you can park a certain percentage in target date funds or outright purchase of term based treasuries and reinvest all the interest.   The key is to protect the principal and earn enough to stay ahead of the cost of replacement items without ever having to do to the condo owners for a special assessment to cover something you don't have reserves for.",
+          "recommendations": 1,
+          "replyCount": 0,
+          "timestamp": 1797772001,
+          "timesPick": false
+        },
+        {
+          "name": "Richard W",
+          "location": "SoCal",
+          "body": "HOA members should read the listed Community Association Institute's documents:\n\nWhat Do Homeowners Know About Reserve Plans and Reserve Funding?\nhttps://foundation.caionline.org/wp-content/uploads/2021/03/2020HSS_TopicOnePagers_Reserves.pdf \n\nReserve Studies and Funds 3rd edition -- How and Why Community Associations Invest Their Assets \nhttps://cai.caionline.org/eweb/DynamicPage.aspx?site=CAI&WebCode=storeItemDetail&parentKey=4a2aac84-77f6-4791-bfc3-f6aa4937d95a",
+          "recommendations": 1,
+          "replyCount": 0,
+          "timestamp": 1797722685,
+          "timesPick": false
+        },
+        {
+          "name": "Joan",
+          "location": "Atlanta",
+          "body": "Back when we were in an HOA the money the developer had built for our reserve was sitting for 4 years in a no interest account. UGH. First thing we did was put it in an FDIC insured high interest account and lowered fees.",
+          "recommendations": 2,
+          "replyCount": 0,
+          "timestamp": 1797721450,
+          "timesPick": false
+        },
+        {
+          "name": "Bill",
+          "location": "Camas WA",
+          "body": "What's aggravating is the 30% tax rate on CD interest for HOAs.",
+          "recommendations": 2,
+          "replyCount": 1,
+          "timestamp": 1797721437,
+          "timesPick": false
+        },
+        {
+          "name": "Guy Carden",
+          "location": "Spokane, Washington",
+          "body": "\"Can My Condo Board Invest the HOA Fees...?\"\n\nThey need to invest important parts of those fees.\n\nDrawing on long-ago experience on a condo board:  If your condo is prudently managed, a substantial part of your fees goes to building reserves for future expenses.  Your new roof will last twenty years.  Every year you put money into a Roof Replacement Reserve, calculated so that after 20 years you'll have the money to replace the roof.  Similarly for other foreseeable expenses.  And add a contingency reserve for unexpected expenses.\n\nThese long-term reserves need to be managed like any long-term investment, looking for a rate of return that will at least keep up with inflation.",
+          "recommendations": 6,
+          "replyCount": 0,
+          "timestamp": 1797707136,
+          "timesPick": false
+        },
+        {
+          "name": "Luxembourg",
+          "location": "Santa Barbara",
+          "body": "You not only have to consider the HOA’s bylaws, but also any state regulations. In CA, you are prevented from investing i  anything but the safest investments. I think one is talking about reserve accounts, as operating accounts are accessed almost daily.\n\nWhen I joined our HOA and became treasurer in late 2021, our reserve funds were in a local bank account paying maybe 0.1%. I looked into alternatives, and finally convinced them to let me move the funds into a Fidelity government mo:ey market account paying some 4-5%, and then to put part of the funds in a short term CD ladder at Fidelity paying even more. Any board that is keeping its reserves in a bank accou t paying essentially nothing is irresponsible.",
+          "recommendations": 9,
+          "replyCount": 0,
+          "timestamp": 1797707020,
+          "timesPick": false
+        },
+        {
+          "name": "Barry Ancona",
+          "location": "New York NY",
+          "body": "If the letter writer is in or thinking of buying, a look at the condo's audited financial statements will show them where the reserve funds are invested.",
+          "recommendations": 2,
+          "replyCount": 0,
+          "timestamp": 1797707017,
+          "timesPick": false
+        }
+      ],
+      "title": "Can My Condo Board Invest the HOA Fees We Pay?",
+      "byline": "Jill Terreri Ramos",
+      "publishedAt": "December 19, 2026",
+      "summary": "It may depend on your building’s bylaws. But whatever the case, the board cannot gamble away your money.",
+      "section": "realestate",
+      "thumbnail": "https://static01.nyt.com/images/2026/12/20/realestate/19re-ASK-condo-invest/19re-ASK-condo-invest-largeHorizontalJumbo.jpg",
+      "modifiedAt": ""
+    },
+    {
+      "source": {
+        "id": "nytimes",
+        "name": "The New York Times",
+        "domain": "nytimes.com"
+      },
+      "url": "https://www.nytimes.com/2026/12/19/business/dealbook/el-nino-economy-business.html",
+      "totalComments": 20,
+      "comments": [
+        {
+          "name": "Jim P",
+          "location": "NSW, Australia",
+          "body": "\"The science is not settled, but some studies suggest that El Niños are becoming stronger and more frequent because of human-caused climate change.\" \nThis is an astonishing statement from such a reputable paper.Why do you feel the need to pander to President Trump and his delusory climate denying clique?\nI can assure you that it is well & truly settled in Australia. We monitor El Niño & La Niña events like hawks (& have for 40 years) & it informs our emergency preparations. We are on the alert for a serious bushfire season now like 2019 (or worse) & we accept that this is the worst ever El Niño in recorded history and  the level of severity is a consequence of climate warming. For us La Niña means disastrous flooding  & we know for you it will mean California & the west coast will burn.\nIt's sexist but please \"man up\" on climate change. The Trump Presidency is a disaster for international attempts to manage global warming & as we watch your worsening cyclone season each year we wonder why anybody in the US could pretend global warming caused by burning fossil fuels is not a big problem? will it take for South Carolina to be washed totally into the sea before US public opinion gets it?",
+          "recommendations": 0,
+          "replyCount": 0,
+          "timestamp": 1797785541,
+          "timesPick": false
+        },
+        {
+          "name": "Aurora",
+          "location": "Twilight zone",
+          "body": "We are on the brink of a global catastrophe and all you can talk about is how it affects the markets? There is no economy on a dead planet. Period.",
+          "recommendations": 1,
+          "replyCount": 0,
+          "timestamp": 1797785510,
+          "timesPick": false
+        },
+        {
+          "name": "Laurence",
+          "location": "Berkeley, CA",
+          "body": "This El Nino is just the beginning.\nWithin a few years, heat and the rise of the oceans will do enough damage to bring us an economic catastrophe on the level of\n1929.",
+          "recommendations": 0,
+          "replyCount": 0,
+          "timestamp": 1797785506,
+          "timesPick": false
+        },
+        {
+          "name": "Lost In Space Force",
+          "location": "MA",
+          "body": "Ok, we’re watching the news. Houses have falling into the ocean on the east for years. King tides have been getting worst. We know the ocean is warmer during El Niño periods. And right now I’m sitting in Vermont, no snow and it’s going to be 60deg Xmas eve. Soooo…what’s the problem?? Some people don’t mind not having to shovel, but it kinda sucks for skiers….bottom line, what’s it going to take?",
+          "recommendations": 0,
+          "replyCount": 0,
+          "timestamp": 1797785503,
+          "timesPick": false
+        },
+        {
+          "name": "Dr. Gonzo",
+          "location": "\"around Barstow...\"",
+          "body": "But climate change is a hoax, just like the GOP said.\n\nOh, wait...",
+          "recommendations": 0,
+          "replyCount": 0,
+          "timestamp": 1797785483,
+          "timesPick": false
+        },
+        {
+          "name": "tom",
+          "location": "Wisconsin",
+          "body": "from el nino to AI  thing are out of our control. We don't know if the weather will screw up our crops and we don't know if ai will make us unemployed  Hard to plan for things",
+          "recommendations": 0,
+          "replyCount": 0,
+          "timestamp": 1797785481,
+          "timesPick": false
+        },
+        {
+          "name": "SA",
+          "location": "01066",
+          "body": "I don’t know why everyone is so worried and so gloom-struck by El Niño. \nI’m personally confident that President Trump will use his magic marker on weather maps to change the direction and amount of damage any of these potential catastrophes might have.",
+          "recommendations": 10,
+          "replyCount": 2,
+          "timestamp": 1797724554,
+          "timesPick": false
+        },
+        {
+          "name": "charlie",
+          "location": "chicago",
+          "body": "If there is one thing that would make Trump see the realities of climate change it's news like this . But he also recently unloaded Trump Media in a merger with a fusion company while also granting research money , your tax money , to the same industry",
+          "recommendations": 1,
+          "replyCount": 0,
+          "timestamp": 1797724550,
+          "timesPick": false
+        }
+      ],
+      "title": "A Record El Niño Is Here, and It’s Disrupting Global Markets",
+      "byline": "David Gelles",
+      "publishedAt": "December 19, 2026",
+      "summary": "The effects of the climate pattern will continue rippling through the economy well into the new year.",
+      "section": "business",
+      "thumbnail": "https://static01.nyt.com/images/2026/12/19/multimedia/19DB-Weather-jzvb/19DB-Weather-jzvb-largeHorizontalJumbo.jpg",
+      "modifiedAt": ""
+    },
+    {
+      "source": {
+        "id": "nytimes",
+        "name": "The New York Times",
+        "domain": "nytimes.com"
+      },
+      "url": "https://www.nytimes.com/2026/12/19/books/review/steven-h-jaffe-four-letter-nation.html",
+      "totalComments": 15,
+      "comments": [
+        {
+          "name": "Blue Stater",
+          "location": "New Jersey",
+          "body": "Can't wait to read this. Already on my holiday list.",
+          "recommendations": 0,
+          "replyCount": 0,
+          "timestamp": 1797786293,
+          "timesPick": false
+        },
+        {
+          "name": "Guido",
+          "location": "Cincinnati",
+          "body": "Profanity=Inanity\n\nLost its gravity eons ago\n\nYet still worth its humor",
+          "recommendations": 0,
+          "replyCount": 0,
+          "timestamp": 1797782001,
+          "timesPick": false
+        },
+        {
+          "name": "Steve M",
+          "location": "Columbus, OH",
+          "body": "Another excellent book about American profanity is Nine Nasty Words: English in the Gutter: Then, Now, and Forever by John McWhorter",
+          "recommendations": 1,
+          "replyCount": 0,
+          "timestamp": 1797781994,
+          "timesPick": false
+        },
+        {
+          "name": "Hans Christian Brando",
+          "location": "Los Angeles, CA",
+          "body": "Two things at work here. One, good old American puritanism, which makes being \"naughty,\" specifically using \"dirty\" words to express or describe \"dirty\" acts or feelings, all that much more fun. Two, what the late Paul Fussell called prole drift, a general social downsizing inspired by the notion that it's easier (and somehow morally superior) to slide back with the Kallikaks than keep up with the Joneses so as not to give the impression that one is \"better\" than anyone else. Earthy language is a major part of that. As the great Cole Porter definitively put it, good authors too who once knew better words now only use four-letter words writing prose. And Americans aren't entirely unique in that regard: m**de alors, mes enfants!",
+          "recommendations": 0,
+          "replyCount": 0,
+          "timestamp": 1797781991,
+          "timesPick": false
+        },
+        {
+          "name": "Alan Smith",
+          "location": "London",
+          "body": "Swear words used constantly stop being swear words. Nobody faints at the utterance of 'hell!' or 'damn!' any more.\nWords of power need to be used sparingly to retain their power.",
+          "recommendations": 0,
+          "replyCount": 0,
+          "timestamp": 1797781987,
+          "timesPick": false
+        },
+        {
+          "name": "Norman",
+          "location": "Ambler, PA",
+          "body": "Quick anecdote.  \n\nDoctor Johnson was approached by two young ladies.  Who congratulated him on omitting the four-letter words from his dictionary.  \n\nAnd he looked at them inquiringly.  \n\n\"Oh, my dears!\" he replied.  \n\n\"So you've been looking for them?' \n\nThe conversation lapsed.  \n\nWe feel the way we feel.  Sorry!  I cannot help it--\n\n--but with every fiber of my being--\n\n--I despise dirty language.  I despise the F bomb, flung about as if you were carpet bombing a foreign country.   \n\nAnd I would ask you--\n\n--which literary classic from a bygone era, the genteel world of yesteryear--\n\n--was disparaged 'cause it had no dirty words?  \n\nWho despises \"The Scarlet Letter\" or \"The Great Gatsby\" or the Declaration of Independence--\n\n--'cause you'll scour them in vain, hunting for the occasional  F bomb?  \n\nAnd I know it's a well-worn response.   But old responses are valid sometimes.  Which is to say--\n\n--you use these words 'cause you can think of nothing else to say.  The F bomb is an exceedingly loud, rather nasty confession of verbal impotence.  \n\nA paradox, yes!  But true.  \n\nBut in conclusion, consider this. \n\nA putdown that uses NO filthy language and NO vulgar or opprobrious epithets--\n\nFrom the Letters of Junius (18th century).  The anonymous author had some thoughts about an earl.   \n\n\"Nature,\" he intoned (all but bowing as he spoke)--\n\n--\"has been sparing in her gifts to this noble lord.\"  \n\nThe daggers of Brutus or Cassius were not more unerring!  \n\nThanks, NYT.",
+          "recommendations": 0,
+          "replyCount": 0,
+          "timestamp": 1797781987,
+          "timesPick": false
+        },
+        {
+          "name": "Prakash Nadkarni",
+          "location": "US",
+          "body": "After Dr. Samuel Johnson published his Dictionary of the English Language, he was approached by a dowager who congratulated him and noted approvingly that it did not have any \"naughty words\".\nHis response? \"Surely, Madam, you must have *looked* for them!\"",
+          "recommendations": 1,
+          "replyCount": 0,
+          "timestamp": 1797781986,
+          "timesPick": false
+        },
+        {
+          "name": "Meanwhile, Trump-Epstein",
+          "location": "Blue Virginia",
+          "body": "\"The Aristocrats\" punchline\n\n\"That's an interesting act you got there. What do you call yourselves?\"\n\n\"The Trumps.\"",
+          "recommendations": 3,
+          "replyCount": 0,
+          "timestamp": 1797781986,
+          "timesPick": false
+        }
+      ],
+      "title": "@#$%&!, America Sure Loves to Curse!",
+      "byline": "Clay Shirky",
+      "publishedAt": "December 19, 2026",
+      "summary": "In “Four-Letter Nation,” Steven H. Jaffe presents a colorful history of dirty words.",
+      "section": "books",
+      "thumbnail": "https://static01.nyt.com/images/2026/11/25/books/00TBRJaffe-Review/00TBRJaffe-Review-largeHorizontalJumbo.jpg",
+      "modifiedAt": ""
+    },
+    {
+      "source": {
+        "id": "nytimes",
+        "name": "The New York Times",
+        "domain": "nytimes.com"
+      },
+      "url": "https://www.nytimes.com/2026/12/19/us/state-capitol-christmas-trees-michigan.html",
+      "totalComments": 7,
+      "comments": [
+        {
+          "name": "Deborah",
+          "location": "Northern Neighbor",
+          "body": "What a stunning tree, I hope it receives much appreciation and admiration in it's new function as a Christmas tree.\nThis article reminds me of a children's story I read once about a young tree that could hardly wait to grow up,  be cut down and admired by all for it's beauty....until it ended up in a fire pile of many other Christmas trees.\nI grew up with a 'fresh' tree every Christmas.  There is a magic present that every child deserves to experience, but I suspect their enjoyment would be equal even if the tree were man made.",
+          "recommendations": 0,
+          "replyCount": 0,
+          "timestamp": 1797787846,
+          "timesPick": false
+        },
+        {
+          "name": "Frank",
+          "location": "Columbus Circle",
+          "body": "This archaic and barbaric practice is so out of step with contemporary environmental realities. It should be banished everywhere.",
+          "recommendations": 1,
+          "replyCount": 0,
+          "timestamp": 1797787423,
+          "timesPick": false
+        },
+        {
+          "name": "llc",
+          "location": "Portland OR",
+          "body": "How old is this tree??",
+          "recommendations": 1,
+          "replyCount": 0,
+          "timestamp": 1797787423,
+          "timesPick": false
+        },
+        {
+          "name": "Paul",
+          "location": "Maryland",
+          "body": "How does using state money to buy a tree to display and decorate, a tradition of one particular religion, not violate the Constitution?",
+          "recommendations": 0,
+          "replyCount": 0,
+          "timestamp": 1797787422,
+          "timesPick": false
+        },
+        {
+          "name": "repose",
+          "location": "funkytown MI",
+          "body": "These majestic living things should not be cut down for any reason other than terminal diseases.",
+          "recommendations": 1,
+          "replyCount": 0,
+          "timestamp": 1797787422,
+          "timesPick": false
+        },
+        {
+          "name": "GBM",
+          "location": "New York",
+          "body": "Sorry to be a humbug, but that tree was more beautiful alive. Makes me sad.",
+          "recommendations": 14,
+          "replyCount": 0,
+          "timestamp": 1797786389,
+          "timesPick": false
+        },
+        {
+          "name": "Marybeth",
+          "location": "Florida",
+          "body": "Love this!  Thank you for showcasing our beautiful U.P.!",
+          "recommendations": 3,
+          "replyCount": 0,
+          "timestamp": 1797780577,
+          "timesPick": false
+        }
+      ],
+      "title": "Tall, Bark and Handsome: The Search for the Perfect State Christmas Tree",
+      "byline": "Mitch Smith and Jamie Kelter Davis",
+      "publishedAt": "December 19, 2026",
+      "summary": "State governments have learned the hard way that choosing the wrong conifer for their capitol can lead to ridicule. Michigan vets its options carefully.",
+      "section": "us",
+      "thumbnail": "https://static01.nyt.com/images/2026/12/19/arts/19nat-state-christmastrees-still/19nat-state-christmastrees-still-largeHorizontalJumbo.jpg",
+      "modifiedAt": ""
+    },
+    {
+      "source": {
+        "id": "nytimes",
+        "name": "The New York Times",
+        "domain": "nytimes.com"
+      },
+      "url": "https://www.nytimes.com/2026/12/19/style/whatnot-livestream-shopping.html",
+      "totalComments": 2,
+      "comments": [
+        {
+          "name": "LilaLeela",
+          "location": "Minneapolis",
+          "body": "Please go out to your local streets and shop.  If you are ‘doom’ why would you stay there?  Go out and be around people.",
+          "recommendations": 0,
+          "replyCount": 0,
+          "timestamp": 1797721443,
+          "timesPick": false
+        },
+        {
+          "name": "Catherine",
+          "location": "Memphis, TN",
+          "body": "Out of curiosity I went to their website just to browse. It kept prompting me to either log in or sign up. Very annoying. I closed it out.",
+          "recommendations": 0,
+          "replyCount": 0,
+          "timestamp": 1797721442,
+          "timesPick": false
+        }
+      ],
+      "title": "When Online Shopping Feels Too Much Like Doomscrolling, Phone a Friend",
+      "byline": "Sandra E. Garcia",
+      "publishedAt": "December 19, 2026",
+      "summary": "On Whatnot, a livestream shopping and auction marketplace, users buy and sell items on real-time video broadcasts. And there is always someone to chat with.",
+      "section": "style",
+      "thumbnail": "https://static01.nyt.com/images/2026/12/19/multimedia/19ST-WHATNOT-hwfz/19ST-WHATNOT-hwfz-largeHorizontalJumbo.jpg",
+      "modifiedAt": ""
+    },
+    {
+      "source": {
+        "id": "nytimes",
+        "name": "The New York Times",
+        "domain": "nytimes.com"
+      },
+      "url": "https://www.nytimes.com/2026/12/19/world/canada/canadian-books-2026.html",
+      "totalComments": 1,
+      "comments": [
+        {
+          "name": "SamC",
+          "location": "NY",
+          "body": "NIGHT TERMINUS by Canadian author Ellis Scott made many best-books-of-2026 lists for small presses. It's a novel about the survivors in the days, years and decades after the AIDS crisis, and about how love and resilience prevails. Scott explores the despair of erasure, criminalization and unspeakable loss one connection at a time, but also the cherished moments we had as friends, partners, strangers, and found family. It's strangely uplifting. I’m grateful to Scott for writing queer people back into the story in relationship with the planet, history, art, literature, war and love. 45 years after the AIDS pandemic, we have elders like Scott who help us carry on.",
+          "recommendations": 0,
+          "replyCount": 0,
+          "timestamp": 1797702858,
+          "timesPick": false
+        }
+      ],
+      "title": "The Canadian Books We Loved in 2026",
+      "byline": "Shawna Richer",
+      "publishedAt": "December 19, 2026",
+      "summary": "From Newfoundland stories to Yukon authors, some of our favorite irresistible reads — and yours.",
+      "section": "world",
+      "thumbnail": "https://static01.nyt.com/images/2026/12/19/multimedia/19int-canada-letter-wtgp/19int-canada-letter-wtgp-largeHorizontalJumbo.jpg",
+      "modifiedAt": ""
+    }
+  ]
+}
