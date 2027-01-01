@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-01T20:43:25.260Z",
+  "generatedAt": "2027-01-01T21:03:54.957Z",
   "days": [
     "2026-12-31",
     "2027-01-01"
@@ -11,9 +11,9 @@
     "todayOnly": false,
     "commentLimit": 8,
     "commentsToStore": 8,
-    "windowEnd": "2027-01-01T20:42:25.910Z",
+    "windowEnd": "2027-01-01T21:02:53.190Z",
     "windowHours": 24,
-    "windowStart": "2026-12-31T20:42:25.910Z"
+    "windowStart": "2026-12-31T21:02:53.190Z"
   },
   "sources": [
     {
@@ -46,7 +46,7 @@
           "name": "Woman Awake",
           "location": "WI USA",
           "body": "In other words: They had a Freaking PLAN!",
-          "recommendations": 50,
+          "recommendations": 52,
           "replyCount": 0,
           "timestamp": 1798781584,
           "timesPick": false
@@ -55,7 +55,7 @@
           "name": "Stephen",
           "location": "Chicago",
           "body": "Anyone find the 'critical mistake' mentioned in the article's headline?",
-          "recommendations": 28,
+          "recommendations": 29,
           "replyCount": 0,
           "timestamp": 1798779292,
           "timesPick": false
@@ -91,7 +91,7 @@
           "name": "The Wanderer",
           "location": "Many places.",
           "body": "Plan 110 could have been Plan 1 and it would have been more plans than dumb and dumber.",
-          "recommendations": 32,
+          "recommendations": 33,
           "replyCount": 0,
           "timestamp": 1798768020,
           "timesPick": false
@@ -136,7 +136,7 @@
           "name": "Molly",
           "location": "Brooklyn",
           "body": "In this day and age we are filled with plastic even on a cellular level, subjected to air, water and soil pollution from Big Ag , burning of fossil fuels and an administration that’s busy overturning the EPA and we’re supposed to worry about getting cancer from a few glasses of wine? If I can’t have a few glasses of wine occasionally I really will go mad.",
-          "recommendations": 28,
+          "recommendations": 30,
           "replyCount": 0,
           "timestamp": 1798773429,
           "timesPick": false
@@ -145,7 +145,7 @@
           "name": "wearing jeans",
           "location": "San Antonio Texas",
           "body": "Honestly people, if you don’t want to drink, don’t; if you do, then drink. Every NYT article about booze is filled with a litany of comments about sleep disturbances, headaches, etc. as well as the comments from the sanctimonious nondrinkers. It’s enough to make me want a drink.",
-          "recommendations": 56,
+          "recommendations": 58,
           "replyCount": 0,
           "timestamp": 1798773428,
           "timesPick": false
@@ -181,7 +181,7 @@
           "name": "BMac",
           "location": "Colorado",
           "body": "I want to be clear that I drink and will likely continue to enjoy alcohol, but I have cut down my consumption dramatically in the last three years.  The author is clearly shilling for the wind industry because the preponderance of research finds that any alcohol at all is bad for our health. It is disingenuous for the author to cherry pick a few papers that support his position. It would have been more honest for him to acknowledge the fact that alcohol is not good for us while also offering that a nice glass of wine is a wonderful thing.",
-          "recommendations": 25,
+          "recommendations": 26,
           "replyCount": 0,
           "timestamp": 1798773425,
           "timesPick": false
@@ -226,7 +226,7 @@
           "name": "Frank F",
           "location": "California",
           "body": "This article needs a graph showing the effects of the Bush+Trump tax cuts on the highest earners, and what that has done to revenues over the last 25 years.\n\nAnother graph showing the effects of GWB's war of choice in iraq, and Trump's ego-driven war in Iran and piracy on the high seas of the Caribbean would also be helpful",
-          "recommendations": 185,
+          "recommendations": 199,
           "replyCount": 0,
           "timestamp": 1798828199,
           "timesPick": false
@@ -235,7 +235,7 @@
           "name": "Escape Artist",
           "location": "WA State",
           "body": "Tax. The. Rich. Aggressively collect unpaid taxes. Make the Pentagon pass audits. What would it take to revert the overall percentage of taxes paid by the wealthy and large corporations back to where it was when the top marginal tax rate was 75% or more? Do that.",
-          "recommendations": 125,
+          "recommendations": 131,
           "replyCount": 0,
           "timestamp": 1798828198,
           "timesPick": false
@@ -244,7 +244,7 @@
           "name": "Mary Welch",
           "location": "Nashville",
           "body": "Typical republican talking when they don’t control Congress.  Every time. Suddenly they care about SS solvency and the deficit. When republicans are in control of Congress they spend on pet projects, cut taxes for the wealthy, and start wars. Republicans haven’t mentioned the $41 trillion deficit once in the past two years but you can bet they will use it as an excuse for voting against social programs in the next two years. And every cabinet secretary in this administration has asked for MORE money while Trump spends billions on his wars of choice, unnecessary buildings, parties, and ICE militia.  Meanwhile the oligarchs have no problem feeding him billions for pardons and no bid contracts.\nrepublicans let him raise the deficit another couple trillion in the past two years. Democrats should defund his pitiful pet projects and military spending and freeze the budget for a year or more. Tax the mega churches. Audit the Pentagon. Make the IRS Criminal Investigation Unit a powerhouse. Americans aren’t all stupid and we are furious with the blatant mismanagement, corruption, and failure of solutions.\nThey can’t even buy a home or pay off college loans and credit cards. All of which are directly related to the deficit.  There are a heck of a lot of grandparents telling their grandchildren “I don’t know what you’re gonna do”.  Well we were in charge and we failed them miserably.",
-          "recommendations": 147,
+          "recommendations": 159,
           "replyCount": 0,
           "timestamp": 1798828198,
           "timesPick": false
@@ -253,7 +253,7 @@
           "name": "Pat",
           "location": "NJ",
           "body": "Some supposed mainstream news orgs keep trying to convince us that we shouldn't tax the rich, but we we see you and aren't going to take it anymore.",
-          "recommendations": 123,
+          "recommendations": 138,
           "replyCount": 0,
           "timestamp": 1798828198,
           "timesPick": false
@@ -262,7 +262,7 @@
           "name": "Jamal",
           "location": "Texas",
           "body": "There is a fatal flaw in this article. \n\nI started working at 16 and will have contributed 15.3% of my income to SS and medicare for 49 years before I start taking any of the money I contributed. These payments are not deductible from my income taxed by the federal government.\n\nDuring that entire time, the government prevented me from making investments in simply the S&P, which would have yielded a 12.34% annual rate of return. Every dollar I could have invested in 1978, would be worth $266 today.\n\nThe other programs are not funded by the people who \"benefit\" from them and contribute to the every widening benefits cliff, where it pays more to not work at all rather than work, contribute and build for the future.\n\nThis article should say it like it is. The Democrats are stealing from taxpayers, to buy votes.",
-          "recommendations": 14,
+          "recommendations": 16,
           "replyCount": 0,
           "timestamp": 1798828197,
           "timesPick": false
@@ -271,7 +271,7 @@
           "name": "GBK",
           "location": "Ct",
           "body": "Well the ceiling on your income is $192,300 . Which means anything that you earn over that is not taxed. So it is a regressive tax. And folks who are multi-millionaires, will still get their income, their social security because they also paid into it.\n So increase the ceiling make all income eligible for social security tax . Don't have a ceiling. PROBLEM SOLVED perhaps",
-          "recommendations": 71,
+          "recommendations": 75,
           "replyCount": 0,
           "timestamp": 1798828197,
           "timesPick": false
@@ -280,7 +280,7 @@
           "name": "Teri",
           "location": "Midwest",
           "body": "I’m very weary of the generational finger-pointing. It’s about how the system was set up and continues to favor those with the most resources by not taxing all income levels  regardless of how it is generated. \n\nNow is the time to set aside the whining and develop a common-sense approach by looking at both short- and long-term solutions. Do an unbiased, apolitical analysis of what has and hasn’t worked (there is plenty of data & research from nongovernmental organizations). Utilize the information already available from non-political organizations about viable plans to rectify the problem. Then, do the hard work of setting aside personal gripes and wants to actually do something for the common good of the citizens in this country for once. \n\nTo begin: Stop the IRS tax loopholes, eliminate the SS income cap, cap eligibility for social security benefits over a defined income (say, 5 million annually) and make it impossible for government to raid Social Security funds for unauthorized purposes ( here’s staring at you, Trump!) \n\nAnd, here’s another idea: start by taxing the current government crime family and associated “friends” and businesses at the same rate my full-time payroll and Social Security checks are taxed.",
-          "recommendations": 96,
+          "recommendations": 103,
           "replyCount": 0,
           "timestamp": 1798828197,
           "timesPick": false
@@ -289,7 +289,7 @@
           "name": "Brian Barrett",
           "location": "New jersey",
           "body": "The good news is that there are a variety of methods for closing the gap, both short and long term. My personal favorites:\n1. Scrap or increase the cap on income from 184K4. Favored because it provides immediate relief.\n2. Reverse the BUB, (Big Ugly Bill ), tax cuts for the rich. Increase the incremental tax rates for those earning above say 500K per year. Leave everyone else alone. Fairness.\n3. Determine rationally how much fraud and waste there is and provide funds to investigate and stop it. This effort should pay for itself or we shouldn't do it. If we find we don't need it, we should shut those up who keep talking about it.\n4. Free up some portion of the trust fund for stock market investment. This will have the added benefit of adding dollars to the capital pool that currently are restricted to treasuries etc. In theory, this could redound to the benefit of all: SS recipients, investors and entrepreneurs. Carefully limit the size of this.\n\nTo me it is an impeachable offense that trump/GOP have not addressed this until now.",
-          "recommendations": 19,
+          "recommendations": 20,
           "replyCount": 0,
           "timestamp": 1798828196,
           "timesPick": false
@@ -316,7 +316,7 @@
           "name": "Chris Gerhard",
           "location": "Cambridge, MA",
           "body": "I'm appalled that the NYT seems to feel the need to continue to normalize the behavior of the Republican party, and to treat them as if their goals were normal, or reasonable. As a group they've displayed craven sycophantic behavior in support of one of the most morally and intellectually bankrupt presidents we've ever suffered through. trump's goals and intent were nothing sort of a totalitarian dictatorship, with himself as president-for-life, and the Republican party *facilitated this*.\n\nIt's a miracle that we seem to be (as a nation) pulling back from the brink, but the damage trump has done (and is still doing) both internally and externally is breathtaking. The destruction of accountability, of the Department Education and USAID (just to name a FEW of the things he's destroyed) is heartbreaking and will take decades to repair. \n\nAnd the Republicans supported and facilitated his greedy, vindictive, selfish behavior. *In my opinion* they don't deserve to continue to exist as a political force in our nation. It's fine if there's a conservative party, but as far as I'm concerned? Republicans are villains, and all of them should be shown the door.",
-          "recommendations": 460,
+          "recommendations": 501,
           "replyCount": 0,
           "timestamp": 1798827120,
           "timesPick": false
@@ -325,7 +325,7 @@
           "name": "Zorro",
           "location": "Iowa",
           "body": "How about governing in a way that is sane and service-oriented?\n\nThink about that, GOP.   Sane and service-oriented.\n\nForget the culture wars, the micro-issues and focus on the macro.",
-          "recommendations": 167,
+          "recommendations": 177,
           "replyCount": 0,
           "timestamp": 1798827119,
           "timesPick": false
@@ -334,7 +334,7 @@
           "name": "Andrea NYC",
           "location": "NYC",
           "body": "My grandfather used to say, \"The greed of man is insatiable.\"",
-          "recommendations": 73,
+          "recommendations": 81,
           "replyCount": 0,
           "timestamp": 1798827117,
           "timesPick": false
@@ -343,7 +343,7 @@
           "name": "H_Mpls",
           "location": "Minneapolis",
           "body": "Let’s see. The Democrats want to cut taxes for people making less than median income (paid for by increasing taxes on those making more than $1M a year), expand health care, reduce gun violence, and protect the environment. Republicans want to reduce taxes on the Epstein class (running up the debt by trillions), take health care away from millions, put an AK-15 into the hands of as many people as possible—whether they are school shooters or not, doesn’t matter—and get rid of clean energy and go back to coal. They also want to allow Donald Trump to act as if Congress and laws don’t exist. I don’t see any compromise here. Republicans are not going to stop wanting every person from owning an AK-15, showering the Epstein class with more money, allow AI CEOs to take our jobs, our money and ultimately our lives. Democrats do not want AI CEOs kill us. Republicans are willing to attempt coup-d’etats to keep Donald Trump in power for life, Democrats want to follow the constitution. Republicans want a white-dominated Christian nationalist framework to displace the constitution. Democrats want to follow the rule of law and treat everyone as equals according to the law. Republicans want to disenfranchise women, Democrats think women should be allowed to vote. Compromise? We have two entirely irreconcilable parties who want diametrically opposite things.",
-          "recommendations": 163,
+          "recommendations": 180,
           "replyCount": 0,
           "timestamp": 1798827115,
           "timesPick": false
@@ -352,7 +352,7 @@
           "name": "RPD",
           "location": "Los Angeles",
           "body": "Democratic leaders need to be blockade runners and flood the zone with bills to support regular people and investigations into all the myriad crimes and abuses committed by Trump and aided and abetted by the do nothing republican Congress and senate. Action. Speaks louder than words. Let Trump veto benefits for the people while he raids the treasury and bankrupts the armed forces. The GOP will die a thousand times in the next two years if action is taken by the new majorities.",
-          "recommendations": 56,
+          "recommendations": 61,
           "replyCount": 0,
           "timestamp": 1798827114,
           "timesPick": false
@@ -361,7 +361,7 @@
           "name": "RPD",
           "location": "Los Angeles",
           "body": "If Thune doesn’t change his tune the band will play him and the GOP off the stage. They are tuning up now for the overture.",
-          "recommendations": 49,
+          "recommendations": 56,
           "replyCount": 0,
           "timestamp": 1798827114,
           "timesPick": false
@@ -370,7 +370,7 @@
           "name": "Steve",
           "location": "Oak Park",
           "body": "Well, we all know that the Republicans will just do whatever pleases and thus favors their megadonors.   This is even after their spending spree  for the midterms, supercharged by hundreds of millions of dollars from just one donor, got them nowhere.   No worries though, they will soon again figure out how to get voters to vote against their own interests.",
-          "recommendations": 70,
+          "recommendations": 75,
           "replyCount": 0,
           "timestamp": 1798827114,
           "timesPick": false
@@ -379,7 +379,7 @@
           "name": "Paul",
           "location": "Massachusetts",
           "body": "If the Republicans were smart, which they are not, they would work with Democrats on affordability issues, particularly things like health care and quality of life issues like data centers, and if Trump vetos things side with the Democrats and override the vetos.  If they stick with Trump and fail to need the needs of their base, many f whom voted Democrat or stayed home they will disappear as a party.  Personally I'd be OK with that.",
-          "recommendations": 56,
+          "recommendations": 60,
           "replyCount": 0,
           "timestamp": 1798827113,
           "timesPick": false
@@ -406,7 +406,7 @@
           "name": "Mossy Rua",
           "location": "Ireland",
           "body": "Let me know when it can hug a human…",
-          "recommendations": 7,
+          "recommendations": 9,
           "replyCount": 0,
           "timestamp": 1798812897,
           "timesPick": false
@@ -415,7 +415,7 @@
           "name": "Bryan",
           "location": "Alabama",
           "body": "How do we stop all this? We must!",
-          "recommendations": 6,
+          "recommendations": 7,
           "replyCount": 0,
           "timestamp": 1798812896,
           "timesPick": false
@@ -424,7 +424,7 @@
           "name": "Jim Belk",
           "location": "Glasgow, Scotland",
           "body": "This article has a serious mathematical error: the new subject developed by OpenAI models is called \"arithmetic tensor geometry\", not simply \"tensor geometry\".  Indeed \"tensor geometry\" refers to the point of view towards differential geometry developed by Einstein, and is roughly 100 years old.  See, for example, the book Tensor Geometry: The Geometric Viewpoint and Its Uses by C. T. J. Dodson and Timothy Poston, published in 2013.  Arithmetic tensor geometry uses ideas from tensor geometry in a groundbreaking new way to tackle problems in complexity theory and number theory.",
-          "recommendations": 13,
+          "recommendations": 15,
           "replyCount": 0,
           "timestamp": 1798812895,
           "timesPick": false
@@ -433,7 +433,7 @@
           "name": "Radical Normal",
           "location": "Los Angeles",
           "body": "\"New\" does not mean \"good.\"",
-          "recommendations": 3,
+          "recommendations": 4,
           "replyCount": 0,
           "timestamp": 1798812891,
           "timesPick": false
@@ -451,7 +451,7 @@
           "name": "Roger",
           "location": "San Francisco",
           "body": "When will your automated voice be able to pronounce A.I.?",
-          "recommendations": 10,
+          "recommendations": 11,
           "replyCount": 0,
           "timestamp": 1798759154,
           "timesPick": false
@@ -460,7 +460,7 @@
           "name": "PT Prince",
           "location": "B 612",
           "body": "AI is just a rock with circuits.  It has no biological needs, it has no sensory contact with the world.  Gutenberg had an insight based on his perceptions of the material world.  AI just has the brute force of calculation at blistering speed.",
-          "recommendations": 15,
+          "recommendations": 17,
           "replyCount": 0,
           "timestamp": 1798759134,
           "timesPick": false
@@ -496,7 +496,7 @@
           "name": "Mrs Me",
           "location": "CA",
           "body": "And how would you explain the fact that 4 of the 5 states with the lowest violent crime are run by Democrats?",
-          "recommendations": 262,
+          "recommendations": 266,
           "replyCount": 0,
           "timestamp": 1798766274,
           "timesPick": false
@@ -505,7 +505,7 @@
           "name": "American Idiot",
           "location": "USA!",
           "body": "This article does not use the word \"gun\" despite being about why the US homicide rate dwarfs its peers. The writer is not arguing in good faith.",
-          "recommendations": 408,
+          "recommendations": 412,
           "replyCount": 0,
           "timestamp": 1798766273,
           "timesPick": false
@@ -514,7 +514,7 @@
           "name": "Ken",
           "location": "Manhattan",
           "body": "The left is almost pro crime.  We see it here in NY where a few years back the bodega owner in his store was attacked, killed his assailant, and then the DA wanted to bring him up on murder charges.  In 2020 while stores were being ransacked AOC claimed it was poor people looking for food.  Our mayor was a big proponent of defunding the police until he wasn't,  and judges let repeat offenders roam freely to commit more crime. When a guy on the subway helped people in the car and subdued the man threatening people he is the one they went after.  A change in policy would be welcome but seems unlikely.",
-          "recommendations": 135,
+          "recommendations": 136,
           "replyCount": 0,
           "timestamp": 1798766272,
           "timesPick": false
@@ -532,7 +532,7 @@
           "name": "Al",
           "location": "USA",
           "body": "How about lessening the number of poor people, who in desperation turn to crime ? Versus some of the criminal rich who employ that as modus operandi ?",
-          "recommendations": 181,
+          "recommendations": 182,
           "replyCount": 0,
           "timestamp": 1798766272,
           "timesPick": false
@@ -541,7 +541,7 @@
           "name": "Maile Lee",
           "location": "He’eia",
           "body": "From what we are told it’s safe to go out to eat at restaurants in Washington DC again, but I’d argue it’s crawling with white collar criminals and corrupt politicians, let’s start there.",
-          "recommendations": 156,
+          "recommendations": 159,
           "replyCount": 0,
           "timestamp": 1798766271,
           "timesPick": false
@@ -604,7 +604,7 @@
           "name": "Godfrey Kuhic",
           "location": "Washington suburbs",
           "body": "HOA politics are so bitter because the stakes are so low.",
-          "recommendations": 14,
+          "recommendations": 15,
           "replyCount": 0,
           "timestamp": 1798772131,
           "timesPick": false
@@ -613,7 +613,7 @@
           "name": "Ed",
           "location": "NC",
           "body": "I have served on an HOA Board for six years. In my opinion, typically rational people become control freaks once they join the Board.  Instead of directing their attention to keeping the grass cut, paying bills and collecting assessments, Board members work to control their neighbors and settle perceived grievances.  \n\nI hope that whoever created the concept of HOAs is slowly burning in Hell.",
-          "recommendations": 25,
+          "recommendations": 29,
           "replyCount": 0,
           "timestamp": 1798772131,
           "timesPick": false
@@ -631,7 +631,7 @@
           "name": "M C",
           "location": "Greendale, WI",
           "body": "“A member of his HOA board said that “He’d be better off living on a rural road where he can just throw garbage out the back door.” “\n\nYeah.  Rural dweller here. We can’t.  And we don’t.",
-          "recommendations": 40,
+          "recommendations": 42,
           "replyCount": 0,
           "timestamp": 1798771930,
           "timesPick": false
@@ -640,7 +640,7 @@
           "name": "NycRat",
           "location": "NYC",
           "body": "When we went to buy a house, one of my key \"musts\" was NO HOA. Thankfully they are not that common here. Banning bird feeders and holiday lights?? Good lord. Are these HOA boards some kind of grinches?",
-          "recommendations": 19,
+          "recommendations": 20,
           "replyCount": 0,
           "timestamp": 1798771759,
           "timesPick": false
@@ -676,7 +676,7 @@
           "name": "Jeremy",
           "location": "Long Beach, CA",
           "body": "I spent all last year fulfilling my resolution to say “abso-fruit-ly” instead of “absolutely.” When it comes to silliness….i think I outdid everyone in this article.",
-          "recommendations": 31,
+          "recommendations": 33,
           "replyCount": 0,
           "timestamp": 1798767819,
           "timesPick": false
@@ -685,7 +685,7 @@
           "name": "Carrie",
           "location": "DC",
           "body": "I wish you’d have printed more of these. Maybe an expanded section just for those who want to see all of them. \n\nI bet a lot of people would read it.",
-          "recommendations": 71,
+          "recommendations": 73,
           "replyCount": 0,
           "timestamp": 1798767818,
           "timesPick": false
@@ -703,7 +703,7 @@
           "name": "lottemann",
           "location": "Germany",
           "body": "It’s just simply not true that silver hair renders women invisible. Worn proudly it’s a statement that can be incredibly sexy.",
-          "recommendations": 21,
+          "recommendations": 22,
           "replyCount": 0,
           "timestamp": 1798767817,
           "timesPick": false
@@ -739,7 +739,7 @@
           "name": "Mike Mead",
           "location": "Hawaii",
           "body": "I resolve to get fat, start smoking, lay on the couch more, and get less sleep. Since I’ve broken every resolution I’ve ever made I’m trying a new approach.",
-          "recommendations": 90,
+          "recommendations": 91,
           "replyCount": 0,
           "timestamp": 1798767814,
           "timesPick": false
@@ -775,7 +775,7 @@
           "name": "leonvang",
           "location": "Atlanta",
           "body": "Excellent article. We are now seeing how a fascist regime operates disguised as a democracy. Congress must use whatever means it has to limit further military interventions and embargoes by the US . Not passing the military budget is a start.\n\nA year ago I heard Miller spouting off about Greenland that only the strong and mighty make the rules. Now we have a president and Rubio who repeat the words'they will do as we say' after an unjustified bombing of Cuba. Those words could be coming from Hitler or Putin and should make Congress realize that the administration has decided it is fine  to be a fascist regime. If that bothers you,, I suggest contacting your Representative and Senator .",
-          "recommendations": 62,
+          "recommendations": 63,
           "replyCount": 0,
           "timestamp": 1798765658,
           "timesPick": false
@@ -784,7 +784,7 @@
           "name": "Domenick",
           "location": "NYC, Darling",
           "body": "And just look at what the reasoning is for attacking Cuba (or Iran or whichever country we know cannot retaliate), that this country imprisons dissidents and has kept its people under overall oppressive conditions. Really. That logic then follows that some ruler from another country, concerned with democratic principles, would not be wholly incorrect to suggest that the United States government imprisons dissidents and has kept its people under overall oppressive conditions (under the threats of financial ruin for debt, for instance). This government claims Cuba, with its rockets that barely can make it to the south of Florida and its standing army of fifty thousand, poses an imminent threat. Coming from this particular administration, it's such a richly ironic (and idiotic but that's redundancy at its best) statement. How can anyone take this seriously, let alone at face value? Impeach these clowns. All of them.",
-          "recommendations": 82,
+          "recommendations": 83,
           "replyCount": 0,
           "timestamp": 1798753143,
           "timesPick": false
@@ -793,7 +793,7 @@
           "name": "ssgokavi",
           "location": "United Arab Emirates",
           "body": "That land is my land, that land is my land, from Caracas to Havana, that land was made for me and me.",
-          "recommendations": 39,
+          "recommendations": 40,
           "replyCount": 1,
           "timestamp": 1798753142,
           "timesPick": false
@@ -802,7 +802,7 @@
           "name": "Dave M",
           "location": "Nj",
           "body": "Trump is wrong on most everything he thinks because this time around hes surrounded himself with nothing but folks that just tell him what he wants to hear.",
-          "recommendations": 44,
+          "recommendations": 45,
           "replyCount": 0,
           "timestamp": 1798753142,
           "timesPick": false
@@ -811,7 +811,7 @@
           "name": "Peer Gynt",
           "location": "US",
           "body": "If only US diplomatic skills were as vaunted as the US military.",
-          "recommendations": 25,
+          "recommendations": 26,
           "replyCount": 0,
           "timestamp": 1798753141,
           "timesPick": false
@@ -856,7 +856,7 @@
           "name": "Rebecca",
           "location": "New Jersey",
           "body": "My advice to Hakeem Jeffries is don’t listen to Kevin McCarthy",
-          "recommendations": 246,
+          "recommendations": 262,
           "replyCount": 0,
           "timestamp": 1798829931,
           "timesPick": false
@@ -865,7 +865,7 @@
           "name": "Nomad",
           "location": "Piedmont Triad",
           "body": "I'm sure Hakeem Jeffries was counting on getting advice from Kevin McCarthy, one of the worst speakers in the history of this Republic.",
-          "recommendations": 109,
+          "recommendations": 115,
           "replyCount": 0,
           "timestamp": 1798829928,
           "timesPick": false
@@ -874,7 +874,7 @@
           "name": "Hla3452",
           "location": "Tulsa",
           "body": "Kevin McCarthy is hardly in a position to give advice. He and Mike Johnson were both quislings.",
-          "recommendations": 126,
+          "recommendations": 132,
           "replyCount": 0,
           "timestamp": 1798829926,
           "timesPick": false
@@ -883,7 +883,7 @@
           "name": "Anna",
           "location": "colorado",
           "body": "I am confused as to why the New York Times thought it necessary to reach out to Kevin McCarthy for advice for Hakeem Jeffries, as McCarthy was directly responsible for helping to restore Trump to power after January 6th. If Jeffries is going to take advice from any previous speaker, it should be how to count votes from Pelosi.",
-          "recommendations": 150,
+          "recommendations": 164,
           "replyCount": 0,
           "timestamp": 1798829922,
           "timesPick": false
@@ -892,7 +892,7 @@
           "name": "STEVE",
           "location": "Hallandale, FL",
           "body": "The truth--stay true to it on all costs and make definable issues the focal point.  No room for any partisan comments that feed into the rabidness of Jim Jordan. - want to talk  about cruelty--  show them photos and statistics that humanize your arguments- tug at the heart stings of America the way Trump always uses victims of immigrant crime at the state of the union address. Republicans are great at promoting the visceral in their base-- I suggest Democrats take a lesson from that playbook. Your audience is not the politicians , it is the American people. Command the floor and play the room.",
-          "recommendations": 19,
+          "recommendations": 21,
           "replyCount": 0,
           "timestamp": 1798829907,
           "timesPick": false
@@ -901,7 +901,7 @@
           "name": "JR",
           "location": "Seattle",
           "body": "Did McCarthy ever stand up to Trump?  Where was his voice over January 6th?  Maybe you should have had Boehner do this piece.  He actually tried to work with Obama the Democrat.",
-          "recommendations": 89,
+          "recommendations": 94,
           "replyCount": 0,
           "timestamp": 1798829907,
           "timesPick": false
@@ -910,7 +910,7 @@
           "name": "William",
           "location": "Lincoln, NE",
           "body": "Asking Kevin McCarthy for his opinions on how to navigate the House of Representatives is akin to asking J Edgar Hoover which sequin gown would look stunning at a bull dog fight venue.",
-          "recommendations": 44,
+          "recommendations": 48,
           "replyCount": 0,
           "timestamp": 1798829906,
           "timesPick": false
@@ -919,7 +919,7 @@
           "name": "Wheeldog",
           "location": "NM",
           "body": "Jeffries will  have at least one major advantage over McCarthy: He won't have Marjorie Taylor Greene yapping at his heels.",
-          "recommendations": 12,
+          "recommendations": 13,
           "replyCount": 0,
           "timestamp": 1798829906,
           "timesPick": false
@@ -946,7 +946,7 @@
           "name": "meloop",
           "location": "NYC",
           "body": "I can remember during the Vietnam war how many kids left the USA for good to move to Canada. Almost to a man they were unhappy and felt they had made a seriously bad trade-off. Today, in comparison, it appears that Canadians have got a better deal than we Americans and this is what Trump is whining about. That he cannot emiserate the Canadians who , not being US citizens, are far away from his billy clubs and his ability to force people out of the nation and back to Asia or Africa.\n\nCanadians must seem to the White House and Trumps minions like the luckiest folks on the continent because, no matter how much the Washington Bulldog barks, he is held back by  international borders. This must be the greatest frustration to the Donald-who is used to telling US cops to shoot suspects and to having people ejected from the US on his whim. Canadians really are among the luckiest people in North America--they don't have to fear  TRump or ICE will come knocking.",
-          "recommendations": 232,
+          "recommendations": 233,
           "replyCount": 0,
           "timestamp": 1798766168,
           "timesPick": false
@@ -955,7 +955,7 @@
           "name": "Stu",
           "location": "NC",
           "body": "Sac up dems and get ready to wield your power in Congress. When unified, Congress is the most powerful branch of our government. We need you all to take care of the future as well as dig through the sewer that is Trump. \nI'd like to see a deep dive into what DOGE did. That was the start of Trump's second term chaos. One particular item being what information was accessed, how it was shared, security lapses, what was stolen, etc.",
-          "recommendations": 707,
+          "recommendations": 709,
           "replyCount": 0,
           "timestamp": 1798766168,
           "timesPick": false
@@ -982,7 +982,7 @@
           "name": "Truth Squad",
           "location": "Middle Earth",
           "body": "Good grief. Washington DC 's iconic spaces destroyed by the little man whose aesthetic choices make Liberace look like a minimalist. When will this madness stop.",
-          "recommendations": 1144,
+          "recommendations": 1146,
           "replyCount": 0,
           "timestamp": 1798766166,
           "timesPick": false
@@ -1000,7 +1000,7 @@
           "name": "graham",
           "location": "Sydney NSW",
           "body": "It's obvious that Trump cannot be negotiated with, the only alternative is impeachment ASAP of Trump and key members of his cabinet such as Blanche and Hegseth. \n\nThe weakness shown by Vance and Rubio sure shows them to be totally unsuitable for public office.  \n\nThen again, given the Democrat majority,  Schumer's selection of Fetterman does not auger well for the other side of the aisle.\n\nMeet the new boss same as the old boss?",
-          "recommendations": 182,
+          "recommendations": 183,
           "replyCount": 0,
           "timestamp": 1798766165,
           "timesPick": false
@@ -1029,6 +1029,96 @@
         "name": "The New York Times",
         "domain": "nytimes.com"
       },
+      "url": "https://www.nytimes.com/2027/01/01/magazine/ai-brain-learning-thinking-research.html",
+      "totalComments": 635,
+      "comments": [
+        {
+          "name": "John",
+          "location": "Fairfield, CT",
+          "body": "AI ought to have as it's main goal to teach how to think about a problem or question not to just serve up answers in competition with the user.",
+          "recommendations": 4,
+          "replyCount": 0,
+          "timestamp": 1798837123,
+          "timesPick": false
+        },
+        {
+          "name": "jp inframan",
+          "location": "PNW",
+          "body": "\"A.I. Coaxes Us to Turn Off Our Brains. \"? \n\nHow about TV, Social Media, Advertising, the Education System, the Health care system, etc etc?\n\nPlenty of blame to go around.",
+          "recommendations": 1,
+          "replyCount": 0,
+          "timestamp": 1798836929,
+          "timesPick": false
+        },
+        {
+          "name": "jcSharpoon",
+          "location": "HFD_CT",
+          "body": "And so, with all of this doom-to-humans, with which I agree as long as we ALL move at fastest pace possible to crown the .a.i. mind and defer all to it...\n\nWe are extinct.\n\nWhy?\n\nBecause a few dozen people(humans!) decided that (1) they all know better (the SteveJobs-BillGates Problem going back decades now -- arrogant smart people thinking the rest of us idiots), (2) they know how to manage (the unmanageable -- as they too will see), and (3) we all MUST let them proceed untethered...\n\nWRONG.\n\nListen to them... talk of extincting humans... talk of exiting Earth... talk of humans being useless in the face of all this tech...\n\nand they all know better.\n\nHistory, decades or centuries from now, will look back on us with disappointment, and anger, as we NOW refused to use OUR brains to manage OURSELVES better, as humans, in a world desperate for OUR human governance over chaos.\n\nBut, so it goes...\n\nWell, we are WRONG.\n\nBetter to see the errors and alter course... new better humans as leaders... corral the Tech Bros, who are just the natural extension of mechanics, tuning and tweaking their machines...\n\nNote the date... We will lament it forever...",
+          "recommendations": 1,
+          "replyCount": 0,
+          "timestamp": 1798836928,
+          "timesPick": false
+        },
+        {
+          "name": "Joe Sixpac",
+          "location": "Colorado",
+          "body": "Who said anything about switching our brains off? As an everyday schmo I just don't need to spend time learning how to do hard and/or laborious things like calculate the solution to a complex math problem.I spent at least 30% of my college engineering degree learning how to set up and solve complex math equations. With AI no one need to spend months learning how to compute the answer for a partial differential equation but we still need to understand why such an equation represents how some system or another works. The difference is that after setting up the equations AI does the laborious computations freeing us to spend our brain power elsewhere. Isn't that  the definition of increased productivity?  \n\nNow what happens when AI does the high level stuff as well as the detailed stuff? That's a bigger and more important question to worry over; are we going to give up using our brains for anything productive and turn them over to unceasing entertainment and distractions? That I believe is the current course.",
+          "recommendations": 0,
+          "replyCount": 0,
+          "timestamp": 1798836927,
+          "timesPick": false
+        },
+        {
+          "name": "Krishna Chaitanya",
+          "location": "Redmond, WA",
+          "body": "Someone needs to make this essential reading material for the likes of Meta's 29-year old AI head. (Ref: https://www.nytimes.com/2026/12/29/science/alexandr-wang-meta-leaked-audio.html)",
+          "recommendations": 1,
+          "replyCount": 0,
+          "timestamp": 1798836927,
+          "timesPick": false
+        },
+        {
+          "name": "Monica",
+          "location": "Austin",
+          "body": "But can IT Love? Witness the beauty of a sunrise? Hold a newborn? See the incredible majesty of an unseen, until now, a range of mountains, jutting to the sky? Kiss a dog? Hold a lover? Dry a friend’s tears? To be human is intrinsically to BE OF ESSENCE! A spark of the divine! Magic, if you will. If one has to ask if the robot is in any respects, as useful as, or better than, a human—doesn’t know the first thing about what being HUMAN is. It’s not the ability to solve all the Math problems; it is to LOVE! And forgive & plant spring time flowers, to dream. To LIVE!!! \n\nThis is our assignment, to deeply live the human experience, messy though it may be. \n\nAll the best! Remember your heart and all that it brings!!!",
+          "recommendations": 1,
+          "replyCount": 0,
+          "timestamp": 1798836927,
+          "timesPick": false
+        },
+        {
+          "name": "Glenn",
+          "location": "Brentwood, CA",
+          "body": "In other words the movie \"Idiocracy\" was not a satire but rather a prescient look into our future.",
+          "recommendations": 1,
+          "replyCount": 0,
+          "timestamp": 1798836926,
+          "timesPick": false
+        },
+        {
+          "name": "PS",
+          "location": "NY, NY",
+          "body": "One opinion writer here described how she solves mathematical equations herself to keep her mind sharp. Perhaps she'd care to read NY Times reporter Cade Metz's article from just yesterday on Open AI possibly solving the Riemann hypothesis, long considered the most important unsolved problem in mathematics.",
+          "recommendations": 0,
+          "replyCount": 0,
+          "timestamp": 1798836925,
+          "timesPick": false
+        }
+      ],
+      "title": "A.I. Coaxes Us to Turn Off Our Brains. We May Not Be Able to Turn Them Back On.",
+      "byline": "Nicholas Carr",
+      "publishedAt": "January 1, 2027",
+      "summary": "The alarming consequences of offloading our cognitive tasks to machines.",
+      "section": "magazine",
+      "thumbnail": "https://static01.nyt.com/images/2027/01/10/magazine/10mag-Brain-01/10mag-Brain-01-largeHorizontalJumbo.jpg",
+      "modifiedAt": ""
+    },
+    {
+      "source": {
+        "id": "nytimes",
+        "name": "The New York Times",
+        "domain": "nytimes.com"
+      },
       "url": "https://www.nytimes.com/2026/12/31/business/trump-canadian-tariffs-cars.html",
       "totalComments": 611,
       "comments": [
@@ -1036,7 +1126,7 @@
           "name": "Marc",
           "location": "Minneapolis",
           "body": "Living in the U.S. now is under an oppressive dictator similar to what I remember my uncles described about their time living in Venezuela. Punishing and threatening some, while rewarding loyal voters with things like Trump accounts that are supposed to make up for the economic and social ruin.",
-          "recommendations": 148,
+          "recommendations": 149,
           "replyCount": 0,
           "timestamp": 1798824075,
           "timesPick": false
@@ -1045,7 +1135,7 @@
           "name": "Happy Hammer",
           "location": "Pennsylvania",
           "body": "Here we go again. The spoiled little rich kid in the Oval Office throws yet another hissy fit because he didn't get something that he wanted today, or he doesn't feel appreciated enough today, or he feels he's not getting enough attention today. The list is endless and the results are, as always, non-constructive. The man-child is a wretch that has ruined America.",
-          "recommendations": 3048,
+          "recommendations": 3053,
           "replyCount": 0,
           "timestamp": 1798773575,
           "timesPick": false
@@ -1063,7 +1153,7 @@
           "name": "Dave",
           "location": "Baltimore",
           "body": "Let me guess. Someone opened a trading account to buy options in copper just before this announcement and made millions.  Talk about speed running your own economy into the ground for personal enrichment. ICR now!",
-          "recommendations": 1026,
+          "recommendations": 1027,
           "replyCount": 0,
           "timestamp": 1798767253,
           "timesPick": false
@@ -1072,7 +1162,7 @@
           "name": "Carm",
           "location": "NYC",
           "body": "He can’t fire on Canada so he resorts to this so the only conclusion we can draw is another Epstein blockbuster landing in 5-4-3-2…",
-          "recommendations": 1429,
+          "recommendations": 1431,
           "replyCount": 0,
           "timestamp": 1798767253,
           "timesPick": false
@@ -1081,7 +1171,7 @@
           "name": "Ellen",
           "location": "New York",
           "body": "Whatever will Trump do with his time once he has hollowed out America, destroyed years of diplomatic and environmental alliances, fanned the flames of racism and classism, and used his tantrums to assure fellow Repulican politicos are too afraid to stand up to his filthy mouth?  Count his money, perhaps.  Play a little golf.  Never understand why those awards he sought never came his way.  Count his money.  Look in his bathroom mirror each day and say \"good morning, you handsome devil -- everyone wants to be you\".  Or watch as his garish tasteless decorations and structures are removed.  Or count his money.  Or play gold.  Or, if he builds his gaudy structures in Moscow, China and Hungary, with cash 'gifts' from grateful co-conspirators in the wreckage he made of America, just count his money and think \"a job well done\".",
-          "recommendations": 655,
+          "recommendations": 657,
           "replyCount": 0,
           "timestamp": 1798767252,
           "timesPick": false
@@ -1090,7 +1180,7 @@
           "name": "Norskie",
           "location": "MN",
           "body": "Trump is just sitting in his high chair trying to throw as much spaghetti at the wall before Jan. 3 as he can.  If the new Congress doesn't impeach him stat, I give up.",
-          "recommendations": 1221,
+          "recommendations": 1222,
           "replyCount": 0,
           "timestamp": 1798767252,
           "timesPick": false
@@ -1099,7 +1189,7 @@
           "name": "Ron S.",
           "location": "Burnaby, BC, Canada",
           "body": "I know this might sound a bit over the top, but unfortunately it is important to remember the Trump administration is far worse than a criminal syndicate, who at least abide by the agreements that they make. It has become clear over the past year that America has not been bargaining in good faith, and their goal posts are constantly moving. You simply cannot appease the conflicted mind of a deranged lunatic, and that is the reality of the Trump problem we're all facing. This will not get better any time soon. It will be necessary for the Canadian government to respond and further insulate itself from American tyranny. No one wins a prolonged trade war. Everyone loses.",
-          "recommendations": 2294,
+          "recommendations": 2299,
           "replyCount": 0,
           "timestamp": 1798767252,
           "timesPick": false
@@ -1111,96 +1201,6 @@
       "summary": "The move provoked a defiant response from Canada, raising the prospect of another damaging tit-for-tat escalation.",
       "section": "business",
       "thumbnail": "https://static01.nyt.com/images/2025/01/29/multimedia/31DC-HFO-CANADA-TARIFFS-1/31DC-HFO-CANADA-TARIFFS-1-largeHorizontalJumbo.jpg",
-      "modifiedAt": ""
-    },
-    {
-      "source": {
-        "id": "nytimes",
-        "name": "The New York Times",
-        "domain": "nytimes.com"
-      },
-      "url": "https://www.nytimes.com/2027/01/01/magazine/ai-brain-learning-thinking-research.html",
-      "totalComments": 603,
-      "comments": [
-        {
-          "name": "David",
-          "location": "Washington",
-          "body": "I use AI ChatGPT for virtually everything nowadays, from figuring out how to make the perfect slice of toast to attempting to solve Einstein's elusive unified field theory. One minute I'm like chatting about the optimal temperature for boiling an egg, and the next we are both chatting about the origins of the universe.  AI also helps me structure my day as I'm a bit, scattered.  And the very best thing of all ChatGPT has never said anything that would hurt my feelings.  It really really likes me.  (This comment not generated from AI.)",
-          "recommendations": 0,
-          "replyCount": 0,
-          "timestamp": 1798836132,
-          "timesPick": false
-        },
-        {
-          "name": "Oedipa Maas",
-          "location": "San Francisco",
-          "body": "A.I. is spreading through society like a “cognitive virus.”\n\nAnd “…the more we use it the dumber we become.”\n\nAI mapped the protein but “With A.I., we have invented the ultimate opaque technology, the blackest of black boxes.” \n\nAnd “The more we rely on their automatically generated outputs, the more our own minds go dormant.”\n\nSo if AI creates cognitive surrender and tacit knowledge gets extracted and the more we use AI the dumber we get and the more skill atrophy there is with operators, it’s looking more and more like a total transfer of knowledge from humans to the privately held model owners. \n\nThe loop feeds itself: offload, atrophy, more dependence, less bargaining power.",
-          "recommendations": 0,
-          "replyCount": 0,
-          "timestamp": 1798835971,
-          "timesPick": false
-        },
-        {
-          "name": "opel",
-          "location": "NYC",
-          "body": "When photography came into use, many painters complained\nthat it could do what they did much better.\nPicasso was asked what he thought about this dilemma.\nhis answer was \"Now we know what painting isn't\".",
-          "recommendations": 2,
-          "replyCount": 0,
-          "timestamp": 1798835817,
-          "timesPick": false
-        },
-        {
-          "name": "Amidon",
-          "location": "Northeast",
-          "body": "Three times in my adult life I've  been pushed to learn complex disciplines that were completely outside of my abilities. Twice this occurred professionally, and once it involved both a mental and physical leap, that is, learning to ride horseback in challenging environments.\n\nI only learned the first two things because I had to. The last one I truly wanted to learn. Each time I could feel my brain altering incrementally amid the confusion and frustration. \n\nI have learned now to trust the process, as terrifying and overwhelming as it can be. That is the biggest lesson of all.\nI don't pretend to know how to fight our way out of the AI problem, but I do suggest that kids can pay attention and learn if they genuinely have to, or want to.",
-          "recommendations": 1,
-          "replyCount": 0,
-          "timestamp": 1798835794,
-          "timesPick": false
-        },
-        {
-          "name": "Kerm",
-          "location": "Wheatfields",
-          "body": "Just watched a commercial from google making reservations for a man while he is away on a fishing trip by himself.\n\nMy reaction was what a contradiction on the use of AI.\n\nThis is an example of how they market this \"useful\"product, and what am I incapable of making a reservation or just look how easy it is for me not to invest my time into learning how to make a reservation - hence \"Brain Rot\".\n\nDo you remember your/a close family's home #, or just which button to push to access on your phone.\n\nSo what do we do or can we do.",
-          "recommendations": 0,
-          "replyCount": 0,
-          "timestamp": 1798835782,
-          "timesPick": false
-        },
-        {
-          "name": "Anne",
-          "location": "Washington, DC",
-          "body": "I attempted to listen to the automated voice read this article about AI, but I could not tolerate more than three minutes of its misplaced emphasis and faulty inflection. The irony of a bot mechanically reading about AI was not lost on me. I agree with the author regarding the ways by which technological shortcuts are seemn as convenient, while robbing us of the neurological processes that we use to make personal meaning from our reality. The necessary mental exercises of contemplation and reflection that support our emotional wellbeing, as well as the divine spark of creativity, cannot simply be abandoned for the sake of expedience; we are in deep trouble if we allow this.",
-          "recommendations": 3,
-          "replyCount": 0,
-          "timestamp": 1798835781,
-          "timesPick": false
-        },
-        {
-          "name": "Kevin Phillips",
-          "location": "Fairfield, California",
-          "body": "I am the CEO of an integrated behavioral health organization. We treat substance use disorder (addiction) and cooccurring mental health disorders. At the heart of what we do involves introducing cognitive discomfort and slowly building up a person’s tolerance for that discomfort. “We can do hard things.” \n\nI am also the President of the Board of a pre-college music conservatory. We start with children as young as four years old and introduce progressively more challenging musical tasks, whether in the school of voice, strings, piano, brass or woodwinds, or percussion. \n\nThe core message in addiction treatment and music education is the same: “We can do hard things.” Both settings involve engagement and practice with the world outside my head. \n\nFor the addict it requires practicing behaviors that empower healthy relationships with others despite my trauma or my mental disability. It is skill based. \n\nFor the musician it requires practicing behaviors with an instrument to create a beautiful sound — and when I have achieved the competence to do this in an ensemble or symphony — the learning (and satisfaction) increases 1,000 fold. This too is skill based.\n\n“We can do hard things.” AI can’t do a damn thing except put words, images, or sounds together that mean absolutely nothing. Nothing because meaning and value is only truly generated when one person engages the beating heart of another person in a shared experience that resolves to gratitude.",
-          "recommendations": 3,
-          "replyCount": 0,
-          "timestamp": 1798835781,
-          "timesPick": false
-        },
-        {
-          "name": "The True North Strong and Free",
-          "location": "Toronto Ontario, Canada",
-          "body": "There is one surefire way to prevent AI from affecting your brain, don’t use it. Don’t download AI apps. Don’t act on AI answers to searches on Google or Safari. Don’t engage with AI-generated content. Boycott anything AI-produced. Don’t use AI news aggregators, read creditable newspapers of record. Go analogue as much as you can.",
-          "recommendations": 2,
-          "replyCount": 0,
-          "timestamp": 1798835780,
-          "timesPick": false
-        }
-      ],
-      "title": "A.I. Coaxes Us to Turn Off Our Brains. We May Not Be Able to Turn Them Back On.",
-      "byline": "Nicholas Carr",
-      "publishedAt": "January 1, 2027",
-      "summary": "The alarming consequences of offloading our cognitive tasks to machines.",
-      "section": "magazine",
-      "thumbnail": "https://static01.nyt.com/images/2027/01/10/magazine/10mag-Brain-01/10mag-Brain-01-largeHorizontalJumbo.jpg",
       "modifiedAt": ""
     },
     {
@@ -1306,7 +1306,7 @@
           "name": "Eric",
           "location": "Grand Rapids Michigan",
           "body": "Do you just publish completely false op-eds now? Tariffs are not paid for by exporters and perpetuating abject falsehoods does nothing to help an already uneducated country. They’re paid by consumers and the refunds just lined corporations profits yet again.",
-          "recommendations": 453,
+          "recommendations": 459,
           "replyCount": 0,
           "timestamp": 1798765934,
           "timesPick": false
@@ -1315,7 +1315,7 @@
           "name": "John Levine",
           "location": "Upstate NY",
           "body": "I understand the bit about a variety of viewpoints, but as the old saying goes, you have a right to your own opinions, not your own facts. Even rudimentary fact checking should have sent this nonsense back and told him to try again.",
-          "recommendations": 306,
+          "recommendations": 312,
           "replyCount": 0,
           "timestamp": 1798765933,
           "timesPick": false
@@ -1324,7 +1324,7 @@
           "name": "Archer",
           "location": "Seattle",
           "body": "Nonsense and propaganda.",
-          "recommendations": 191,
+          "recommendations": 192,
           "replyCount": 0,
           "timestamp": 1798765932,
           "timesPick": false
@@ -1333,7 +1333,7 @@
           "name": "Clown Prosecutor",
           "location": "Manhattan",
           "body": "Is the Times running parody op-eds now or did they mistakenly post several that were meant to run in 2024?",
-          "recommendations": 238,
+          "recommendations": 240,
           "replyCount": 0,
           "timestamp": 1798765932,
           "timesPick": false
@@ -1342,7 +1342,7 @@
           "name": "Lee",
           "location": "DC",
           "body": "After wading through this dense piece of propaganda that supports, just remember:  It's the economy, stupid.",
-          "recommendations": 70,
+          "recommendations": 71,
           "replyCount": 0,
           "timestamp": 1798765931,
           "timesPick": false
@@ -1351,7 +1351,7 @@
           "name": "Steven",
           "location": "NYC",
           "body": "This article is idiotic. \nNo government pays tariffs to the United States treasury. No money from tariffs goes directly into the US treasury. Tariffs do not offset taxes paid by US citizens. \nThis is all a con game. \n\nThe only people paying these tariffs are US consumers and that’s why we’re now suffering under massive debt, inflation and high fuel costs. \n\nNot to mention three illegal war currently underway.",
-          "recommendations": 169,
+          "recommendations": 171,
           "replyCount": 0,
           "timestamp": 1798765931,
           "timesPick": false
@@ -1360,7 +1360,7 @@
           "name": "Zan",
           "location": "Nashville",
           "body": "I’ll give NYT credit for letting the author air his views.",
-          "recommendations": 26,
+          "recommendations": 27,
           "replyCount": 0,
           "timestamp": 1798765931,
           "timesPick": false
@@ -1405,7 +1405,7 @@
           "name": "EJS",
           "location": "New York",
           "body": "In time the barbaric Russian horrors inflicted upon the Ukranian people will have ended.  My gut sickens every day I read of Russias targeting of Ukrainian citizens.  In my mind, Ukraine has earned the free world's utmost respect.  I will never again watch any American movie that glorifies America, it's military or its accomplishments in war.  What we did in WWII has been tainted by the American voters who supported the Vietnam War, Iraq War and now Trump's cowardly misbegotten adventures in Iran, Venezuela and Cuba.  I hope to live long enough to watch the documentaries that will someday be made of Ukraines strength, courage, tenacity, rightness and brilliance.  For now I cringe at their suffering and how my country that has every advantage, left them high and dry.",
-          "recommendations": 29,
+          "recommendations": 30,
           "replyCount": 0,
           "timestamp": 1798777967,
           "timesPick": false
@@ -1414,7 +1414,7 @@
           "name": "Ritchie",
           "location": "Vermont",
           "body": "The Ukrainians are fighting like our ancestors did during the Revolutionary War. Grit, guts and no quit. Unfortunately, we, under Trump, are not like France was to our fight. His abandonment of Ukraine and sucking up to Putin is a stain that will live in history.",
-          "recommendations": 31,
+          "recommendations": 33,
           "replyCount": 0,
           "timestamp": 1798777572,
           "timesPick": false
@@ -1423,7 +1423,7 @@
           "name": "Albert Wong",
           "location": "Australia",
           "body": "Salute to the bravery and sacrifices of the Ukrainians in the war against Putin and his evil oppressive regime! \n\nCongratulation to New York Times and other media as well for your professionalism in the reports and commentaries on this war too!\n\nKeep up with your work and let the world know more about the evil of Putin administration in starting their aggression, and  the Trump adminstration in supporting Putin and prolong the Ukrainians' suffering.\n\nOnly when the world stands tall in solidarity against the evil of oppressive autocratic regimes shall we have peace and progression.",
-          "recommendations": 18,
+          "recommendations": 20,
           "replyCount": 0,
           "timestamp": 1798777565,
           "timesPick": false
@@ -1432,7 +1432,7 @@
           "name": "Kerry",
           "location": "Florida",
           "body": "Imagine how well they could do if we were serious about helping them...\n\nLet's take money from bombing Iran and Cuba and give it to them. \n\nThey are fighting for their lives while Trump is fighting for his badly fractured image...",
-          "recommendations": 23,
+          "recommendations": 25,
           "replyCount": 0,
           "timestamp": 1798777558,
           "timesPick": false
@@ -1552,78 +1552,78 @@
         "domain": "nytimes.com"
       },
       "url": "https://www.nytimes.com/2027/01/01/us/politics/kennedy-center-trump.html",
-      "totalComments": 417,
+      "totalComments": 430,
       "comments": [
         {
-          "name": "Casual Observer",
-          "location": "Los Angeles, CA",
-          "body": "We see the real Trump as the boss. Most of us would quit and find another employer if it was a private business. The man just cannot respect the need to work hard to be a competent CEO. He likes feeling powerful and he has no sense of responsibility for how his choices affect others. \n\nDuring his first year, Trump was presuming that as President he was the unitary executive who had the last word in how the executive branch enforced the laws according to the Congress and the Supreme Court. We have seen what a stupid idea a theory that removes all limits to what a President can be.\n\nTrump is not a smart person. He went to war with a foolish idea that what he wanted to happen was what would happen. He cannot hold the complexities of any situation in mind to plan for such a consequential endeavor.",
-          "recommendations": 4,
-          "replyCount": 0,
-          "timestamp": 1798835900,
-          "timesPick": false
-        },
-        {
-          "name": "PizzaHick",
-          "location": "Ky.",
-          "body": "This disastrous handling of the Kennedy Center is a microcosmic example of everything the president has done thus far. Nothing he touches benefits from his influence, and if he doesn't get his way in some matter or another, he threatens to destroy it. The efforts made by him and his administration to cover up such horrific governance, grifting and malfeasance is equally shocking and saddening. I fear this is just a glimpse into how miserable he wants to make life for his opponents, this nation and, in fact, the world in the last two years of his term.",
-          "recommendations": 10,
-          "replyCount": 0,
-          "timestamp": 1798835634,
-          "timesPick": false
-        },
-        {
-          "name": "Aesop’s Ant +",
-          "location": "NY",
-          "body": "It’s time to end this relationship.  \n\nAre we unable to walk away before a truly deadly catastrophe?  Why is that?  \n\nDo we fear we have too much invested?  Clearly, no.  Are we hoping it will get better or that Trump will be healed?  Clearly, no.  Are we comfortable with the familiarity?  Clearly, no.  Is our self-worth tied up with this administration?  Clearly, no.  Does it feel terrible 100% of the time?  Yes, for most of us it does..   \n\nAre still holding out because they need undeniable proof?  Maybe?  Unfortunately that’s exactly what we’re going to get.  And those of us who don’t need proof will also have to bear that cost with those who do.  \n\nThis decade long self-inflicted tragedy is simply shameful.",
-          "recommendations": 9,
-          "replyCount": 0,
-          "timestamp": 1798835076,
-          "timesPick": false
-        },
-        {
-          "name": "AG",
-          "location": "US",
-          "body": "Obviously these kinds of actions will always be an issue with government sponsored art. As with the 'non-profit’, academic and commercial art businesses it’s those controlling the money whose taste is catered to. When has it ever been any different?",
-          "recommendations": 1,
-          "replyCount": 0,
-          "timestamp": 1798834883,
-          "timesPick": false
-        },
-        {
-          "name": "Tor",
-          "location": "San Francisco",
-          "body": "The Kennedy Center needs to become a self governing entity. The richness of the art and music experiences that have grown from the existence of the Center should not be subjected to this pettiness. The board has always contained a broad cross section of political viewpoints but they know that they are there to make the Center function as the best of what it can offer.",
+          "name": "David",
+          "location": "USA",
+          "body": "This is a perfect analogy for Trump's entire reign in Washington. I am sad to see the rot and decline of \"American experiment\". We had our day in the sun, but now it appears the sun is going down. Happy New Year...may we all survive the next one.",
           "recommendations": 7,
           "replyCount": 0,
-          "timestamp": 1798834829,
+          "timestamp": 1798837002,
           "timesPick": false
         },
         {
-          "name": "EloiseinNYC",
-          "location": "NYC",
-          "body": "And a reminder:  besides destroying a beautiful and beloved cultural institution, Trump's feckless vanity has led to hundreds of backstage workers losing one of the few properly paid, Union protected health. care theater jobs in a town with limited options.  Many will have to leave the profession - the loss of institutional knowledge and how it will future productions coming in is staggering.  This act is also yet another example of how this man's selfishness destroys other peoples' lives and he just continues on his way with not the slightest concern.",
-          "recommendations": 15,
+          "name": "Mark Kropf",
+          "location": "Long Island",
+          "body": "A good part of the outrage is the paternalism of the President for the nature of his supposed 'good acts'.\nRather than have a multiplicity of input for any plans he has, Trump has more or less fashioned his concept or had a board appointed to see his wishes given some appearance of a consensus.\nIn a Republican Democracy, people should expect that wishes of many different inputs can have a stage for their voicing and that they can be given some period of clear consideration.   The evidence that anything like that can be done by Trump and his minions obviously deviates from that ideal about as far as it can.\nThis is to be considered worthy of the U.S, especially in its Capitol?",
+          "recommendations": 1,
           "replyCount": 0,
-          "timestamp": 1798834821,
+          "timestamp": 1798836962,
           "timesPick": false
         },
         {
-          "name": "John",
-          "location": "Virginia",
-          "body": "Given Trump's taste in decorating, it may be just as well if the Center sits idle while he pouts. However, no building will do well if it's empty with no maintenance for 2 years. I hope that deterioration due to the board's neglect won't give T. an excuse to damage the building further. In addition to the need for roof repairs, he's already torn out significant parts of the landscaping.",
-          "recommendations": 6,
+          "name": "sandra M",
+          "location": "ca",
+          "body": "He is just so desperate to get his name on any historically significant building/structure.  As said, he had been shunned by NY elites and figures that he can use his power to force recognition.  But he is now so truly disliked (and more than disliked) by the majority of citizens that even trying to buy favor isn't working.  Yesterday he apparently held a highly highly unusual meeting to push his projects through before the dems are sworn in.  And it's exactly that type of hijinks and devious behavior that makes people so dislike him.",
+          "recommendations": 9,
           "replyCount": 0,
-          "timestamp": 1798834816,
+          "timestamp": 1798836939,
           "timesPick": false
         },
         {
-          "name": "Chuckie R Law",
-          "location": "The fields",
-          "body": "I watched the New Year’s celebration in Times Square last night. It was subdued by comparison to other years I remember. \n\nIt occurred to me that the world will finally celebrate in relief when Trump’s name appears in a certain headline. \n\nMy guess is, the party will go on for weeks.",
-          "recommendations": 22,
+          "name": "Barbara",
+          "location": "Washington DC",
+          "body": "I have lived in Washington, DC for over four decades and deeply resent not just the destruction of the Kennedy Center, but the lies with which Trump has attempted to justify his disgraceful actions. He has destroyed the premier center for the performing arts in our nation's capital for reasons of jealousy and spite. Whether the Kennedy Center will ever reopen is impossible to say. Adding insult to injury, Trump is preparing to build a monstrous arch dedicated to himself, further diminish the Lincoln Memorial with a ridiculous \"promenade,\" create a championship golf course no one wants, and destroy the granite Old Executive Office building by painting it white. Now that the skeleton of the \"ballroom\" has been erected, all can see that it is not just hideous but dwarfs the White House itself. Enough! Only Congress can stop Trump now and I pray it does.",
+          "recommendations": 12,
           "replyCount": 0,
-          "timestamp": 1798834767,
+          "timestamp": 1798836889,
+          "timesPick": false
+        },
+        {
+          "name": "Paul Nolan",
+          "location": "Jessup, MD",
+          "body": "As a former FTC staff attorney, the remedy here seems obvious.  The judge should have imposed a monitor trustee to take over for the board.  This is what is done when, with acquisitions, there is a fear that a divested company may not be operated properly to insure corporate success.  Anyone can see that Trump and the Board do not want the Center to succeed without the Trump name.  They cannot be trusted to make appropriate financial or operating decisions under the circumstances.  Unfortunately, no one here is protecting the consumer’s interest — not even the judge.",
+          "recommendations": 4,
+          "replyCount": 0,
+          "timestamp": 1798836842,
+          "timesPick": false
+        },
+        {
+          "name": "Don'tSellYourSoul",
+          "location": "The World",
+          "body": "Sadly, all of this is going according to their plan, Project 2025.\n\nIt just feels incredibly uncomfortable and invasive to us but to Trump, Vought, Miller, Hegseth, Heritage, etc., this is the shape of the takedown of the U.S. government that they planned.",
+          "recommendations": 10,
+          "replyCount": 0,
+          "timestamp": 1798836736,
+          "timesPick": false
+        },
+        {
+          "name": "Nellie McClung",
+          "location": "Canada",
+          "body": "Trump's assertions that the Kennedy Center is rotting and dangerous should be met with exacting questions from lawmakers.  Let's see: the HVAC assessment, a report from a building envelope specialist, detailed structural engineering assessment, etc.  Not to mention a report or even coordinating of all areas of reporting by a qualified architect with specialist technical experience on buildings of the same era.  \n\nThe waving of arms to accompany undocumented or blanket statements must be challenged by the new congress.",
+          "recommendations": 10,
+          "replyCount": 0,
+          "timestamp": 1798836432,
+          "timesPick": false
+        },
+        {
+          "name": "Lynn",
+          "location": "Westchester NY",
+          "body": "Does any entity have standing to take the board to court and sue them for dereliction of responsibility? They need to be fired at the very least.  As a former non-profit performing arts space I cannot imagine a worse nightmare with a board of trustees (and believe me, I saw a few.)  Maybe a coalition of performing artists and arts entities who relied on engagements at the Kennedy Center to meet their own missions and financial challenges?",
+          "recommendations": 11,
+          "replyCount": 0,
+          "timestamp": 1798836251,
           "timesPick": false
         }
       ],
@@ -1657,7 +1657,7 @@
           "name": "Mostovnik",
           "location": "Santa Cruz, CA",
           "body": "It is criminal of the highest order that our government, the one most responsible for the overheating of the planet, not only sits on its hands but openly is trying to make this slow moving catastrophe worse though its ignorant actions.  Trump can't get enough of oil and coal burning.  It is almost like he gets pleasure in sticking it to the world.",
-          "recommendations": 479,
+          "recommendations": 480,
           "replyCount": 0,
           "timestamp": 1798767615,
           "timesPick": false
@@ -1693,7 +1693,7 @@
           "name": "smartalek",
           "location": "boston ma",
           "body": "Global warming deniers:  \"Climate's always changed!  It was far hotter in the age of the dinosaurs!  Carbon dioxide helps plants grow!\"\n\nClimate's changed over spans of multiples of millennia.  We're changing it in decades.  Rates matter -- a lot.  You can enjoy a nice bike ride at 15mph.  The same jaunt at 15,000mph will kill you in the first fraction of a second.\nNot to belabor the obvious, but humans are not dinosaurs.\nCO2 promotes plant growth far less than elevated temperatures retard it.  Every desert in the world, from the Sahara to the Gobi to the Mojave, is expanding, and some are driving the migrations that these same people fear and fight.\nThese deniers are helping impel rising death rates -- even as most of them fancy themselves \"pro-life.\"\nPity there's no way to outlaw either hypocrisy or delusionality.",
-          "recommendations": 222,
+          "recommendations": 223,
           "replyCount": 0,
           "timestamp": 1798767612,
           "timesPick": false
@@ -1738,7 +1738,7 @@
           "name": "Chosen",
           "location": "Everywhere",
           "body": "\"When Iran effectively closed the Strait of Hormuz in late February, it caused a series of global supply shocks.\"\n\nNot mentioning \"in response to being attacked\" is historical &  journalistic malpractice.",
-          "recommendations": 300,
+          "recommendations": 304,
           "replyCount": 0,
           "timestamp": 1798766699,
           "timesPick": false
@@ -1747,7 +1747,7 @@
           "name": "Hmm",
           "location": "DC",
           "body": "“Managed” all the way to the biggest blue tsunami in history. THAT is a much more meaningful indicator of the economy than all your figures.",
-          "recommendations": 94,
+          "recommendations": 97,
           "replyCount": 0,
           "timestamp": 1798766698,
           "timesPick": false
@@ -1783,7 +1783,7 @@
           "name": "Bob Tonnor",
           "location": "Australia",
           "body": "Because we all didn't fall at his feet and tell him what a super person is, Trump is going to spend his last two years building anything that pays homage to his 'greatness', while wrecking the world economy to make us all pay for not being obedient enough bootlickers, Happy New Year 2027!",
-          "recommendations": 97,
+          "recommendations": 99,
           "replyCount": 0,
           "timestamp": 1798766696,
           "timesPick": false
@@ -1828,7 +1828,7 @@
           "name": "Jim Lee",
           "location": "Staten Island, NY",
           "body": "“The era of selling out American industry for cheap, Chinese goods is officially over,” for better, more efficient and better produced cars, with better green technology.\n “We don’t have to guess what will happen if we let these Chinese cars in — it would be an extinction-level event for our auto industry”  the way of the dinosaurs.  delay competition by a decade and a half, American car companies deserve extinction.",
-          "recommendations": 5,
+          "recommendations": 6,
           "replyCount": 0,
           "timestamp": 1798813049,
           "timesPick": false
@@ -1855,7 +1855,7 @@
           "name": "Spot the Cat",
           "location": "San Francisco",
           "body": "Thanks to American Freedom (tm) we are now the only country in the world prohibited from buying the cars we want.",
-          "recommendations": 9,
+          "recommendations": 10,
           "replyCount": 0,
           "timestamp": 1798773262,
           "timesPick": false
@@ -2002,13 +2002,22 @@
         "domain": "nytimes.com"
       },
       "url": "https://www.nytimes.com/2026/12/31/realestate/data-center-noise.html",
-      "totalComments": 363,
+      "totalComments": 367,
       "comments": [
+        {
+          "name": "Dave R",
+          "location": "San Francisco",
+          "body": "Another way to put it is that even hearing impaired and deaf people can feel such low Frequency sounds. It’s similar to, though less dramatic than, standing in front of a speaker at a concert: beyond assailing the ears, it rattles the bones. \n\nIf it is not a big deal and generally includes, as the builders, operators and tech company execs claim, why do they not live near them? Same reason other major polluters, from coal plants to toxic chemical producers locate their facilities in areas where the poor live and not by their own homes.",
+          "recommendations": 1,
+          "replyCount": 0,
+          "timestamp": 1798836866,
+          "timesPick": false
+        },
         {
           "name": "OldSchoolTechie",
           "location": "Upstate NY",
           "body": "Areas adjacent to such centers will absorb sound. So many articles discuss air level noise. The nearby ground will absorb sound impacting any life within it.\n\nI had a beautiful garden at another home. The neighbors decided to clear their back yard in a normally quiet month of August. Contractors ripped out everything.\nEven the spiders left my small garden. No more birds.\nThe neighbors put in grass and installed a trampoline.",
-          "recommendations": 4,
+          "recommendations": 6,
           "replyCount": 0,
           "timestamp": 1798833755,
           "timesPick": false
@@ -2017,8 +2026,8 @@
           "name": "Brenda",
           "location": "Next to Canada",
           "body": "This is just another example of the ways in which the AI industry and the related infrastructure are being allowed to infiltrate our culture in every way, with zero responsibility assigned to the companies themselves. It is time for government to take the bull by horns and make necessary adjustments to protect the environment and human health before it's too late. We all need to speak up and make our loud, annoying, squeaky wheel voices heard on our community, state and federal levels.",
-          "recommendations": 28,
-          "replyCount": 0,
+          "recommendations": 37,
+          "replyCount": 1,
           "timestamp": 1798830532,
           "timesPick": false
         },
@@ -2026,7 +2035,7 @@
           "name": "MCLou",
           "location": "Michigan",
           "body": "They really need to take a look at zoning in these communities. Why would data centers even be allowed near residential areas? At least where I live data centers are built in light industrial zones near the highway.",
-          "recommendations": 17,
+          "recommendations": 23,
           "replyCount": 0,
           "timestamp": 1798830038,
           "timesPick": false
@@ -2035,7 +2044,7 @@
           "name": "Federalist",
           "location": "Maryland",
           "body": "My experience with urban noise is that the noise ordinance is not enforced. Not at all. I lived for a few years with several businesses close to my bedroom. About 200 feet away. Their garbage collection happened after 2 am with large machines revving diesel motors and noisy hydraulics generating  far more than the allowed noise at that hour. Plus penetrating backup alarms that shattered the night silence. Clanging dumpsters shaken by mechanical arms that lifted them, noisily dropped the waste into a compressor that was itself noisy, then dropped the dumpsters to the ground generating loud transients. Every night the nocturnal cleaning crew worked from 1 to 3 am generating loud noise from their dust blowers and the clanging of dumpsters as they dropped their covers closed. Late night delivery trucks generated intermittent noise far over the limit. The noise was absolutely illegal. The city had no intent of ever enforcing the law. They simply refused.",
-          "recommendations": 14,
+          "recommendations": 21,
           "replyCount": 0,
           "timestamp": 1798829881,
           "timesPick": false
@@ -2044,7 +2053,7 @@
           "name": "LS",
           "location": "Austin, TX",
           "body": "More on infrasound from AI:\n\nOn an unweighted acoustic energy basis (sound pressure level in dBZ), there is a distance from data centers where infrasound and extreme low-frequency energy exceed mid- and high-frequency audible energy, often occurring right around the 1/4-mile to 1/2-mile (400–800 meter) mark depending on atmospheric conditions.\n\nThree physical mechanisms drive this spectral tilt over distance:\n\n• Atmospheric molecular absorption. High-frequency sound loses energy rapidly as it transfers vibrational energy to oxygen and nitrogen molecules in the air. At 1,000 Hz, atmospheric absorption and ground effects can strip away several decibels over half a mile, whereas below 20 Hz, molecular absorption is virtually zero.\n\n• Barrier diffraction. Acoustic screen walls, berms, and terrain break the line of sight for short-wavelength audible noise (e.g., a 1,000 Hz wave is ~1.1 feet long). An infrasound wave at 15 Hz is over 75 feet long; it diffracts effortlessly over perimeter walls and passes through foliage with almost no insertion loss.\n\n• Atmospheric ducting and inversions. During nighttime temperature inversions or specific wind gradients, low-frequency waves refract downward back toward the ground rather than radiating into the upper atmosphere, allowing low-end energy to persist over miles while higher frequencies scatter.",
-          "recommendations": 11,
+          "recommendations": 14,
           "replyCount": 2,
           "timestamp": 1798829706,
           "timesPick": false
@@ -2053,8 +2062,8 @@
           "name": "PHPhD",
           "location": "Colorado",
           "body": "Well, as I see it, once the data center is built, no one is going to tear it down. In short, they win, we lose.\n\nI may be a pessimist, but as far as I can tell, there's nothing to be done (although maybe the incoming Congress can halt the construction of new ones).",
-          "recommendations": 7,
-          "replyCount": 0,
+          "recommendations": 9,
+          "replyCount": 1,
           "timestamp": 1798829371,
           "timesPick": false
         },
@@ -2062,18 +2071,9 @@
           "name": "Koala",
           "location": "Australia",
           "body": "An area of city planning that'll never happen, but should, is to design the soundscape.\n\nNoise can be tremendously harmful. Yet there are little ways too that can ruin a person's day. Even if they don't know it!\n\nQuick examples. A beautiful civic park, designed wonderfully. Reflective waters, curved pathways in slow reveal. Municipal expenditure for the peoples' wellbeing. Then destroy the amenity by a maintenance worker using a leafblower.\n\nOr a spot to park the car. Perhaps a charming overlook, or tucked against a headland. Instead of the natural magic if the view allowed to gentle its way into the soul, these days you'll find your soul heading for the exit as car engines idle disruptively. A new phenomenon. The amenity ruined because people start the engine and remain, or arrive and keep it running - head down locked to the phone. \n\nThese are regulatory considerations but the really big advances are in whole-of-concept. Planning urban areas for sound bouncing off buildings. For aggregate noise not as onslaught but choice: inclusion of areas absent of the bustle. Empowering the person Instead of throwing them to the decibel wolves. \n\nYet damaging noise isn't just about decibels. That's one factor of four. Others being tyoe of sound, periodic length, and fittingness to the area's general sound. \n\nWhat a sophisticated world it would be if city planners included all of this\n\nBut instead they kill the soul with data center harm. And your escape is towards the leaf blower.",
-          "recommendations": 7,
+          "recommendations": 9,
           "replyCount": 0,
           "timestamp": 1798829303,
-          "timesPick": false
-        },
-        {
-          "name": "Kathryn",
-          "location": "MA",
-          "body": "This is so upsetting. In my neighborhood, there has been more and more low decibel noise at all times - from a noisy HVAC system bolted right into the concrete down the street, from constant construction to change out the water pipes, and lots of other things. I don't think towns are keeping up with how stressful constant low-frequency noise can be. I wonder too about the impact on wildlife - these sounds travel a long way underground.",
-          "recommendations": 13,
-          "replyCount": 0,
-          "timestamp": 1798828949,
           "timesPick": false
         }
       ],
@@ -2107,7 +2107,7 @@
           "name": "Steve Hunter",
           "location": "seattle,wa",
           "body": "Social Security is not tied to a specific job or company. Medical insurance shouldn't be eiher.",
-          "recommendations": 48,
+          "recommendations": 49,
           "replyCount": 0,
           "timestamp": 1798772506,
           "timesPick": false
@@ -2152,7 +2152,7 @@
           "name": "real lemonade please",
           "location": "seattle",
           "body": "Money doesn't ever, ever, ever \"trickle down\" it only gets sucked up. The wealthy take it all, you know, \"the rich get richer, millionaire, billionaires and now trillionaire(s) and the poor, well, they get sick, starve and die.\" It's the news that is reported every single day.",
-          "recommendations": 50,
+          "recommendations": 51,
           "replyCount": 0,
           "timestamp": 1798766845,
           "timesPick": false
@@ -2182,8 +2182,35 @@
         "domain": "nytimes.com"
       },
       "url": "https://www.nytimes.com/2026/12/31/movies/2026-best-movies-readers-you-can-see-everything-michael.html",
-      "totalComments": 299,
+      "totalComments": 302,
       "comments": [
+        {
+          "name": "Liz",
+          "location": "VictoriaBC",
+          "body": "Where, oh where, is Rental Family???",
+          "recommendations": 0,
+          "replyCount": 0,
+          "timestamp": 1798836916,
+          "timesPick": false
+        },
+        {
+          "name": "Leslie",
+          "location": "Sonoma CA",
+          "body": "Yes! The Sheep Detectives!",
+          "recommendations": 0,
+          "replyCount": 0,
+          "timestamp": 1798836907,
+          "timesPick": false
+        },
+        {
+          "name": "MS",
+          "location": "New York, NY",
+          "body": "I’ve seen 19 of the movies on this list.  I plan to see a few more of them.  There are some kinds of movies I won’t see:  comic-book movies, sequels, horror and violence exploitation, etc.  But on the whole, I thought it was a really good year for movies.  I’m just glad I live in New York where we have more choices.  I’m especially grateful that we have The Film Forum (hooray for the Agnes Varda retrospective!) and the IFC Center.  My favorites of the new films were WILD HORSE NINE, CLUB KID, I PLAY ROCKY, POSSIBLE LOVE, LA GRADIVA, FJORD, and CALLE MALAGA, a delightful film that was unfortunately released in the US last January.  It was a really good year for documentaries, too!  Let’s hope 2027 is as good as 2026.",
+          "recommendations": 0,
+          "replyCount": 0,
+          "timestamp": 1798836152,
+          "timesPick": false
+        },
         {
           "name": "Carsovertrucks",
           "location": "Vancouver, WA",
@@ -2215,7 +2242,7 @@
           "name": "Ali",
           "location": "Portland",
           "body": "Michael was decent. \nI liked Crime 101.  \nSpiderman Brand new day, i heard, is good. \nProject Hail Mary is one of THE WORST movies i have watched, in a long, long, long time. Completely over-rated and 1 hour too long.",
-          "recommendations": 0,
+          "recommendations": 1,
           "replyCount": 0,
           "timestamp": 1798831473,
           "timesPick": false
@@ -2227,33 +2254,6 @@
           "recommendations": 0,
           "replyCount": 0,
           "timestamp": 1798831419,
-          "timesPick": false
-        },
-        {
-          "name": "Beatrix",
-          "location": "Massachusetts",
-          "body": "Kind of floored to see fluff like \"Send Help\" on this list, but no mention of \"Dune 3\"! That was a beautifully wrapped package addressed to sci fi fans, and I appreciated it immenselt.",
-          "recommendations": 0,
-          "replyCount": 0,
-          "timestamp": 1798831316,
-          "timesPick": false
-        },
-        {
-          "name": "Txuri-Urdin",
-          "location": "Blue City",
-          "body": "Just four foreign-language films? That’s the insularity of the US movie industry on display. Audiences here miss out on a lot of great international cinema.",
-          "recommendations": 1,
-          "replyCount": 0,
-          "timestamp": 1798831147,
-          "timesPick": false
-        },
-        {
-          "name": "Thuban77",
-          "location": "Florida",
-          "body": "The Devil Wears Prada 2 was like watching an ad to endorse how great corporations and horrible bosses are. It undid everything Devil Wears Prada 1 did and made it trite and self-serving.",
-          "recommendations": 0,
-          "replyCount": 0,
-          "timestamp": 1798831077,
           "timesPick": false
         }
       ],
@@ -2272,13 +2272,22 @@
         "domain": "nytimes.com"
       },
       "url": "https://www.nytimes.com/2026/12/31/well/an-imaginary-future-where-i-am-not-als-strikes-a-young-mother.html",
-      "totalComments": 245,
+      "totalComments": 246,
       "comments": [
+        {
+          "name": "Del Martian",
+          "location": "Del Mar, CA",
+          "body": "Thank you for writing this compassionate and insightful article, and thank you to this family of four for allowing others to think about and try to understand what it means to live life with progressive neurodegenerative losses.  \n\nThe writing complemented by the videos provide a unique window into what it means to live with and help a close family member deal with a devastating disease like ALS (or CJD, or Parkinson’s, or becoming blind due to retinal ganglion cell death in glaucoma, or an unexplained wasting of enervation of muscles, or …).",
+          "recommendations": 1,
+          "replyCount": 0,
+          "timestamp": 1798837222,
+          "timesPick": false
+        },
         {
           "name": "T.C.",
           "location": "USA",
           "body": "Bless you and your beautiful family. It is truly inspiring and humbling to hear your story with all its love, courage and strength.",
-          "recommendations": 0,
+          "recommendations": 2,
           "replyCount": 0,
           "timestamp": 1798833517,
           "timesPick": false
@@ -2296,7 +2305,7 @@
           "name": "Grass Roots",
           "location": "Alabama",
           "body": "My heart goes out to this family. Therir tragic story is all-too real for me. My daughter's husband has Huntingdons Disease. They have four children.  \nAside from the toll the disease is taking on my son-in-law, other things make life more difficult for them. Qualifying for medical help has been a paperwork hurdle. He needs help (and might respond to available treatments), but I am now convinced that our government isn't built to help ordinary people. \nWhen SNAP benefits were curtailed, putting food on the table became a daily worry. The dad hadn't worked in a while because of his illness, and the bureaucracy was unforgiving until all the t's were crossed and all the i's were dotted. \nI feel as if the whole family, including me, needs a kind of \"family social worker,\" someone who could help us navigate this awful time. Since Huntingdons Disease can be inherited, I can see that my grandchildren will need knowledgeable and kind people to help them through that period of discovery. I do not see that help coming from any government entity. \nThank you, Pam Belluck, for highlighting the story of this brave woman and her loving husband. They are living heroically for their children, even though their hearts are breaking.",
-          "recommendations": 2,
+          "recommendations": 5,
           "replyCount": 0,
           "timestamp": 1798827182,
           "timesPick": false
@@ -2305,7 +2314,7 @@
           "name": "Patricia",
           "location": "Teton Valley, Idaho",
           "body": "Just a few minutes ago I read - in this paper - that a state political group (doesn't matter which party) spent $30 million in ads on a specific topic against the opposition candidate.  (the opposition candidate still won)\n\nThe obscene amount of money spent on political campaigns would be much better spent on scientific research to help figure out how to eliminate diseases such as A.L.S.\n\nOur priorities are really screwed up.",
-          "recommendations": 7,
+          "recommendations": 8,
           "replyCount": 0,
           "timestamp": 1798826628,
           "timesPick": false
@@ -2314,7 +2323,7 @@
           "name": "If I knew",
           "location": "Anthropocene",
           "body": "All my perceived problems humble me and shrink in the face of the fate this family is enduring. A good New Year to you all.",
-          "recommendations": 7,
+          "recommendations": 8,
           "replyCount": 0,
           "timestamp": 1798820392,
           "timesPick": false
@@ -2335,15 +2344,6 @@
           "recommendations": 10,
           "replyCount": 0,
           "timestamp": 1798815749,
-          "timesPick": false
-        },
-        {
-          "name": "KjS",
-          "location": "Virginia",
-          "body": "With stories like this I begin to question whether there is a God....",
-          "recommendations": 0,
-          "replyCount": 1,
-          "timestamp": 1798815748,
           "timesPick": false
         }
       ],
@@ -2451,99 +2451,54 @@
         "name": "The New York Times",
         "domain": "nytimes.com"
       },
-      "url": "https://www.nytimes.com/2027/01/01/nyregion/mamdani-campaign-promises-report-card.html",
-      "totalComments": 204,
-      "comments": [
-        {
-          "name": "Wayne L Fuller",
-          "location": "Concord,NH",
-          "body": "Mandami's greatest contribution may be not what he has done as Mayor but how he has changed the national conversation on what a politician should be and do. He has brought the idea of servant leadership back into our national politics and has inspired a whole new generation of would be politicians to follow the same path.",
-          "recommendations": 5,
-          "replyCount": 0,
-          "timestamp": 1798835621,
-          "timesPick": false
-        },
-        {
-          "name": "J Dalton",
-          "location": "Albany, NY",
-          "body": "I find NYC housing policy confusing. The voucher program, as described in the article, was scaled back because it was too expensive. Yet NYC has rent stabilized apartments that appear to be passed down through generations. (I'm thinking of the recent NYT article where the woman, who appeared to be financially well off, won a lawsuit against her landlord to keep the apartment that belonged to her parents (who also had a second home in the Hudson Valley).  Isn't a rent stabilized apartment also a form of rent subsidy? And does it have any connection to the renter needing that subsidy?",
-          "recommendations": 2,
-          "replyCount": 0,
-          "timestamp": 1798835572,
-          "timesPick": false
-        },
-        {
-          "name": "Addie",
-          "location": "NYC",
-          "body": "Rents are rising and units available are diminishing. This while the population is going down, particularly of taxpayers. He clearly failed economic 101: Laffer Curve - ask taxes rise there is a point of diminishing returns and revenues go down. Bloomberg was about attracting taxpayers. Mamdani holds those who finance his campaign promises with disdain. It is time to start thinking about his replacement: How about Police Commissioner Jessica Tisch.",
-          "recommendations": 4,
-          "replyCount": 1,
-          "timestamp": 1798834969,
-          "timesPick": false
-        },
-        {
-          "name": "Confucius",
-          "location": "new york city",
-          "body": "The best mayor that NYC ever had! No question about it. Mayor Mamdani has had - and still does and will continue - to contend with powerful political and ideological headwinds trying to derail his agenda, but these have and will continue to fail.",
-          "recommendations": 4,
-          "replyCount": 0,
-          "timestamp": 1798834394,
-          "timesPick": false
-        },
-        {
-          "name": "connie",
-          "location": "ny ny",
-          "body": "He's pushing ahead in spite of a myriad of obstacles thrown in the road . His successful intangibles are, giving the city a sense of hope, a feeling that happiness is possible and that he has the back of the ordinary citizen, rather than kowtowing  to the monied and special interest groups in NYC.   He's working to fulfill his agenda. I don't think anyone thought he would have immediate results...the wealth disparity of the ruling class and their resistance to his campaign promises makes it a challenge. I believe he'll succeed.",
-          "recommendations": 7,
-          "replyCount": 0,
-          "timestamp": 1798833722,
-          "timesPick": false
-        },
-        {
-          "name": "Jb",
-          "location": "Bed Stuy",
-          "body": "He’s really proving what a mayor can do when they’re not beholden to mega wealthy donors. He’s actually given me faith in at least a portion of our political system. And having lived here for 17 years, quite proud of the decisions New Yorkers made to elect him. My only disappointment is he can’t run for president.",
-          "recommendations": 8,
-          "replyCount": 0,
-          "timestamp": 1798833580,
-          "timesPick": false
-        },
-        {
-          "name": "Karenina",
-          "location": "NYC",
-          "body": "I am very satisfied with my vote, and I would vote for him again and whomever he endorses, thats how much I like his resolve and actions.",
-          "recommendations": 11,
-          "replyCount": 0,
-          "timestamp": 1798833401,
-          "timesPick": false
-        },
-        {
-          "name": "Paul",
-          "location": "New York",
-          "body": "The mayor has done a great job.  Granted, he has the PR team and skills to consistently highlight his accomplishments and those have the added value of making New Yorkers proud of their city. He’s learning, adapting, and coming through where it counts.",
-          "recommendations": 11,
-          "replyCount": 0,
-          "timestamp": 1798833108,
-          "timesPick": false
-        }
-      ],
-      "title": "Mamdani Ran on Big Promises. How Has He Done So Far?",
-      "byline": "Sally Goldenberg and Dana Rubinstein",
-      "publishedAt": "January 1, 2027",
-      "summary": "Mayor Zohran Mamdani vowed to make “relentless improvement” in New Yorkers’ lives as mayor. He has made good on some campaign promises but has abandoned others.",
-      "section": "nyregion",
-      "thumbnail": "https://static01.nyt.com/images/2026/12/28/multimedia/mamdani-promises-top-tbgv/mamdani-promises-top-tbgv-largeHorizontalJumbo.jpg",
-      "modifiedAt": ""
-    },
-    {
-      "source": {
-        "id": "nytimes",
-        "name": "The New York Times",
-        "domain": "nytimes.com"
-      },
       "url": "https://www.nytimes.com/2027/01/01/world/europe/uk-smoking-ban-tobacco.html",
-      "totalComments": 198,
+      "totalComments": 211,
       "comments": [
+        {
+          "name": "Sixofone",
+          "location": "The Village",
+          "body": "“The idea that adults have autonomy over their body, and a natural right to pursue happiness in ways that don’t harm others, is an indispensable check on state authority.”\n\nI can see both sides of the issue. In the US, I'd lean towards the opinion expressed above and be against the ban.\n\nBut in the UK, with a universal, single payer healthcare system, I'd lean the other way, albeit somewhat reluctantly. You can't expect other people, most of them non-smokers, to pay for your self-inflicted, completely preventable, very expensive smoking-related ailments which usually grow worse and more expensive as you age.\n\nYes, you may have a right to smoke yourself sick or even to death, but when you live in a society that's decided healthcare is a right, something's gotta give. I'd say it's the right to smoke (for those not yet 18).\n\nBut cheer up, kids. There's plenty of other ways to ruin your health if you want to ... and they're more enjoyable (although I wouldn't recommend them).",
+          "recommendations": 0,
+          "replyCount": 0,
+          "timestamp": 1798836770,
+          "timesPick": false
+        },
+        {
+          "name": "RNM",
+          "location": "Washinton DC",
+          "body": "I have never had a single cigarette or tobacco product of any kind, I watched my wife's mother die of lung cancer due to her lifetime of smoking...and I think that this ban is ridiculous.  Everyone knows smoking is not healthy.  People should have the right to choose to do things that are not healthy.  If you can ban smoking for all of your society, then why not finish off the pubs and ban drinking (which is also not healthy)?  Next up, lets start banning certain foods for not being healthy, bye ice cream.  Once it starts, it never ends.  Add in the notion that retail clerks are going to be expected to start checking IDs of middle age adults in twenty years to see if one is actually 41 and legal to buy or 40 and criminal to buy...see how well that goes over.  Brexit made more sense that this approach to the British people.",
+          "recommendations": 0,
+          "replyCount": 1,
+          "timestamp": 1798836380,
+          "timesPick": false
+        },
+        {
+          "name": "Phil",
+          "location": "Rochester NY",
+          "body": "Former smoker here. 2 packs a day. Took me 10 years to finally quit. It's been 30+ years since my last puff.\n\nDo not miss it in the least. . .but\n\nProhibition??\n\nGood luck with that.",
+          "recommendations": 1,
+          "replyCount": 0,
+          "timestamp": 1798836177,
+          "timesPick": false
+        },
+        {
+          "name": "Djogba",
+          "location": "Earth",
+          "body": "Why not raise the age threshold to 21, as with alcohol?  Or, better yet, 25.",
+          "recommendations": 0,
+          "replyCount": 0,
+          "timestamp": 1798836170,
+          "timesPick": false
+        },
+        {
+          "name": "Mark Westley",
+          "location": "Panama City Beach, Florida",
+          "body": "However, they can still buy a Bottle of Gin.",
+          "recommendations": 0,
+          "replyCount": 0,
+          "timestamp": 1798836170,
+          "timesPick": false
+        },
         {
           "name": "OTOH",
           "location": "Washington",
@@ -2557,7 +2512,7 @@
           "name": "James",
           "location": "London",
           "body": "Having read through the comments, I think there is always a danger when observing another country of assuming its inhabitants share your political, social and cultural convictions.\n\nAmericans traditionally place considerable emphasis on freedom from government interference. In Britain and much of Europe, we tend to accept that individual freedoms come with collective responsibilities. We are equally fond of our freedom. We simply differ on where we draw the line.\n\nThere is also something deliciously ironic about defending the freedom to become addicted to something that subsequently compromises your freedom to stop.\n\nInterestingly, 9.8% of British adults smoke, compared with 9.1% of Americans. Amongst British 18 to 24-year-olds, smoking has fallen from 25.7% in 2011 to 7.2% in 2025.\n\nHaving served in the British Army for nearly 30 years, I have witnessed this change first-hand. Smoking was practically a military pastime. Today, it’s mango and passion fruit vapes.\n\nSome have suggested increasing taxation. I am delighted to report that this particular stroke of fiscal genius has already occurred to the Treasury. Repeatedly. Twenty cigarettes cost £14 to £20 ($18 to $25) today, increasing yearly.\n\nAs for Prohibition, America attempted to suppress a flourishing drinking culture. Britain is gradually restricting a declining habit for which an alternative already exists.\n\nI hardly think we are about to recreate 1920s Chicago in the suburbs of Cardiff, Glasgow or Biggleswade.",
-          "recommendations": 2,
+          "recommendations": 4,
           "replyCount": 0,
           "timestamp": 1798835599,
           "timesPick": false
@@ -2566,54 +2521,9 @@
           "name": "Bob K",
           "location": "MD",
           "body": "Hooked on tobacco during high school, I finally quit 44 years later. I wish such a law had existed then to keep me from starting this nasty habit/addiction.",
-          "recommendations": 3,
+          "recommendations": 4,
           "replyCount": 0,
           "timestamp": 1798834642,
-          "timesPick": false
-        },
-        {
-          "name": "Tristram Shandy",
-          "location": "AZ",
-          "body": "The nanny state finally achieves its apotheosis.",
-          "recommendations": 2,
-          "replyCount": 0,
-          "timestamp": 1798834641,
-          "timesPick": false
-        },
-        {
-          "name": "MDCooks8",
-          "location": "The Old New World",
-          "body": "Does this ban extend to cannabis use should it ever be legalized in the United Kingdom?",
-          "recommendations": 0,
-          "replyCount": 0,
-          "timestamp": 1798834640,
-          "timesPick": false
-        },
-        {
-          "name": "Roberta Ross",
-          "location": "Oakland",
-          "body": "The Maldives also banned Christmas. So not a model to follow.",
-          "recommendations": 1,
-          "replyCount": 0,
-          "timestamp": 1798834637,
-          "timesPick": false
-        },
-        {
-          "name": "Roberta Ross",
-          "location": "Oakland",
-          "body": "So corner stores will be policed. Not tobacco companies. Stupidity.",
-          "recommendations": 0,
-          "replyCount": 0,
-          "timestamp": 1798834635,
-          "timesPick": false
-        },
-        {
-          "name": "Mason",
-          "location": "New York City",
-          "body": "That there's wide support in the UK for the ban is logical: The British were big smokers in the 1960s, especially the men, but smoking rates there have plummeted. It's really been a sea change: The Brits now smoke a bit less than Americans, considerably less than the French and Spanish, and far less than Russians. The ban is thus possible in the UK, whereas in the U.S. it would run up against the tobacco companies, the dozen tobacco-raising states, immigrant communities where smoking remains common, and Republican politics.",
-          "recommendations": 0,
-          "replyCount": 0,
-          "timestamp": 1798833851,
           "timesPick": false
         }
       ],
@@ -2623,6 +2533,96 @@
       "summary": "Under a new law, anyone born after Jan. 1, 2009, will never be able to buy tobacco legally in the U.K. Here’s how that works.",
       "section": "world",
       "thumbnail": "https://static01.nyt.com/images/2026/01/01/multimedia/01int-UK-SMOKING-BAN-WTK-kvmj/01int-UK-SMOKING-BAN-WTK-kvmj-largeHorizontalJumbo-v2.jpg",
+      "modifiedAt": ""
+    },
+    {
+      "source": {
+        "id": "nytimes",
+        "name": "The New York Times",
+        "domain": "nytimes.com"
+      },
+      "url": "https://www.nytimes.com/2027/01/01/nyregion/mamdani-campaign-promises-report-card.html",
+      "totalComments": 205,
+      "comments": [
+        {
+          "name": "Horace",
+          "location": "Bronx, NY",
+          "body": "So, to sum up, he's basically accomplished nothing, except to make ethnic groups more polarized against each other. His one big \"accomplishment\" to freeze rent on rent-stabilized apartments resulted in making it impossible for apartment hunters to find such apartments, while driving up the rent on unregulated apartments. But maybe it's a good thing that he hasn't followed through on his half-baked promises that weren't good ideas to begin with. He seems to be more interested in making pronouncements on foreign policy, so maybe he'll run for president in 2028 and we can get on with our lives in the city while he's preoccupied elsewhere.",
+          "recommendations": 6,
+          "replyCount": 0,
+          "timestamp": 1798836566,
+          "timesPick": false
+        },
+        {
+          "name": "Wayne L Fuller",
+          "location": "Concord,NH",
+          "body": "Mandami's greatest contribution may be not what he has done as Mayor but how he has changed the national conversation on what a politician should be and do. He has brought the idea of servant leadership back into our national politics and has inspired a whole new generation of would be politicians to follow the same path.",
+          "recommendations": 8,
+          "replyCount": 0,
+          "timestamp": 1798835621,
+          "timesPick": false
+        },
+        {
+          "name": "J Dalton",
+          "location": "Albany, NY",
+          "body": "I find NYC housing policy confusing. The voucher program, as described in the article, was scaled back because it was too expensive. Yet NYC has rent stabilized apartments that appear to be passed down through generations. (I'm thinking of the recent NYT article where the woman, who appeared to be financially well off, won a lawsuit against her landlord to keep the apartment that belonged to her parents (who also had a second home in the Hudson Valley).  Isn't a rent stabilized apartment also a form of rent subsidy? And does it have any connection to the renter needing that subsidy?",
+          "recommendations": 6,
+          "replyCount": 0,
+          "timestamp": 1798835572,
+          "timesPick": false
+        },
+        {
+          "name": "Addie",
+          "location": "NYC",
+          "body": "Rents are rising and units available are diminishing. This while the population is going down, particularly of taxpayers. He clearly failed economic 101: Laffer Curve - ask taxes rise there is a point of diminishing returns and revenues go down. Bloomberg was about attracting taxpayers. Mamdani holds those who finance his campaign promises with disdain. It is time to start thinking about his replacement: How about Police Commissioner Jessica Tisch.",
+          "recommendations": 6,
+          "replyCount": 1,
+          "timestamp": 1798834969,
+          "timesPick": false
+        },
+        {
+          "name": "Confucius",
+          "location": "new york city",
+          "body": "The best mayor that NYC ever had! No question about it. Mayor Mamdani has had - and still does and will continue - to contend with powerful political and ideological headwinds trying to derail his agenda, but these have and will continue to fail.",
+          "recommendations": 5,
+          "replyCount": 0,
+          "timestamp": 1798834394,
+          "timesPick": false
+        },
+        {
+          "name": "connie",
+          "location": "ny ny",
+          "body": "He's pushing ahead in spite of a myriad of obstacles thrown in the road . His successful intangibles are, giving the city a sense of hope, a feeling that happiness is possible and that he has the back of the ordinary citizen, rather than kowtowing  to the monied and special interest groups in NYC.   He's working to fulfill his agenda. I don't think anyone thought he would have immediate results...the wealth disparity of the ruling class and their resistance to his campaign promises makes it a challenge. I believe he'll succeed.",
+          "recommendations": 9,
+          "replyCount": 0,
+          "timestamp": 1798833722,
+          "timesPick": false
+        },
+        {
+          "name": "Jb",
+          "location": "Bed Stuy",
+          "body": "He’s really proving what a mayor can do when they’re not beholden to mega wealthy donors. He’s actually given me faith in at least a portion of our political system. And having lived here for 17 years, quite proud of the decisions New Yorkers made to elect him. My only disappointment is he can’t run for president.",
+          "recommendations": 10,
+          "replyCount": 0,
+          "timestamp": 1798833580,
+          "timesPick": false
+        },
+        {
+          "name": "Karenina",
+          "location": "NYC",
+          "body": "I am very satisfied with my vote, and I would vote for him again and whomever he endorses, thats how much I like his resolve and actions.",
+          "recommendations": 12,
+          "replyCount": 0,
+          "timestamp": 1798833401,
+          "timesPick": false
+        }
+      ],
+      "title": "Mamdani Ran on Big Promises. How Has He Done So Far?",
+      "byline": "Sally Goldenberg and Dana Rubinstein",
+      "publishedAt": "January 1, 2027",
+      "summary": "Mayor Zohran Mamdani vowed to make “relentless improvement” in New Yorkers’ lives as mayor. He has made good on some campaign promises but has abandoned others.",
+      "section": "nyregion",
+      "thumbnail": "https://static01.nyt.com/images/2026/12/28/multimedia/mamdani-promises-top-tbgv/mamdani-promises-top-tbgv-largeHorizontalJumbo.jpg",
       "modifiedAt": ""
     },
     {
@@ -2722,8 +2722,17 @@
         "domain": "nytimes.com"
       },
       "url": "https://www.nytimes.com/2027/01/01/magazine/death-row-governors-capital-punishment.html",
-      "totalComments": 157,
+      "totalComments": 160,
       "comments": [
+        {
+          "name": "Tired",
+          "location": "Austin",
+          "body": "Death penalties are an integral part of settled society, as indispensable as grain doles and taxation.\n\nI'd argue it's applied for petty reasons in this country, but consider the poster child for the death penalty's efficacy in protecting society: Ted Bundy. Ted Bundy escaped multiple times and reoffended with greater severity upon escape. He attempted even more escapes.\n\nI don't think we should go around condemning people to death willy nilly, but I certainly think we should preserve the penalty for repeat offenders that have the potential to cause even more harm. Like Bundy, or Trump.",
+          "recommendations": 0,
+          "replyCount": 0,
+          "timestamp": 1798836260,
+          "timesPick": false
+        },
         {
           "name": "John",
           "location": "Mayland",
@@ -2785,15 +2794,6 @@
           "recommendations": 0,
           "replyCount": 0,
           "timestamp": 1798833232,
-          "timesPick": false
-        },
-        {
-          "name": "Carol",
-          "location": "Fbks",
-          "body": "I am almost totally against the death penalty.  The death penalty does not deter crime.  If a person escapes to a country that is against the death penalty and the death penalty is an option in the prosecution, the escaped to country might (and has in past cases) refuse to extradite.  Then there can be innocents being falsely convicted; the state murders the wrong person.  Life in prison without possibility of parole is more humane, just because the convicted committed a horrendous act, the state needn't do the same.  When the death penalty is carried out, we can no longer get info on who else might have beeb involved, as with Timothy McVeigh. That being said, I accept some crimes are so horrendous, I might not be against no longer accepting that person should continue breathing.",
-          "recommendations": 0,
-          "replyCount": 0,
-          "timestamp": 1798830742,
           "timesPick": false
         }
       ],
@@ -2902,14 +2902,14 @@
         "domain": "nytimes.com"
       },
       "url": "https://www.nytimes.com/2026/12/31/climate/california-storm-sierra-snow.html",
-      "totalComments": 122,
+      "totalComments": 123,
       "comments": [
         {
           "name": "Shelly",
           "location": "Fredericksburg, VA",
           "body": "Unless science can discover and develop a way to pump greenhouse gases from the atmosphere, and destroy them, we are headed for extinction. This is a good problem for AI to solve.",
           "recommendations": 0,
-          "replyCount": 0,
+          "replyCount": 1,
           "timestamp": 1798836056,
           "timesPick": false
         },
@@ -2935,7 +2935,7 @@
           "name": "Sofedup",
           "location": "San Francisco, CA",
           "body": "Ok, say it with me people \"Al Gore was right!\"",
-          "recommendations": 1,
+          "recommendations": 2,
           "replyCount": 0,
           "timestamp": 1798822203,
           "timesPick": false
@@ -3056,15 +3056,6 @@
           "replyCount": 0,
           "timestamp": 1798756636,
           "timesPick": false
-        },
-        {
-          "name": "Jack be Quick",
-          "location": "Albany",
-          "body": "Stuff happens. You have to be flexible in both life and investments. Following the latest shiny object is folly.",
-          "recommendations": 1,
-          "replyCount": 0,
-          "timestamp": 1798750465,
-          "timesPick": false
         }
       ],
       "title": "Stock Investors Survived 2026, but Few of Their Early Assumptions Did",
@@ -3088,7 +3079,7 @@
           "name": "Mutt Furball",
           "location": "Baja Iowa",
           "body": "I’m going to wait for Trump to disappear before conducting an inventory.",
-          "recommendations": 4,
+          "recommendations": 5,
           "replyCount": 0,
           "timestamp": 1798826781,
           "timesPick": false
@@ -3097,7 +3088,7 @@
           "name": "S Wood",
           "location": "Bloomfield NJ",
           "body": "I wish our leaders would look at their mental health. They all need a lot of help, from warmongers to bigots to wealth superhoarders and tax evaders and corrupt, entitled narcissists. The rest of us might be doing ok if the people in charge weren't in need of serious therapy.",
-          "recommendations": 3,
+          "recommendations": 4,
           "replyCount": 0,
           "timestamp": 1798826780,
           "timesPick": false
@@ -3124,7 +3115,7 @@
           "name": "Arturo",
           "location": "great lakes",
           "body": "My mental health skyrocketed after the midterms.  Unfortunately,  bombing Cuba, talk of escalation in Iran, and Blanche's willingness to delay the Epstein Files against a law passed by Congress shows me that there's still plenty of Trump shenanigans to worry about",
-          "recommendations": 2,
+          "recommendations": 3,
           "replyCount": 0,
           "timestamp": 1798826777,
           "timesPick": false
@@ -3172,8 +3163,62 @@
         "domain": "nytimes.com"
       },
       "url": "https://www.nytimes.com/2027/01/01/movies/ai-movies-tv-film-hollywood-directors-executives.html",
-      "totalComments": 75,
+      "totalComments": 83,
       "comments": [
+        {
+          "name": "Jeffrey Callison",
+          "location": "California",
+          "body": "Jordan Firstman said: \"I really don’t like not knowing what’s real.\" I get what he's saying; I want to know, too. But everything in a feature film is not \"real\", albeit to varying degrees. And part of what makes films exciting to watch is exactly because what you see is not real. If it was real, it would be your daily life.",
+          "recommendations": 0,
+          "replyCount": 0,
+          "timestamp": 1798837146,
+          "timesPick": false
+        },
+        {
+          "name": "In-the-NC-mountains",
+          "location": "NC",
+          "body": "Yes, there is going to be lots of schlock and slop.  But there will be gems.  The gems are what movie watchers live for.\n\nThe article mentioned 'Tangerine.'  Imagine an AI program given the prompt 'trans sex-workers in LA during Christmas.'  It would produce 'Wonderful Life' in drag and be very predictable.\n\nInstead, from a human, you got an amazing movie that stood out from the crowd, and done with an iPhone.  \n\nCherish the gems.",
+          "recommendations": 0,
+          "replyCount": 0,
+          "timestamp": 1798837138,
+          "timesPick": false
+        },
+        {
+          "name": "Tomian",
+          "location": "Treetop",
+          "body": "“The audience is getting dumber and the A.I. is getting smarter.” — Ben Silverman\n\nMust be nice to be able to judge the intelligence of the general population.",
+          "recommendations": 0,
+          "replyCount": 0,
+          "timestamp": 1798837133,
+          "timesPick": false
+        },
+        {
+          "name": "Julia Campanelli",
+          "location": "NYC",
+          "body": "That you found so few women to interview for this article is an indication of who will be affected most if AI is allowed to replace humans in the film industry.",
+          "recommendations": 0,
+          "replyCount": 0,
+          "timestamp": 1798837132,
+          "timesPick": false
+        },
+        {
+          "name": "Pliny The Welder",
+          "location": "Florida",
+          "body": "Neil Mohan has no freaking idea what \"creators\" (otherwise commonly and universally known as YouTubers) want.  He might know what Mr. Beast and Jake Paul want but the vast vast vast majority of views on YouTube are full smaller channels that can't even get a straight answer about why a video was demonitized. \n\nI'm sure he THINKS that's what they want but I watch a metric ton of YouTube and make videos myself and most people I watch consider this a dangerous and annoying imposition. \n\nHey Neil, I don't need your AI to respond to my comments for me. What the heck is the point of even responding if it's not ME responding?",
+          "recommendations": 0,
+          "replyCount": 0,
+          "timestamp": 1798837107,
+          "timesPick": false
+        },
+        {
+          "name": "rosser",
+          "location": "Canada",
+          "body": "Best issue: every baby born copyright protection for being a unique invention, or we're doomed as a species, yet may linger on as pets—of course we always were doomed, and it has always been about time and money—space not so much. So put on your best—Don't worry, be happy and face the future. Happy New Year, humans.",
+          "recommendations": 0,
+          "replyCount": 0,
+          "timestamp": 1798837100,
+          "timesPick": false
+        },
         {
           "name": "Dave",
           "location": "Cincinnati",
@@ -3191,60 +3236,6 @@
           "replyCount": 0,
           "timestamp": 1798833426,
           "timesPick": false
-        },
-        {
-          "name": "Maddog",
-          "location": "California",
-          "body": "Fascinating article, although I find it difficult to believe that as few writers are using AI as some of these comments suggest. Given the stigma surrounding its use in Hollywood, I suspect considerably more writers are using it than are willing to admit it publicly.\n\nAs a writer, I use AI not to replace my creativity but to challenge my thinking, identify weaknesses in my storytelling, explore alternatives and, ultimately, hone my craft. I frequently disagree with its suggestions, but even those disagreements can help me better understand why something works or doesn't.\n\nLet's also be honest: Hollywood has produced an extraordinary amount of mediocre entertainment without any assistance from AI. Human authorship alone is no guarantee of quality.\n\nThere are legitimate concerns regarding intellectual property, employment and the preservation of human creativity. But we shouldn't allow those concerns to overshadow the potential of AI as a creative and educational tool. Using AI need not diminish the intellectual rigor of writing. Used thoughtfully, it can actually increase it.\n\nI'd welcome a more candid conversation about how writers are using this technology rather than one in which not using it is somehow seen as a badge of artistic integrity.",
-          "recommendations": 0,
-          "replyCount": 0,
-          "timestamp": 1798833180,
-          "timesPick": false
-        },
-        {
-          "name": "The poet Ampleforth",
-          "location": "Airstrip One",
-          "body": "In 10 years, we will all be crafting buddy movies starring Robin Williams and Humphrey Bogart, with Hedy Lamarr as the love interest, with a few prompts and at the push of a button. And no one will be able to stop it, because it will be done and then accessed by VPN on Chinese and Russian servers.",
-          "recommendations": 0,
-          "replyCount": 0,
-          "timestamp": 1798831782,
-          "timesPick": false
-        },
-        {
-          "name": "Left Coast",
-          "location": "California",
-          "body": "Luca Guadagnino, I think I love you. Can't wait to see Artificial next week",
-          "recommendations": 0,
-          "replyCount": 0,
-          "timestamp": 1798831654,
-          "timesPick": false
-        },
-        {
-          "name": "Bill M",
-          "location": "Western PA",
-          "body": "“The New York Times spoke with more than 20 leading directors, producers, actors and executives” but no scenic designers, lighting designers, costumers, or any of the skilled artists whose jobs are being threatened by AIG. Maybe pay attention to those who are really paying the price here.",
-          "recommendations": 0,
-          "replyCount": 0,
-          "timestamp": 1798831615,
-          "timesPick": false
-        },
-        {
-          "name": "Miles",
-          "location": "Los Angeles",
-          "body": "Why did you only talk to successful, above-the-line players (who have very little skin in this game)? It's good to get their opinion but why stop there? Why didn't you talk to the people who are first on the chopping block? The crews! By limiting your discussion to successful filmmakers, you've not told even a small part of the story. This is a major misfire. \nOne big question - will the top filmmakers fight to keep AI from taking crew jobs? Or, like David Fincher showed with his most recent movie, do they just not care?",
-          "recommendations": 0,
-          "replyCount": 0,
-          "timestamp": 1798831115,
-          "timesPick": false
-        },
-        {
-          "name": "Ryan",
-          "location": "Canada",
-          "body": "History won't be kind to people who sacrifice their artistic integrity for AI slop. BTW, if it uses AI it's slop, there is nothing of quality generated by AI.",
-          "recommendations": 0,
-          "replyCount": 0,
-          "timestamp": 1798831113,
-          "timesPick": false
         }
       ],
       "title": "Hollywood and A.I. at a Pivotal Moment",
@@ -3261,6 +3252,96 @@
         "name": "The New York Times",
         "domain": "nytimes.com"
       },
+      "url": "https://www.nytimes.com/2027/01/01/opinion/democrats-roadmap-majority.html",
+      "totalComments": 78,
+      "comments": [
+        {
+          "name": "HKO",
+          "location": "Texas",
+          "body": "Moderate on cultural issues? What does that even mean? What radical cultural change has any Democrat running for national office recently run on? Democrats did not run campaigns on transgender rights, Republicans ran campaigns demonizing transgender people, passed hostile legislation, and then used the moral panic they created to attack Democrats. What was there to moderate on, conceding to Republican discrimination against the minority group the picked after gay marriage became legal is not moderation. Abortion only became an issue after Republicans destroyed the decades long status quo through their relentless efforts to hijack the Supreme Court. What does that leave, immigration? That would mean your advice would be to concede to Republicans just as this exact issue is rapidly shifting in Democrats favor? Energy? The planet is warming whether or not Democrats choose to point it out. It is just a fact. If you can run a campaign in the South where you can plausibly accuse your Republican opponent of allowing the temperature to be over 100 degrees for half the year and promise that you will introduce policies that will help make sure Southerners aren't melting during the Summer, you absolutely should. Listening to this advice really is just political malpractice.",
+          "recommendations": 0,
+          "replyCount": 0,
+          "timestamp": 1798837198,
+          "timesPick": false
+        },
+        {
+          "name": "Jorge",
+          "location": "California",
+          "body": "Although this writer argues that \"lasting power for Democrats lies in economic populism and cultural moderation,\" leadership is singing a different and more radical tune.\n\nAbolishing the filibuster, passing a national voting bill that locks in mail voting and bans voter ID, Supreme Court packing, adding DC and Puerto Rico as states, abolishing ICE and paving a \"pathway to citizenship\" (and voting rights) to more than 10 million sanctuary state illegal aliens -- these are the radical changes that Ds are planning to seize lasting political power, not \"moderation.\"\n\nStop with the Democrat fairy tales.",
+          "recommendations": 1,
+          "replyCount": 0,
+          "timestamp": 1798837079,
+          "timesPick": false
+        },
+        {
+          "name": "Guy V",
+          "location": "Miami",
+          "body": "Chuck Schumer appointing John Fetterman to the Senate Foreign Relations committee is a step in the right direction for Israel but not for Democrats or the US.",
+          "recommendations": 0,
+          "replyCount": 0,
+          "timestamp": 1798837072,
+          "timesPick": false
+        },
+        {
+          "name": "JimB",
+          "location": "Idaho/California",
+          "body": "Great points. AND. I'd add an initiative to improve Public Education. \nRahm Emanuel makes a great case:\n\"...The American education system faces challenges on multiple fronts, from declining academic performance and absenteeism to the rise of new technologies and a rapidly changing workforce.\nEmanuel argues Republicans have abandoned public schools, while Democrats have sacrificed standards and accountability...\"\nhttps://www.brookings.edu/articles/rahm-emanuel-both-parties-are-failing-american-students/",
+          "recommendations": 0,
+          "replyCount": 0,
+          "timestamp": 1798837069,
+          "timesPick": false
+        },
+        {
+          "name": "Brian",
+          "location": "San Francisco",
+          "body": "How about an admission and an apology for this newspaper’s decades long cheer-leading for the neoliberal globalism that economically decimated ordinary working-class Americans in order to produce gargantuan asset appreciation for the people at the top?",
+          "recommendations": 0,
+          "replyCount": 0,
+          "timestamp": 1798837065,
+          "timesPick": false
+        },
+        {
+          "name": "EC Speke",
+          "location": "Denver",
+          "body": "The Democrats should embrace and support working class populism and not be incompetant hypocrites who support both wealthy corrupt American CEOs and their foreign overseas crony equivalents engaged in shaking down their non-stakeholding employees or voters with their serf wages and concurrent human rights atrocities. Both sides do this. The Dems must put an end to the corruption and lead Amerca forthrightly and agressively, they must not play footsie with the openly corrupt billionaire Repubs or DINOs in Washington and in the media like the new Trump adjacent CBS News and their fellow propagandists at Fox News.",
+          "recommendations": 1,
+          "replyCount": 0,
+          "timestamp": 1798837064,
+          "timesPick": false
+        },
+        {
+          "name": "cba",
+          "location": "Detroit",
+          "body": "I've been a Democrat all my life.\nBut if Dems won't stand up for some kind of control of the runaway proliferation of dangerous AR-15s, open carry and some regulation of concealed carry, I'm done with them.\nBanning them is too far - Prohibition in the '20s didn't work either. \nBut trying to solve today's gun death problem, mostly suicides with veterans and others and a high incidence of deaths in the black community needs to be taken seriously - not avoided because it alienates people who think that any steps taken will cause the government to try to take away their guns. That's not it at all. Guns need to be responsibly available, not spread everywhere with abandon.",
+          "recommendations": 1,
+          "replyCount": 0,
+          "timestamp": 1798837063,
+          "timesPick": false
+        },
+        {
+          "name": "L",
+          "location": "Southwest",
+          "body": "Yes!",
+          "recommendations": 0,
+          "replyCount": 0,
+          "timestamp": 1798836565,
+          "timesPick": false
+        }
+      ],
+      "title": "How Democrats Can Form a Lasting Governing Majority",
+      "byline": "Rotimi Adeoye, Sarah Andersen and Stephanie Shen",
+      "publishedAt": "January 1, 2027",
+      "summary": "The editorial board writer Rotimi Adeoye argues lasting power for Democrats lies in economic populism and cultural moderation.",
+      "section": "opinion",
+      "thumbnail": "https://static01.nyt.com/images/2026/12/30/arts/7_textless/7_textless-largeHorizontalJumbo.jpg",
+      "modifiedAt": ""
+    },
+    {
+      "source": {
+        "id": "nytimes",
+        "name": "The New York Times",
+        "domain": "nytimes.com"
+      },
       "url": "https://www.nytimes.com/2026/12/31/realestate/homes-for-sale-in-manhattan-and-queens.html",
       "totalComments": 74,
       "comments": [
@@ -3268,7 +3349,7 @@
           "name": "GC",
           "location": "Manhattan",
           "body": "“No sublets” means a more stable tenancy, a greater sense of community, a bigger pool of residents to fill board seats and house committees, and everyone’s interest aligned. Essentially the hallmark of coop living and hardly a “con”. \n\nIf you want to sublet buy a condo.",
-          "recommendations": 8,
+          "recommendations": 9,
           "replyCount": 0,
           "timestamp": 1798823330,
           "timesPick": false
@@ -3286,7 +3367,7 @@
           "name": "NYNY",
           "location": "nyny",
           "body": "Note to broker:  if a bedroom lacks a closet its not legally a bedroom.",
-          "recommendations": 2,
+          "recommendations": 3,
           "replyCount": 0,
           "timestamp": 1798823288,
           "timesPick": false
@@ -3313,7 +3394,7 @@
           "name": "Bettye Underwood",
           "location": "Crosby, TX",
           "body": "You might want to re-think the use of the term \"private garden\" for the Midtown unit. Anyone in that neighboing high rise can look down at you...it's like relaxing in a fishbowl.",
-          "recommendations": 11,
+          "recommendations": 12,
           "replyCount": 0,
           "timestamp": 1798776965,
           "timesPick": false
@@ -3352,8 +3433,17 @@
         "domain": "nytimes.com"
       },
       "url": "https://www.nytimes.com/2026/12/31/magazine/generational-history.html",
-      "totalComments": 67,
+      "totalComments": 68,
       "comments": [
+        {
+          "name": "RMartini",
+          "location": "Wyoming",
+          "body": "Oh, and the mindless use of \"of course\" as a response to a request- in the food service industry especially.",
+          "recommendations": 0,
+          "replyCount": 0,
+          "timestamp": 1798836260,
+          "timesPick": false
+        },
         {
           "name": "PaulL",
           "location": "Greensboro NC",
@@ -3416,15 +3506,6 @@
           "replyCount": 0,
           "timestamp": 1798825364,
           "timesPick": false
-        },
-        {
-          "name": "RMartini",
-          "location": "Wyoming",
-          "body": "Oh those sportscasters, creating new buzz words! I've noticed them using the word 'legs' with wild and weird abandon. For example, describing a player \"He's really gotta start using his legs,\" or \"He's really using his legs in this game.\" It's like they found a new word and delight in using it over and over and over again, no matter how silly it sounds.",
-          "recommendations": 2,
-          "replyCount": 0,
-          "timestamp": 1798825242,
-          "timesPick": false
         }
       ],
       "title": "The Mysterious Superlative That Exposes Our Deepest Fear",
@@ -3441,88 +3522,88 @@
         "name": "The New York Times",
         "domain": "nytimes.com"
       },
-      "url": "https://www.nytimes.com/2027/01/01/opinion/democrats-roadmap-majority.html",
-      "totalComments": 63,
+      "url": "https://www.nytimes.com/2027/01/01/travel/ski-mountains-new-york-belleayre-whiteface-gore-adirondacks.html",
+      "totalComments": 60,
       "comments": [
         {
-          "name": "Stephen",
-          "location": "Binghamton",
-          "body": "A Lasting, or Permanent, governing majority is what Mitch McConnell worked toward his whole life. Most may now agree that the biggest casualty of that kind of ruthless drive was, in fact, our democratic political system. So no, I would not like to see a lasting Democratic majority any more than I want a permanent Republican one. If the party properly represents its voters and can deliver on its rhetoric, it will have a good run until the weight of incumbency leads to a desire for change, just as it did in Spain recently. Yes, of course, we need enormous and meaningful change and to clean up from the natural disaster we have endured with Trump. But any political party should not be in power for too long.",
+          "name": "guillermo",
+          "location": "lake placid",
+          "body": "Lived in Lake Placid for 18 years and skied Whiteface hundreds of times. A lot of variety, not crowded other than holiday periods, and plenty to enjoy in LP. Over the years the snow-making capacity and the grooming have improved enormously.  On a blue bird say at the Summit as good as it gets. Cruising down Skyward a treat - wide, long and steep. Not for the timid. Great mountain.",
           "recommendations": 0,
           "replyCount": 0,
-          "timestamp": 1798836118,
+          "timestamp": 1798837346,
           "timesPick": false
         },
         {
-          "name": "Jean Coqtail",
-          "location": "Los Angeles",
-          "body": "Perhaps if the DSA is actually interested in having a seat at the table, they will stop extolling the virtues of an inept, repressive government (reminiscent of my communist aunt, emigrée from Poland, who was able to rationalize the horrendous defects of the Soviet government) and concentrate on economic equality, and more equal opportunity for all citizens.  And maybe cool it on fascistic wokism that alienates a majority of Americans.\nHow about we actually allow ourselves to win power, not for its own sake like Trump, McConnell et al, but to improve the lives of all Americans and the planet.",
-          "recommendations": 0,
+          "name": "Glen",
+          "location": "SLC",
+          "body": "During my end of the season exit interview with a Gore Mtn. ski school director, I was asked if I'd be back next season. When I responded that I wasn't sure as I was graduating college in a few months and not sure of my future plans. He responded with \"after having done this for many years, I know your type. You will go to Colorado to find yourself\". Almost 40 years later he was right, but Colorado was just a pit stop on the way to Utah. \n\nGore is a fantastic mountain, a GS carving dreamscape. To those skiing there this winter I wish you frequent storms and temps above zero!",
+          "recommendations": 3,
           "replyCount": 0,
-          "timestamp": 1798836095,
+          "timestamp": 1798831299,
           "timesPick": false
         },
         {
-          "name": "Michael",
-          "location": "Brooklyn",
-          "body": "You know how Democrats DON'T form a lasting governing majority?\n\nThey reelect the same failed, widely despised congressional leaders who have plunged the party into an unending series of crises;\n\nThose leaders proceed to stack congressional committees with corrupt members who are on the payroll of Big Tech, of Wall Street, of Our Closest Ally;\n\nSpeaking of Our Closest Ally: despite howls of protests from voters, Democrat leaders continue to bankroll the most ghastly crimes against humanity since 1940s Germany, with Our Closest Ally successfully completing its Final Solution on our dime;\n\nDemocrats proceed to tinker with a series of weak, convoluted half-measures that would be difficult to explain to a trained economist, much less the average voter; because the party remains in the thrall of for-profit insurance, private equity, and war profiteers, none of these half-measures do anything to staunch the bleeding of the American middle/working classes; \n\nAnd they make no attempt to reform a society that in any other part of the world we'd call a failed state. The filibuster remains in place. Corrupt judges legislate from the bench. Dirty money from the Democrat leadership's corrupt donor base gushes into our politics like a torrent from a fire hydrant.\n\nAnd in 2030, when nothing has changed, voters hand the GOP permanent control of American politics. \n\nThat's how it's going to go down — Democrat leaders have shown they'd rather lose than give in to the demands of their own base.",
-          "recommendations": 0,
+          "name": "Jon b",
+          "location": "rochester",
+          "body": "I lived in Saranac Lake for 13 years. Skied at Whiteface every weekend. back then, there was a $299 non-holiday pass. Unbelievable! This article doesn't cover lodging in Lake Placid, but for my money, i'd recommend the Mirror Lake Inn. It's right in the town and has tremendous amenities. And it's owned by the family of Andrew Weibrecht, who won a silver medal in the Olympic Mens Downhill. You used to be able to actually ski with him. Cool stuff!",
+          "recommendations": 4,
           "replyCount": 0,
-          "timestamp": 1798836095,
+          "timestamp": 1798829346,
           "timesPick": false
         },
         {
-          "name": "DavidHenry",
-          "location": "Concord",
-          "body": "The Dems have already done this. In two years there will another Dem landslide and it will start healing the country. No more GOP cancer.",
-          "recommendations": 0,
-          "replyCount": 0,
-          "timestamp": 1798836089,
-          "timesPick": false
-        },
-        {
-          "name": "Mike H",
-          "location": "Baton Rouge, LA",
-          "body": "Democrats need to smarten up on guns too. Gun violence is endemic: a small number of malefactors causing a lot of problems, but Democrats treat every gun owner like a threat. That will continue to sink them with small-R Republicans that see through the \"gun violence prevention\" nonsense that is really just widespread gun grabs and Jim Crow-style taxation.",
-          "recommendations": 0,
-          "replyCount": 0,
-          "timestamp": 1798836089,
-          "timesPick": false
-        },
-        {
-          "name": "Addie",
-          "location": "NYC",
-          "body": "This is a tough one as they are now in the run up to the presidential election. Winning depends on policies that independents and moderate Republicans can get behind. Bending to the far left or DSA will open the door for a moderate Republican. This Congress must to focus on the fiscal.",
-          "recommendations": 0,
-          "replyCount": 0,
-          "timestamp": 1798836040,
-          "timesPick": false
-        },
-        {
-          "name": "AF",
-          "location": "Saratoga Springs",
-          "body": "It's curious Mr. Adeoye and the video repeats the claim that transgender issues polled well for Republicans and that Democrats needed to respond in some way accordingly. Where is the factual basis for this? All the polling indicated trans issues were dead last on almost every voter's list of priorities. The Republicans may have spent as much as $400 million on anti-trans ads in the election and if anything those ads backfired. Just because a couple of Democratic candidates let the consultant class panic them on this does not mean it was substantive or determined anything.  We need to think long and hard about throwing any group of Americans under the bus. The question should always be, after them, what group is next? Am I really invulnerable?",
+          "name": "Olivia",
+          "location": "Saugerties",
+          "body": "Few realize it, but New York State has the largest number of downhill ski resorts in the country. Proud SKI3 passholder here. We are truly blessed to have the ORDA mountains. Epic and IKON are ruining skiing by driving window rates into the stratosphere, increasing out of town crowds to the detriment of locals, and homogenizing what used to be individual mountains with their own character and charm. Thank you ORDA for giving us NYers an alternative that preserves the things that skiing should be about.",
           "recommendations": 6,
-          "replyCount": 1,
-          "timestamp": 1798835133,
+          "replyCount": 0,
+          "timestamp": 1798829011,
           "timesPick": false
         },
         {
-          "name": "Brandon J",
-          "location": "Santa Cruz, CA",
-          "body": "It all comes down to who wins the presidency in 2028. A transformational figure is needed. Maybe Osoff. A sub-par prez and we are sunk.",
-          "recommendations": 0,
-          "replyCount": 1,
-          "timestamp": 1798835126,
+          "name": "Mike - UBC alumni",
+          "location": "Oregon",
+          "body": "I grew up skiing Gore and (then separate) North Creek in high school, then Whiteface in college. Gore was great, Whiteface was just blue ice the 2 years I tried to ski it. There was a small downhill at Garnet Mt, too, which is now XC only, on the back side of Gore. The pricing of the state areas makes high school and younger ages skiing possible and keeps price pressure on the mega corporate ski areas to not get to too greedy. Its a great resource for the people of NY.",
+          "recommendations": 4,
+          "replyCount": 0,
+          "timestamp": 1798827830,
+          "timesPick": false
+        },
+        {
+          "name": "WB",
+          "location": "Canada",
+          "body": "Fond memories of skiing at Whiteface (and Stowe in Vermont) but I no longer visit the US.  Too expensive and too Trumpy.",
+          "recommendations": 5,
+          "replyCount": 0,
+          "timestamp": 1798827332,
+          "timesPick": false
+        },
+        {
+          "name": "THB",
+          "location": "Syracuse",
+          "body": "All of these articles and comments appear to assume that learning to ski is strictly a kids' thing. I am 72 and took my first ski lesson at age 69 at Whiteface (Bear Run area only!). After two knee replacements in the ensuing years (which I held off doing until I got in that ski lesson), I've been hesitant to try it again. But reading this article really makes me want to give it another go. I wish so much I had learned as a kid, but I grew up in southern Pa., where the ski options were pretty sparse. Took up cross-country skiing as soon as I moved to Syracuse, NY, in my late 20s, but was always intimidated by the idea of downhill. Is it too late now for a 70-something to learn to comfortably ski green runs? I'd love to maybe give it another go while I (hopefully) still can.",
+          "recommendations": 5,
+          "replyCount": 0,
+          "timestamp": 1798826694,
+          "timesPick": false
+        },
+        {
+          "name": "BD",
+          "location": "Lake George NY",
+          "body": "I grew up skiing Gore & Whiteface (aka iceface in the 60's) both are great areas! During nonholiday weeks very uncrowded/virtually no lines at all. I've had days at Gore where I didn't see a single skier on some trails from top to bottom. The NYS taxpayers subsidize these areas through ORDA (Olympic Regional Development Authority) which also runs all the former Olympic 1980 facilities like bobsled run, ski jumps, ice skating rinks at a loss. Lake Placid back in the early 1900's had LP Club which was a private club for rich people and where luxury winter sports like skiing first became popular (pre Aspen). LP club also had its own private ski area, Mt. Whitney, (gone). My daily athletic program at Northwood boys boarding school back in 60's, was ski Whiteface 4 days/week after lunch until lifts closed then back to campus for last 2 classes before dinner. We skied Mt. Whitney every Weds. to help keep the old LP Club afloat which went bankrupt around the 1980 Olympics. They got 2 feet of snow the other day, so much in fact it brought down trees, power lines, and more so the lifts were limited some not open. Gore for families is the best. For expert skiers, Whiteface is one of the best in the East. Nearby LP/Saranac Lake resorts have wonderful restaurants, bars, hotels, etc. just minutes away. North Creek, where Gore is located, is a wasteland for food, bars, etc. Nearby Lake George region is best for restaurants, bars, hotels, etc. For price/value best options in NYS!",
+          "recommendations": 3,
+          "replyCount": 0,
+          "timestamp": 1798826451,
           "timesPick": false
         }
       ],
-      "title": "How Democrats Can Form a Lasting Governing Majority",
-      "byline": "Rotimi Adeoye, Sarah Andersen and Stephanie Shen",
+      "title": "Exploring an Empire State of Skiing",
+      "byline": "Elisabeth Vincentelli",
       "publishedAt": "January 1, 2027",
-      "summary": "The editorial board writer Rotimi Adeoye argues lasting power for Democrats lies in economic populism and cultural moderation.",
-      "section": "opinion",
-      "thumbnail": "https://static01.nyt.com/images/2026/12/30/arts/7_textless/7_textless-largeHorizontalJumbo.jpg",
+      "summary": "New York State operates three ski areas with a wide range of terrain, comfortable lodges and prices well below marquee rates. One skier put them to the schuss test.",
+      "section": "travel",
+      "thumbnail": "https://static01.nyt.com/images/2026/01/01/multimedia/01trav-PROMO-ski-ny-wjbk/01trav-PROMO-ski-ny-wjbk-largeHorizontalJumbo.jpg",
       "modifiedAt": ""
     },
     {
@@ -3558,169 +3639,79 @@
         "name": "The New York Times",
         "domain": "nytimes.com"
       },
-      "url": "https://www.nytimes.com/2027/01/01/travel/ski-mountains-new-york-belleayre-whiteface-gore-adirondacks.html",
-      "totalComments": 59,
+      "url": "https://www.nytimes.com/2027/01/01/world/europe/ukraine-drones-russia-war.html",
+      "totalComments": 56,
       "comments": [
         {
-          "name": "Glen",
-          "location": "SLC",
-          "body": "During my end of the season exit interview with a Gore Mtn. ski school director, I was asked if I'd be back next season. When I responded that I wasn't sure as I was graduating college in a few months and not sure of my future plans. He responded with \"after having done this for many years, I know your type. You will go to Colorado to find yourself\". Almost 40 years later he was right, but Colorado was just a pit stop on the way to Utah. \n\nGore is a fantastic mountain, a GS carving dreamscape. To those skiing there this winter I wish you frequent storms and temps above zero!",
-          "recommendations": 2,
+          "name": "Patricia",
+          "location": "California",
+          "body": "Thank you, New York Times, for continuing to inform us about what's happening in Ukraine. \n\nOne of the first things the new congress should do is force the delivery of the 60 Patriot interceptor missiles to Ukraine that Pete Hegseth has delayed for four months. These missiles have already been purchased by the EU, as has the Starshield communications system that is being periodically throttled on orders from Musk. Ukraine needs both interceptor missiles and communications to defend its cities from Putin's attacks.",
+          "recommendations": 0,
           "replyCount": 0,
-          "timestamp": 1798831299,
+          "timestamp": 1798837254,
           "timesPick": false
         },
         {
-          "name": "Jon b",
-          "location": "rochester",
-          "body": "I lived in Saranac Lake for 13 years. Skied at Whiteface every weekend. back then, there was a $299 non-holiday pass. Unbelievable! This article doesn't cover lodging in Lake Placid, but for my money, i'd recommend the Mirror Lake Inn. It's right in the town and has tremendous amenities. And it's owned by the family of Andrew Weibrecht, who won a silver medal in the Olympic Mens Downhill. You used to be able to actually ski with him. Cool stuff!",
+          "name": "Clint",
+          "location": "Las Vegas",
+          "body": "Ukraine will soon have the most powerful and effective state-of-the-art military in Europe. Starting the war with an old fashioned and inadequate Soviet style and equipped military, they have now destroyed nearly 50 percent of Russia’s ground force capability, neutralized its Black Sea fleet and degraded key elements of its economy and logistics. Kyiv has quickly learned through trial and error what works, cost effectively. Their mastery of drone warfare is no surprise as Ukraine was the center of advanced military and civilian aviation within the Soviet Union. \nThis success has caused NATO members to reassess their armor focused military strategy as Ukraine has demonstrated that these vehicles are sitting ducks to drones that can loiter above the battle space looking for targets. With continued substantial NATO and western military and economic support, Ukraine will prevail in Russia’s unprovoked war.",
+          "recommendations": 0,
+          "replyCount": 0,
+          "timestamp": 1798837158,
+          "timesPick": false
+        },
+        {
+          "name": "Stephen H",
+          "location": "Brooklyn",
+          "body": "Yet another reason why Ukraine would be a great asset to NATO and its membership will be one of the results of this terrible war.",
           "recommendations": 4,
           "replyCount": 0,
-          "timestamp": 1798829346,
+          "timestamp": 1798836639,
           "timesPick": false
         },
         {
-          "name": "Olivia",
-          "location": "Saugerties",
-          "body": "Few realize it, but New York State has the largest number of downhill ski resorts in the country. Proud SKI3 passholder here. We are truly blessed to have the ORDA mountains. Epic and IKON are ruining skiing by driving window rates into the stratosphere, increasing out of town crowds to the detriment of locals, and homogenizing what used to be individual mountains with their own character and charm. Thank you ORDA for giving us NYers an alternative that preserves the things that skiing should be about.",
-          "recommendations": 5,
+          "name": "AG",
+          "location": "US",
+          "body": "These women had jobs before the war so it’s not like they were just wasting time. To me it’s unfortunate they are now compelled to use their skills building weapons when they were previously employed creating beauty. Still they must win the war so it is the right thing to do.",
+          "recommendations": 0,
           "replyCount": 0,
-          "timestamp": 1798829011,
+          "timestamp": 1798836362,
           "timesPick": false
         },
         {
-          "name": "Mike - UBC alumni",
-          "location": "Oregon",
-          "body": "I grew up skiing Gore and (then separate) North Creek in high school, then Whiteface in college. Gore was great, Whiteface was just blue ice the 2 years I tried to ski it. There was a small downhill at Garnet Mt, too, which is now XC only, on the back side of Gore. The pricing of the state areas makes high school and younger ages skiing possible and keeps price pressure on the mega corporate ski areas to not get to too greedy. Its a great resource for the people of NY.",
-          "recommendations": 4,
-          "replyCount": 0,
-          "timestamp": 1798827830,
-          "timesPick": false
-        },
-        {
-          "name": "WB",
-          "location": "Canada",
-          "body": "Fond memories of skiing at Whiteface (and Stowe in Vermont) but I no longer visit the US.  Too expensive and too Trumpy.",
-          "recommendations": 5,
-          "replyCount": 0,
-          "timestamp": 1798827332,
-          "timesPick": false
-        },
-        {
-          "name": "THB",
-          "location": "Syracuse",
-          "body": "All of these articles and comments appear to assume that learning to ski is strictly a kids' thing. I am 72 and took my first ski lesson at age 69 at Whiteface (Bear Run area only!). After two knee replacements in the ensuing years (which I held off doing until I got in that ski lesson), I've been hesitant to try it again. But reading this article really makes me want to give it another go. I wish so much I had learned as a kid, but I grew up in southern Pa., where the ski options were pretty sparse. Took up cross-country skiing as soon as I moved to Syracuse, NY, in my late 20s, but was always intimidated by the idea of downhill. Is it too late now for a 70-something to learn to comfortably ski green runs? I'd love to maybe give it another go while I (hopefully) still can.",
-          "recommendations": 4,
-          "replyCount": 0,
-          "timestamp": 1798826694,
-          "timesPick": false
-        },
-        {
-          "name": "BD",
-          "location": "Lake George NY",
-          "body": "I grew up skiing Gore & Whiteface (aka iceface in the 60's) both are great areas! During nonholiday weeks very uncrowded/virtually no lines at all. I've had days at Gore where I didn't see a single skier on some trails from top to bottom. The NYS taxpayers subsidize these areas through ORDA (Olympic Regional Development Authority) which also runs all the former Olympic 1980 facilities like bobsled run, ski jumps, ice skating rinks at a loss. Lake Placid back in the early 1900's had LP Club which was a private club for rich people and where luxury winter sports like skiing first became popular (pre Aspen). LP club also had its own private ski area, Mt. Whitney, (gone). My daily athletic program at Northwood boys boarding school back in 60's, was ski Whiteface 4 days/week after lunch until lifts closed then back to campus for last 2 classes before dinner. We skied Mt. Whitney every Weds. to help keep the old LP Club afloat which went bankrupt around the 1980 Olympics. They got 2 feet of snow the other day, so much in fact it brought down trees, power lines, and more so the lifts were limited some not open. Gore for families is the best. For expert skiers, Whiteface is one of the best in the East. Nearby LP/Saranac Lake resorts have wonderful restaurants, bars, hotels, etc. just minutes away. North Creek, where Gore is located, is a wasteland for food, bars, etc. Nearby Lake George region is best for restaurants, bars, hotels, etc. For price/value best options in NYS!",
+          "name": "Aaron",
+          "location": "Colorado",
+          "body": "Roxolana the riveter.",
           "recommendations": 3,
           "replyCount": 0,
-          "timestamp": 1798826451,
+          "timestamp": 1798836176,
           "timesPick": false
         },
         {
-          "name": "KBO",
-          "location": "New England",
-          "body": "Back in the 1950s - 1960’s many trails at Belleayre were named after native peoples:\nWinnisook, Tongora, Wanatuska, Mohawk, Utsayantha, Algonquin, Peekamoose, Seneca, Huron. Forgot a few…",
-          "recommendations": 5,
+          "name": "EEngineer & Army Aviator",
+          "location": "somewhere in TN",
+          "body": "The idea is great, but the execution shown in the video is not.  Those little \"tack-on\" soldering joints look like they are \"cold\", which could fail both electrically and mechanically.  I'd hate to depend on a drone or munition using those \"pig-tails\".",
+          "recommendations": 0,
           "replyCount": 0,
-          "timestamp": 1798826136,
+          "timestamp": 1798836171,
           "timesPick": false
-        }
-      ],
-      "title": "Exploring an Empire State of Skiing",
-      "byline": "Elisabeth Vincentelli",
-      "publishedAt": "January 1, 2027",
-      "summary": "New York State operates three ski areas with a wide range of terrain, comfortable lodges and prices well below marquee rates. One skier put them to the schuss test.",
-      "section": "travel",
-      "thumbnail": "https://static01.nyt.com/images/2026/01/01/multimedia/01trav-PROMO-ski-ny-wjbk/01trav-PROMO-ski-ny-wjbk-largeHorizontalJumbo.jpg",
-      "modifiedAt": ""
-    },
-    {
-      "source": {
-        "id": "nytimes",
-        "name": "The New York Times",
-        "domain": "nytimes.com"
-      },
-      "url": "https://www.nytimes.com/2027/01/01/world/europe/ukraine-drones-russia-war.html",
-      "totalComments": 45,
-      "comments": [
+        },
+        {
+          "name": "Vegas Man!",
+          "location": "USA",
+          "body": "Despite Trump tipping the scales towards Putin, Ukraine carries on. Slava Ukraini! 🇪🇺🤝🇺🇦🤝🇬🇧🤝🇺🇸",
+          "recommendations": 1,
+          "replyCount": 0,
+          "timestamp": 1798836170,
+          "timesPick": false
+        },
         {
           "name": "AB",
           "location": "NYC",
           "body": "What a wonderful, brave and patriotic group of women. In the tradition of Rosie the Riveter. Long live Ukraine!  Хай живе Україна!",
-          "recommendations": 12,
+          "recommendations": 15,
           "replyCount": 0,
           "timestamp": 1798834643,
-          "timesPick": false
-        },
-        {
-          "name": "Eric",
-          "location": "nyc",
-          "body": "Great people the UKRAINIANS.",
-          "recommendations": 10,
-          "replyCount": 0,
-          "timestamp": 1798834639,
-          "timesPick": false
-        },
-        {
-          "name": "Larry",
-          "location": "Ft lauderdale",
-          "body": "The Ukrainian military should start using some of their new missals to hit civilian buildings just like the Russians, it make have a bigger impact, but playing war is not nice, “tit for tat”",
-          "recommendations": 1,
-          "replyCount": 0,
-          "timestamp": 1798833763,
-          "timesPick": false
-        },
-        {
-          "name": "Eleanor",
-          "location": "California",
-          "body": "Another human interest story that misses the mark. Yes, women have always been able to do the work of men given the appropriate tools and support. They may do it differently, but they do it well. But that is not the point. The thrust of this piece is to glorify war and the women who make it possible. Nowhere in this piece is there any mention of efforts towards a peaceful resolution. Why not replace Witkoff and Kushner with women who could better broker a peace agreement. Why not replace Zelensky's war backers with women who could do a better job at diplomacy. Not saying women are necessarily better peacemakers, Victoria Nuland and Hillary Clinton are certainly war hawks, but maybe we should try a different approach to who is trying to broker peace and find a better outcome than more war.",
-          "recommendations": 1,
-          "replyCount": 0,
-          "timestamp": 1798833763,
-          "timesPick": false
-        },
-        {
-          "name": "Mike",
-          "location": "Western NC",
-          "body": "I'm reminded of how some women went from making lingerie for Playtex to making spacesuits for NASA: https://www.bbc.com/future/article/20191219-the-women-who-sewed-the-suits-for-the-space-race",
-          "recommendations": 7,
-          "replyCount": 0,
-          "timestamp": 1798830356,
-          "timesPick": false
-        },
-        {
-          "name": "E.E.",
-          "location": "Monterey CA",
-          "body": "BRAVA ladies!! This is a great story",
-          "recommendations": 14,
-          "replyCount": 0,
-          "timestamp": 1798830354,
-          "timesPick": false
-        },
-        {
-          "name": "Peter",
-          "location": "NY",
-          "body": "God bless the Ukrainian people!  They hold many cards...",
-          "recommendations": 31,
-          "replyCount": 1,
-          "timestamp": 1798826986,
-          "timesPick": false
-        },
-        {
-          "name": "Chris G",
-          "location": "Santa Barbara, CA",
-          "body": "Lovely story. Ukraine will overcome.",
-          "recommendations": 24,
-          "replyCount": 0,
-          "timestamp": 1798826985,
           "timesPick": false
         }
       ],
@@ -3730,6 +3721,96 @@
       "summary": "Ukraine’s booming defense industry has been looking to recruit more women. Beauticians with their fine motor skills, it turns out, provide a great talent pool.",
       "section": "world",
       "thumbnail": "https://static01.nyt.com/images/2026/12/23/multimedia/00int-ukraine-manicurists-02-fgkb/00int-ukraine-manicurists-02-fgkb-largeHorizontalJumbo.jpg",
+      "modifiedAt": ""
+    },
+    {
+      "source": {
+        "id": "nytimes",
+        "name": "The New York Times",
+        "domain": "nytimes.com"
+      },
+      "url": "https://www.nytimes.com/2026/12/31/travel/georgia-ocmulgee-mounds-national-park.html",
+      "totalComments": 45,
+      "comments": [
+        {
+          "name": "JK Atlanta",
+          "location": "Atlanta",
+          "body": "I’m glad to see my home state finally get a national park. I’ve been and it wasn’t all that exciting to me, but hopefully others will enjoy it. And we know we will get an influx of park goers who want to get their stamps at every national park.",
+          "recommendations": 0,
+          "replyCount": 0,
+          "timestamp": 1798830425,
+          "timesPick": false
+        },
+        {
+          "name": "Lynne",
+          "location": "Tempe",
+          "body": "There is a new one in SE  Arizona, Chiricahua National Park!",
+          "recommendations": 0,
+          "replyCount": 0,
+          "timestamp": 1798826136,
+          "timesPick": false
+        },
+        {
+          "name": "OBatl",
+          "location": "Savannah",
+          "body": "Firstly, Macon, GA is in the middle of Georgia, what we call Middle Georgia, and distinctly not considered south Georgia unless you are with the NYT. Secondly, we are delighted that this has finally happened. The efforts to create this Park with the collaboration of  the Muscogee Nation has been going on for quite a while. The restored earthen lodge at Ocmulgee is an over 1000 year old public building just to name one feature.",
+          "recommendations": 1,
+          "replyCount": 0,
+          "timestamp": 1798826133,
+          "timesPick": false
+        },
+        {
+          "name": "Alan R",
+          "location": "Long Island",
+          "body": "A miracle this land has been made into a national park. How did it happen in Trump's world?",
+          "recommendations": 1,
+          "replyCount": 1,
+          "timestamp": 1798826133,
+          "timesPick": false
+        },
+        {
+          "name": "Lee",
+          "location": "Atlanta",
+          "body": "It's in Middle Georgia.",
+          "recommendations": 1,
+          "replyCount": 0,
+          "timestamp": 1798826132,
+          "timesPick": false
+        },
+        {
+          "name": "W.Wolfe",
+          "location": "Oregon",
+          "body": "I am a great \"appreciator\" of America's National Parks, and I am glad that this National Park in Georgia has been created.  In having said that;\n\nAfter Trump has cut National Parks Service Personnel by 50%, (and thus, care for our national Parks) and decimated the Bear Ears National Park, and slashed far too many Environmental Projects to Protect what Nature we've got left preserve and enjoy -  I view this recent \"award\" to Georgia as mere show-boat \"window dressing\", to a failed lame duck \"president\" who needs some \"good press\".  I see darn little to \"praise\" here.\n\nMay \"Ocmulgee Mounds\" be here for centuries more to respect and enjoy, and far more than the devastation Trump has created to America's Natural Historic Environment.\n\nHurry, 2028, before Trump puts his portrait, carved on the top of Mt. Rushmore.",
+          "recommendations": 3,
+          "replyCount": 0,
+          "timestamp": 1798826132,
+          "timesPick": false
+        },
+        {
+          "name": "Bethany",
+          "location": "Minnesota",
+          "body": "Ocmulgee Mounds is in Macon, right?  That says central rather than south Georgia to me....unless in Georgia, everything south of Atlanta is considered south?",
+          "recommendations": 1,
+          "replyCount": 0,
+          "timestamp": 1798826131,
+          "timesPick": false
+        },
+        {
+          "name": "TV",
+          "location": "now in Mexico",
+          "body": "From Georgia. The Mounds are hardly in \"South Georgia\".  They are in Macon, 1.5 hours south of Atlanta. Very much worth a day trip if you're in Atlanta.",
+          "recommendations": 1,
+          "replyCount": 0,
+          "timestamp": 1798826131,
+          "timesPick": false
+        }
+      ],
+      "title": "As the Year Ends, a New National Park Is Created in Georgia",
+      "byline": "Ceylan Yeğinsu",
+      "publishedAt": "December 31, 2026",
+      "summary": "Ocmulgee Mounds, which preserves more than 12,000 years of history tied to the Muscogee Nation, is the state’s first national park and the United States’ 65th.",
+      "section": "travel",
+      "thumbnail": "https://static01.nyt.com/images/2026/12/31/multimedia/31trav-ocmulgee-mounds-lfvp/31trav-ocmulgee-mounds-lfvp-largeHorizontalJumbo.jpg",
       "modifiedAt": ""
     },
     {
@@ -3820,96 +3901,6 @@
       "summary": "The region has already been inundated with heavy rains and mudslides this week. Forecasters expect the worst of the storm to last until the afternoon.",
       "section": "weather",
       "thumbnail": "https://static01.nyt.com/images/misc/nyt_logo_t_oembed_880x586.png",
-      "modifiedAt": ""
-    },
-    {
-      "source": {
-        "id": "nytimes",
-        "name": "The New York Times",
-        "domain": "nytimes.com"
-      },
-      "url": "https://www.nytimes.com/2026/12/31/travel/georgia-ocmulgee-mounds-national-park.html",
-      "totalComments": 43,
-      "comments": [
-        {
-          "name": "JK Atlanta",
-          "location": "Atlanta",
-          "body": "I’m glad to see my home state finally get a national park. I’ve been and it wasn’t all that exciting to me, but hopefully others will enjoy it. And we know we will get an influx of park goers who want to get their stamps at every national park.",
-          "recommendations": 0,
-          "replyCount": 0,
-          "timestamp": 1798830425,
-          "timesPick": false
-        },
-        {
-          "name": "Lynne",
-          "location": "Tempe",
-          "body": "There is a new one in SE  Arizona, Chiricahua National Park!",
-          "recommendations": 0,
-          "replyCount": 0,
-          "timestamp": 1798826136,
-          "timesPick": false
-        },
-        {
-          "name": "OBatl",
-          "location": "Savannah",
-          "body": "Firstly, Macon, GA is in the middle of Georgia, what we call Middle Georgia, and distinctly not considered south Georgia unless you are with the NYT. Secondly, we are delighted that this has finally happened. The efforts to create this Park with the collaboration of  the Muscogee Nation has been going on for quite a while. The restored earthen lodge at Ocmulgee is an over 1000 year old public building just to name one feature.",
-          "recommendations": 1,
-          "replyCount": 0,
-          "timestamp": 1798826133,
-          "timesPick": false
-        },
-        {
-          "name": "Alan R",
-          "location": "Long Island",
-          "body": "A miracle this land has been made into a national park. How did it happen in Trump's world?",
-          "recommendations": 1,
-          "replyCount": 1,
-          "timestamp": 1798826133,
-          "timesPick": false
-        },
-        {
-          "name": "Lee",
-          "location": "Atlanta",
-          "body": "It's in Middle Georgia.",
-          "recommendations": 1,
-          "replyCount": 0,
-          "timestamp": 1798826132,
-          "timesPick": false
-        },
-        {
-          "name": "W.Wolfe",
-          "location": "Oregon",
-          "body": "I am a great \"appreciator\" of America's National Parks, and I am glad that this National Park in Georgia has been created.  In having said that;\n\nAfter Trump has cut National Parks Service Personnel by 50%, (and thus, care for our national Parks) and decimated the Bear Ears National Park, and slashed far too many Environmental Projects to Protect what Nature we've got left preserve and enjoy -  I view this recent \"award\" to Georgia as mere show-boat \"window dressing\", to a failed lame duck \"president\" who needs some \"good press\".  I see darn little to \"praise\" here.\n\nMay \"Ocmulgee Mounds\" be here for centuries more to respect and enjoy, and far more than the devastation Trump has created to America's Natural Historic Environment.\n\nHurry, 2028, before Trump puts his portrait, carved on the top of Mt. Rushmore.",
-          "recommendations": 2,
-          "replyCount": 0,
-          "timestamp": 1798826132,
-          "timesPick": false
-        },
-        {
-          "name": "Bethany",
-          "location": "Minnesota",
-          "body": "Ocmulgee Mounds is in Macon, right?  That says central rather than south Georgia to me....unless in Georgia, everything south of Atlanta is considered south?",
-          "recommendations": 1,
-          "replyCount": 0,
-          "timestamp": 1798826131,
-          "timesPick": false
-        },
-        {
-          "name": "TV",
-          "location": "now in Mexico",
-          "body": "From Georgia. The Mounds are hardly in \"South Georgia\".  They are in Macon, 1.5 hours south of Atlanta. Very much worth a day trip if you're in Atlanta.",
-          "recommendations": 1,
-          "replyCount": 0,
-          "timestamp": 1798826131,
-          "timesPick": false
-        }
-      ],
-      "title": "As the Year Ends, a New National Park Is Created in Georgia",
-      "byline": "Ceylan Yeğinsu",
-      "publishedAt": "December 31, 2026",
-      "summary": "Ocmulgee Mounds, which preserves more than 12,000 years of history tied to the Muscogee Nation, is the state’s first national park and the United States’ 65th.",
-      "section": "travel",
-      "thumbnail": "https://static01.nyt.com/images/2026/12/31/multimedia/31trav-ocmulgee-mounds-lfvp/31trav-ocmulgee-mounds-lfvp-largeHorizontalJumbo.jpg",
       "modifiedAt": ""
     },
     {
@@ -4024,7 +4015,7 @@
           "name": "John",
           "location": "10011",
           "body": "Wow—if any movie producers are looking for period locations, the search is officially over. No set decorators required.",
-          "recommendations": 7,
+          "recommendations": 8,
           "replyCount": 0,
           "timestamp": 1798823306,
           "timesPick": false
@@ -4069,7 +4060,7 @@
           "name": "Mickey",
           "location": "OH",
           "body": "No.1.  That wall of windows to the lovely yard is all I needed to see.",
-          "recommendations": 6,
+          "recommendations": 7,
           "replyCount": 0,
           "timestamp": 1798798337,
           "timesPick": false
@@ -4078,7 +4069,7 @@
           "name": "MG",
           "location": "NY",
           "body": "IMHO an upper level divided in separate wings with separate stairs in a 6,000 s.f. house is a plus (depending on the layout of course). The opportunity for guests to have privacy or to have live-in help (a nanny or for elder care).",
-          "recommendations": 17,
+          "recommendations": 18,
           "replyCount": 2,
           "timestamp": 1798776976,
           "timesPick": false
@@ -4190,24 +4181,6 @@
           "replyCount": 0,
           "timestamp": 1798781370,
           "timesPick": false
-        },
-        {
-          "name": "Maggie Bee",
-          "location": "Alberta, Canada",
-          "body": "We have a \"Mackenzie Drive\" that circles the small lake where we live. No one around here had ever it called it that, and although there are Mackenzies in the area, none of them ever did anything to warrant having a road named after them, far as I know. The name just appeared around the time Google Maps did. Now it makes sense!",
-          "recommendations": 5,
-          "replyCount": 0,
-          "timestamp": 1798750517,
-          "timesPick": false
-        },
-        {
-          "name": "C B Rubin",
-          "location": "New Haven CT",
-          "body": "When this change came to rural Vermont in the 1990s, I found myself accused of lying to my credit card company for saying that I had owned and lived in my house for X  number of years.  Hope it goes more smoothly in Canada.",
-          "recommendations": 11,
-          "replyCount": 0,
-          "timestamp": 1798750396,
-          "timesPick": false
         }
       ],
       "title": "Street Names and Numbers Are Coming to Rural Canadian Communities",
@@ -4225,7 +4198,7 @@
         "domain": "nytimes.com"
       },
       "url": "https://www.nytimes.com/2026/12/31/arts/in-hasan-vs-ronny-a-comics-battle-taps-into-ai-anxiety.html",
-      "totalComments": 20,
+      "totalComments": 21,
       "comments": [
         {
           "name": "Stephen",
@@ -4540,8 +4513,17 @@
         "domain": "nytimes.com"
       },
       "url": "https://www.nytimes.com/2026/12/31/books/review/new-recommended-books.html",
-      "totalComments": 4,
+      "totalComments": 5,
       "comments": [
+        {
+          "name": "knewman. -/",
+          "location": "Stillwater MN",
+          "body": "None of these books sound interesting.",
+          "recommendations": 0,
+          "replyCount": 0,
+          "timestamp": 1798836261,
+          "timesPick": false
+        },
         {
           "name": "Theresa",
           "location": "NY",
